@@ -1,24 +1,25 @@
 <script lang="ts">
-	import BookCover from '#lib/components/book-cover.svelte';
+	import Image from '#lib/prime/image.svelte';
 	import HeroSection from '#lib/components/hero-section.svelte';
+	import MailingListForm from '#lib/components/mailing-list-form.svelte';
 	import Section from '#lib/components/section.svelte';
-	import SubSection from '#lib/components/sub-section.svelte';
 	import Button from '#lib/prime/button.svelte';
+	import ButtonLink from '#lib/components/button-link.svelte';
 </script>
 
 <HeroSection>
-	<SubSection>
+	<div class="flex flex-col items-center gap-1">
 		<span class="text-2xl">INTRODUCING</span>
 		<span class="text-4xl">RECONNECTING REALMS</span>
-		<span class="text-2xl italic">A BRAND NEW SERIES</span>
-	</SubSection>
-	<SubSection>
+		<span class="text-xl italic">A BRAND NEW SERIES</span>
+	</div>
+	<div class="flex flex-col items-center gap-1">
 		<span class="text-xl">written by</span>
 		<span class="text-4xl">TIFFANY NOEL RAE</span>
-	</SubSection>
+	</div>
 	<div class="flex gap-8">
-		<BookCover src="/images/reconnecting-realms-cover.png" alt="Reconnecting Realms Book Cover" />
-		<BookCover src="/images/reconnecting-realms-cover.png" alt="Reconnecting Realms Book Cover" />
+		<Image src="/images/reconnecting-realms-cover.png" alt="The Angel-Loving Prisoner Book Cover" />
+		<Image src="/images/reconnecting-realms-cover.png" alt="Reconnecting Realms Book Cover" />
 	</div>
 	<div class="flex gap-4">
 		<Button variant="primary" text="Explore the series" />
@@ -26,12 +27,15 @@
 	</div>
 </HeroSection>
 
-<Section title="Books">The Angel-Loving Prisoner</Section>
-<Section title="About the Author">Tiffany Noel Rae</Section>
-<Section title="Contact">Get in touch!</Section>
-<Section title="Newsletter">Subscribe to our newsletter!</Section>
-<Section title="FAQ">
-	Frequently Asked Questions
-	<span>Where do you write?</span>
-	<span>What inspired you?</span>
+<MailingListForm />
+<Section title="About Tiffany Noel Rae" sideFirst={true}>
+	{#snippet sideContent()}
+		<Image src="/images/tiffany-noel-rae.png" alt="Tiffany Noel Rae" />
+	{/snippet}
+	<span class="text-center">
+		From a young age, Tiffany Noel Rae was a true bookworm and explorer, getting her hands on any
+		fantasy book she could find. True to her passion, she loves writing magical stories that blend
+		adventure and self growth.
+	</span>
+	<ButtonLink text="Learn more" link="/about" variant="primary" />
 </Section>

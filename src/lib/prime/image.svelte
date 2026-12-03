@@ -13,7 +13,7 @@
 	{src}
 	{alt}
 	class={[
-		'object-cover ',
+		'flex object-cover',
 		{ 'h-33 w-22': size == 'small' },
 		{ 'h-60 w-40': size === 'medium' },
 		{ 'h-96 w-64': size === 'large' }

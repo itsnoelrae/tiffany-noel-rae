@@ -1,0 +1,8 @@
+export type Size = 'small' | 'medium' | 'large' | 'xlarge';
+export type ButtonType = 'primary' | 'secondary' | 'ghost';
+
+export type ImageProps = {
+	src: string;
+	alt: string;
+	size?: Size;
+};
