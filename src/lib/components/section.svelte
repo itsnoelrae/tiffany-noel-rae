@@ -3,7 +3,7 @@
 	import type { Snippet } from 'svelte';
 
 	interface Props {
-		title: string;
+		title?: string;
 		children: Snippet;
 		sideContent?: Snippet;
 		sideFirst?: boolean;
@@ -12,19 +12,21 @@
 	const { title, children, sideContent, sideFirst = false, extraClasses }: Props = $props();
 </script>
 
-<div class={['flex flex-col items-center gap-4 px-40 py-10', extraClasses]}>
-	<Header text={title} variant="secondary" />
-	<div class="flex items-center gap-4">
+<div class={['flex flex-col items-center gap-4 px-60 py-20', extraClasses]}>
+	{#if title}
+		<Header text={title} variant="secondary" />
+	{/if}
+	<div class="flex gap-4">
 		{#if sideContent && sideFirst}
-			<div class="w-40 shrink-0">
+			<div class="flex w-40 shrink-0 items-center">
 				{@render sideContent()}
 			</div>
 		{/if}
-		<div class="flex flex-col items-center gap-4">
+		<div class="flex flex-col justify-around gap-4">
 			{@render children()}
 		</div>
 		{#if sideContent && !sideFirst}
-			<div class="w-40 shrink-0">
+			<div class="flex w-40 shrink-0 items-center">
 				{@render sideContent()}
 			</div>
 		{/if}
