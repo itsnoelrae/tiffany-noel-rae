@@ -8,25 +8,29 @@
 </script>
 
 <HeroSection>
-	<div class="flex flex-col items-center gap-1">
-		<span class="text-2xl">INTRODUCING</span>
-		<span class="text-4xl">RECONNECTING REALMS</span>
-		<span class="text-xl italic">A BRAND NEW SERIES</span>
+	<div class="flex flex-col gap-4">
+		<div class="flex flex-col items-center gap-1">
+			<span class="text-2xl">INTRODUCING</span>
+			<span class="text-4xl">RECONNECTING REALMS</span>
+			<span class="text-xl italic">A BRAND NEW SERIES</span>
+		</div>
+		<div class="flex flex-col items-center gap-1">
+			<span class="text-xl">written by</span>
+			<span class="text-4xl">TIFFANY NOEL RAE</span>
+		</div>
 	</div>
-	<div class="flex flex-col items-center gap-1">
-		<span class="text-xl">written by</span>
-		<span class="text-4xl">TIFFANY NOEL RAE</span>
-	</div>
-	<div class="flex gap-8">
-		<Image
-			src="/images/angel-loving-prisoner-cover.png"
-			alt="The Angel-Loving Prisoner Book Cover"
-		/>
-		<Image src="/images/poisonous-witch.png" alt="Reconnecting Realms Book Cover" />
-	</div>
-	<div class="flex gap-4">
-		<ButtonLink variant="primary" text="Explore the series" link="/reconnecting-realms" />
-		<Button variant="secondary" text="Get book news" />
+	<div class="flex flex-col items-center gap-4">
+		<div class="flex gap-8">
+			<Image
+				src="/images/angel-loving-prisoner-cover.png"
+				alt="The Angel-Loving Prisoner Book Cover"
+			/>
+			<Image src="/images/poisonous-witch.png" alt="Reconnecting Realms Book Cover" />
+		</div>
+		<div class="flex gap-4">
+			<ButtonLink variant="primary" text="Explore the series" href="/reconnecting-realms" />
+			<Button variant="secondary" text="Get book news" />
+		</div>
 	</div>
 </HeroSection>
 
@@ -40,5 +44,5 @@
 		fantasy book she could find. True to her passion, she loves writing magical stories that blend
 		adventure and self growth.
 	</span>
-	<ButtonLink text="Learn more" link="/about" variant="primary" />
+	<ButtonLink text="Learn more" href="/about" variant="primary" />
 </Section>

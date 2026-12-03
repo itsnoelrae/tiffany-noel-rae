@@ -1,25 +1,28 @@
 <script lang="ts">
-	import { normalizeBookTitle } from '#lib/utils/utils.ts';
+	import type { Book } from '#lib/utils/book.ts';
 	import ButtonLink from './button-link.svelte';
 	import ImageLink from './image-link.svelte';
 
 	interface Props {
-		books: string[];
+		books: Book[];
 	}
 	const { books }: Props = $props();
 </script>
 
 <div class="flex gap-16">
 	{#each books as book}
-		{@const normalizedTitle = normalizeBookTitle(book)}
 		<div class="flex flex-col items-center gap-2 border border-white p-2">
 			<ImageLink
-				src={`/images/${normalizedTitle}-cover.png`}
-				alt={`${book} Cover`}
-				href={`/reconnecting-realms/${normalizedTitle}`}
+				src={`/images/${book.normalized}-cover.png`}
+				alt={`${book.title} Cover`}
+				href={`/reconnecting-realms/${book.normalized}`}
 			/>
-			<span>{book}</span>
-			<ButtonLink variant="ghost" link="/" text="Read more" />
+			<span>{book.title}</span>
+			<ButtonLink
+				variant="ghost"
+				href={`/reconnecting-realms/${book.normalized}`}
+				text="Read more"
+			/>
 		</div>
 	{/each}
 </div>

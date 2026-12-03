@@ -4,12 +4,12 @@
 
 	interface Props {
 		text: string;
-		link: string;
+		href: string;
 		variant: ButtonType;
 	}
-	const { text, link, variant }: Props = $props();
+	const { text, href, variant }: Props = $props();
 </script>
 
-<a href={link}>
+<a {href}>
 	<Button {variant} {text} />
 </a>

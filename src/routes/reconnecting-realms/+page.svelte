@@ -1,9 +1,9 @@
 <script lang="ts">
-	import BookOneLiners from '#lib/components/book-one-liners.svelte';
+	import BookCard from '#lib/components/book-card.svelte';
+	import BookSummary from '#lib/components/book-summary.svelte';
 	import HeroSection from '#lib/components/hero-section.svelte';
 	import Section from '#lib/components/section.svelte';
-	import Button from '#lib/prime/button.svelte';
-	import Image from '#lib/prime/image.svelte';
+	import { Flower, Prisoner, Rider, Tyrant } from '#lib/utils/book.ts';
 </script>
 
 <HeroSection>
@@ -13,23 +13,8 @@
 		However, after The Betrayal, we lost not only our powers, but our memories as well.
 	</span>
 	<span>Join Sarah and Fyrzen as they try and reconnect the world that once was.</span>
-	<Section sideFirst={true} extraClasses="!py-0">
-		{#snippet sideContent()}
-			<Image
-				src="/images/angel-loving-prisoner-cover.png"
-				alt="The Angel-Loving Prisoner Book Cover"
-			/>
-		{/snippet}
-		<div class="flex flex-col gap-1 self-start">
-			<span class="text-left">The Angel-Loving Prisoner</span>
-			<span class="text-left">Book 1 of the Reconnecting Realms series</span>
-		</div>
-		<div class="flex gap-4">
-			<Button variant="primary" text="Read more" />
-			<Button variant="secondary" text="Get book news" extraClasses="w-100" />
-		</div>
-	</Section>
+	<BookSummary book={Prisoner} />
 </HeroSection>
 <Section title="Upcoming Titles">
-	<BookOneLiners books={["The Fairy's Secret Flower", 'The Wailing Siren', 'The Fiery Tyrant']} />
+	<BookCard books={[Flower, Rider, Tyrant]} />
 </Section>
