@@ -1,1 +1,2 @@
-export const normalizeName = (name: string) => name.toLowerCase().replaceAll(' ', '-');
+export const normalizeName = (name: string) =>
+	name.toLowerCase().replaceAll(' ', '-').replaceAll("'", '');
