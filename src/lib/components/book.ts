@@ -48,7 +48,19 @@ export const Flower = new Book(
 	2,
 	ReconnectingRealms,
 	'How far would you go to save a loved one?',
-	"Sarah decides to go to Fyrzen's home realm to save her cat. They run into a witch who harbors a dangerous secret and sends them into the dangerous forests of Petarria, in the middle of two fighting elven kingdoms."
+	"Sarah's cat is diagnosed with a terminal illness. Her only hope is to go to Fyrzen's home realm. Running into a witch harboring a dangerous secret sends them into the dangerous forests of Petarria, in the middle of two fighting elven kingdoms."
 );
-export const Rider = new Book('The Wailing Sky Rider', 'planning', 3, ReconnectingRealms);
-export const Tyrant = new Book('The Fiery Dragon Tyrant', 'planning', 3, ReconnectingRealms);
+export const Rider = new Book(
+	'The Wailing Sky Rider',
+	'planning',
+	3,
+	ReconnectingRealms,
+	'Ideating...'
+);
+export const Tyrant = new Book(
+	'The Fiery Dragon Tyrant',
+	'planning',
+	4,
+	ReconnectingRealms,
+	'Ideating...'
+);

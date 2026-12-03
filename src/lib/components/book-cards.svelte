@@ -18,6 +18,7 @@
 				href={`/reconnecting-realms/${book.normalized}`}
 			/>
 			<span>{book.title}</span>
+			<span>Book {book.order}</span>
 			<ButtonLink
 				variant="ghost"
 				href={`/reconnecting-realms/${book.normalized}`}

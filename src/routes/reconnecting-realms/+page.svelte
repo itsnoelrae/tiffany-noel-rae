@@ -1,5 +1,5 @@
 <script lang="ts">
-	import BookCard from '#lib/components/book-card.svelte';
+	import BookCards from '#lib/components/book-cards.svelte';
 	import ButtonLink from '#lib/components/button-link.svelte';
 	import HeroSection from '#lib/components/hero-section.svelte';
 	import ImageLink from '#lib/components/image-link.svelte';
@@ -23,7 +23,7 @@
 		<div class="flex flex-col gap-6">
 			<div class="flex flex-col gap-1">
 				<Header variant="secondary" text={Prisoner.title} />
-				<span>Book {Prisoner.order} of the {Prisoner.series} series</span>
+				<span>Book {Prisoner.order} of the {Prisoner.series?.name} series</span>
 			</div>
 			<span>{Prisoner.hook}</span>
 		</div>
@@ -34,5 +34,5 @@
 	</Section>
 </HeroSection>
 <Section title="Upcoming Titles">
-	<BookCard books={[Flower, Rider, Tyrant]} />
+	<BookCards books={[Flower, Rider, Tyrant]} />
 </Section>
