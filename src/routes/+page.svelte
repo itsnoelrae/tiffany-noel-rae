@@ -18,12 +18,15 @@
 		<span class="text-4xl">TIFFANY NOEL RAE</span>
 	</div>
 	<div class="flex gap-8">
-		<Image src="/images/reconnecting-realms-cover.png" alt="The Angel-Loving Prisoner Book Cover" />
-		<Image src="/images/reconnecting-realms-cover.png" alt="Reconnecting Realms Book Cover" />
+		<Image
+			src="/images/angel-loving-prisoner-cover.png"
+			alt="The Angel-Loving Prisoner Book Cover"
+		/>
+		<Image src="/images/poisonous-witch.png" alt="Reconnecting Realms Book Cover" />
 	</div>
 	<div class="flex gap-4">
-		<Button variant="primary" text="Explore the series" />
-		<Button variant="secondary" text="Get book news" extraClasses="w-100" />
+		<ButtonLink variant="primary" text="Explore the series" link="/reconnecting-realms" />
+		<Button variant="secondary" text="Get book news" />
 	</div>
 </HeroSection>
 

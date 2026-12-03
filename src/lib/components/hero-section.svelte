@@ -7,6 +7,6 @@
 	const { children }: Props = $props();
 </script>
 
-<div class="flex h-160 flex-col items-center gap-8 bg-black p-10 text-white">
+<div class="flex h-160 flex-col items-center gap-8 bg-black px-40 py-10 text-white">
 	{@render children()}
 </div>

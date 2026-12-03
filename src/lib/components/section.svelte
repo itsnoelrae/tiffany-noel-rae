@@ -3,7 +3,7 @@
 	import type { Snippet } from 'svelte';
 
 	interface Props {
-		title: string;
+		title?: string;
 		children: Snippet;
 		sideContent?: Snippet;
 		sideFirst?: boolean;
@@ -13,7 +13,9 @@
 </script>
 
 <div class={['flex flex-col items-center gap-4 px-40 py-10', extraClasses]}>
-	<Header text={title} variant="secondary" />
+	{#if title}
+		<Header text={title} variant="secondary" />
+	{/if}
 	<div class="flex items-center gap-4">
 		{#if sideContent && sideFirst}
 			<div class="w-40 shrink-0">
