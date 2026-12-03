@@ -13,10 +13,10 @@
 <button
 	onclick={onClick}
 	class={[
-		'w-44 py-1.5 hover:cursor-pointer',
-		{ 'border border-white bg-purple-700 text-white': variant == 'primary' },
-		{ 'border border-white bg-white text-black': variant == 'secondary' },
-		{ 'text-white': variant == 'ghost' },
+		'hover:cursor-pointer',
+		{ 'w-44 border border-white  bg-purple-700 py-1.5 text-white': variant == 'primary' },
+		{ 'w-44 border border-white  bg-white py-1.5 text-black': variant == 'secondary' },
+		{ underline: variant == 'ghost' },
 		{ extraClasses }
 	]}
 >

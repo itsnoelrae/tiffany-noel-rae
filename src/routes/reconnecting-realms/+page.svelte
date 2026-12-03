@@ -1,4 +1,5 @@
 <script lang="ts">
+	import BookOneLiners from '#lib/components/book-one-liners.svelte';
 	import HeroSection from '#lib/components/hero-section.svelte';
 	import Section from '#lib/components/section.svelte';
 	import Button from '#lib/prime/button.svelte';
@@ -29,3 +30,6 @@
 		</div>
 	</Section>
 </HeroSection>
+<Section title="Upcoming Titles">
+	<BookOneLiners books={["The Fairy's Secret Flower", 'The Wailing Siren', 'The Fiery Tyrant']} />
+</Section>
