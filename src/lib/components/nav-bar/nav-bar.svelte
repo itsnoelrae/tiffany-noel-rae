@@ -1,0 +1,15 @@
+<script lang="ts">
+	import NavButton from './nav-button.svelte';
+</script>
+
+<div class="flex justify-around p-2">
+	Tiffany Noel Rae
+	<div class="flex justify-center gap-4">
+		<NavButton text="Home" href="/" />
+		<NavButton text="Reconnecting Realms" href="/reconnecting-realms" />
+		<NavButton text="About" href="/" />
+		<NavButton text="Contact" href="/" />
+		<NavButton text="Blog" href="/" />
+		<NavButton text="Newsletter" href="/" />
+	</div>
+</div>
