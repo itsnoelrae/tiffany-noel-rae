@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { Book } from '#lib/utils/book.ts';
+	import type { Book } from '#lib/components/book.ts';
 	import ButtonLink from './button-link.svelte';
 	import ImageLink from './image-link.svelte';
 

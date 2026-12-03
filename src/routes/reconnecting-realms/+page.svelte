@@ -1,19 +1,37 @@
 <script lang="ts">
 	import BookCard from '#lib/components/book-card.svelte';
-	import BookSummary from '#lib/components/book-summary.svelte';
+	import ButtonLink from '#lib/components/button-link.svelte';
 	import HeroSection from '#lib/components/hero-section.svelte';
+	import ImageLink from '#lib/components/image-link.svelte';
 	import Section from '#lib/components/section.svelte';
-	import { Flower, Prisoner, Rider, Tyrant } from '#lib/utils/book.ts';
+	import Header from '#lib/prime/header.svelte';
+	import { Flower, Prisoner, Rider, Tyrant } from '#lib/components/book.ts';
+	import { ReconnectingRealms } from '#lib/components/series.ts';
 </script>
 
 <HeroSection>
-	<span class="text-4xl">RECONNECTING REALMS</span>
-	<span>
-		The humans we know today used to be angels who worked with creatures from the other four realms.
-		However, after The Betrayal, we lost not only our powers, but our memories as well.
-	</span>
-	<span>Join Sarah and Fyrzen as they try and reconnect the world that once was.</span>
-	<BookSummary book={Prisoner} />
+	<Header variant="primary" text={ReconnectingRealms.name.toUpperCase()} />
+	<span>{ReconnectingRealms.hook}</span>
+	<Section sideFirst={true} extraClasses="!py-0 !px-10">
+		{#snippet sideContent()}
+			<ImageLink
+				src="/images/angel-loving-prisoner-cover.png"
+				alt="The Angel-Loving Prisoner Book Cover"
+				href={Prisoner.href}
+			/>
+		{/snippet}
+		<div class="flex flex-col gap-6">
+			<div class="flex flex-col gap-1">
+				<Header variant="secondary" text={Prisoner.title} />
+				<span>Book {Prisoner.order} of the {Prisoner.series} series</span>
+			</div>
+			<span>{Prisoner.hook}</span>
+		</div>
+		<div class="flex gap-4">
+			<ButtonLink variant="primary" text="Read more" href={Prisoner.href} />
+			<ButtonLink variant="secondary" text="Get book news" href="/" />
+		</div>
+	</Section>
 </HeroSection>
 <Section title="Upcoming Titles">
 	<BookCard books={[Flower, Rider, Tyrant]} />

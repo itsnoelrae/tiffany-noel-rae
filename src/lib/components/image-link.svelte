@@ -7,8 +7,9 @@
 		alt: string;
 		size?: Size;
 		href?: string;
+		extraClasses?: string;
 	}
-	const { src, alt, size = 'medium', href }: Props = $props();
+	const { src, alt, size = 'medium', href, extraClasses }: Props = $props();
 </script>
 
-<a {href}><Image {src} {alt} {size} /></a>
+<a {href} class={extraClasses}><Image {src} {alt} {size} /></a>
