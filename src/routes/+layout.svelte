@@ -3,6 +3,7 @@
 	import favicon from '#lib/assets/favicon.svg';
 	import type { LayoutProps } from './$types';
 	import NavBar from '#lib/components/nav-bar/nav-bar.svelte';
+	import Footer from '#lib/components/footer/footer.svelte';
 
 	let { children }: LayoutProps = $props();
 </script>
@@ -13,3 +14,4 @@
 
 <NavBar />
 {@render children()}
+<Footer />
