@@ -3,14 +3,16 @@
 	import Divider from '#lib/components/divider.svelte';
 	import Section from '#lib/components/section.svelte';
 	import Image from '#lib/prime/image.svelte';
+	import ButtonLink from '#lib/components/button-link.svelte';
 
 	type Role = 'Author' | 'Streamer' | 'Engineer' | 'Artist' | 'Traveller' | 'Photographer';
 	interface RoleConfig {
 		label: Role;
 		src: string;
 		alt: string;
-		buttonText: string;
-		link: string;
+		buttonText?: string;
+		buttonLink?: string;
+		newTab?: boolean;
 		description: string;
 	}
 	const RoleWithConfig: Record<Role, RoleConfig> = {
@@ -18,8 +20,8 @@
 			label: 'Author',
 			src: '',
 			alt: '',
-			buttonText: '',
-			link: '',
+			buttonText: 'Explore the series',
+			buttonLink: '/reconnecting-realms',
 			description:
 				'From a young age, I was a true bookworm, getting my hands on any fantasy book I could find. True to myself, I write magical stories that blend adventure and self growth.'
 		},
@@ -27,8 +29,9 @@
 			label: 'Streamer',
 			src: '',
 			alt: '',
-			buttonText: '',
-			link: '',
+			buttonText: 'Twitch',
+			buttonLink: 'https://twitch.tv/itsnoelrae',
+			newTab: true,
 			description:
 				"During the pandemic, I turned to streaming as a creative outlet when I couldn't continue acting. You can find me yapping as a gaming and art variety streamer on Twitch as itsnoelrae."
 		},
@@ -36,8 +39,6 @@
 			label: 'Engineer',
 			src: '',
 			alt: '',
-			buttonText: '',
-			link: '',
 			description:
 				'With a mechanical engineering degree in hand, I am a robotics engineer turned full-stack developer. I made this website herself! My goal is to make robots at home for fun.'
 		},
@@ -45,8 +46,9 @@
 			label: 'Artist',
 			src: '',
 			alt: '',
-			buttonText: '',
-			link: '',
+			buttonText: 'Twitch',
+			buttonLink: 'https://twitch.tv/itsnoelrae',
+			newTab: true,
 			description:
 				"While I grew up doing pencil sketches, I've moved to digital art using my digital tablet. I like to draw chibis and backgrounds on my Twitch channel."
 		},
@@ -54,8 +56,9 @@
 			label: 'Traveller',
 			src: '',
 			alt: '',
-			buttonText: '',
-			link: '',
+			buttonText: 'Travelneers YouTube',
+			buttonLink: 'https://www.youtube.com/@travelneers4537',
+			newTab: true,
 			description:
 				"Growing up in a low-income family, I dreamed of visiting other places as a child. As an adult, I've travelled to so many countries, although I know there's still so much of the world left to see."
 		},
@@ -63,8 +66,8 @@
 			label: 'Photographer',
 			src: '',
 			alt: '',
-			buttonText: '',
-			link: '',
+			buttonText: 'Photography IG',
+			buttonLink: 'https://instagram.com/streamersnapshots',
 			description:
 				'I see photos as captured memories. After getting my first DSLR as a gift from my husband, I use photography as a means to remember my travels. I practice travel, wildlife, and portrait photography.'
 		}
@@ -98,4 +101,12 @@
 		<Divider />
 	</div>
 	<span class="text-center">{currentRole.description}</span>
+	{#if currentRole.buttonLink && currentRole.buttonText}
+		<ButtonLink
+			variant="secondary"
+			text={currentRole.buttonText}
+			href={currentRole.buttonLink}
+			target={currentRole.newTab ? '_blank' : ''}
+		/>
+	{/if}
 </Section>
