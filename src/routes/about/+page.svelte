@@ -20,6 +20,7 @@
 		From my childhood love of fantasy and lifelong dreams of travel, I was always passionate about exploration
 		and adventure. I hope that through my writing, I can convey a feeling of childlike wonder even within
 		the harsher struggles of reality.
+		<span class="text-sm"></span>
 		<div class="flex gap-4">
 			<ButtonLink variant="secondary" text="Explore series" href="/reconnecting-realms" />
 			<ButtonLink variant="primary" text="Get book news" href="/#newsletter" />
@@ -28,7 +29,26 @@
 	</Section>
 </HeroSection>
 
+<Section title="Who Am I?" sideFirst={true}>
+	{#snippet sideContent()}
+		<Image src="" alt="" />
+	{/snippet}
+	<Header variant="tertiary" text="Hello! I'm Noel" />
+	<span>
+		I'm a 1.5-generation Korean American, born in Seoul, South Korea and raised in New York City,
+		USA. Now I'm living in New Jersey, yet closer to Times Square than I ever lived before. (Please,
+		get me out.)
+	</span>
+	<span>
+		I'm happily married to my college sweetheart. I have a dream of raising my own chickens one day.
+		My husband wants to own a capybara and pig, so it seems like a farm is in our future.
+	</span>
+</Section>
+
 <Section title="The Role of Reading in My Life">
+	{#snippet sideContent()}
+		<Image src="" alt="" />
+	{/snippet}
 	<Header variant="tertiary" text="Books were my friends" />
 	<span>
 		As an awkward little girl who barely spoke, I didn't know how to make friends. And so, I turned
@@ -88,7 +108,7 @@
 		{
 			question: 'What else do you do in your free time?',
 			answer:
-				"I have too many hobbies to count that it's actually horrible. I want to create travel vlogs, continue streaming on Twitch, make robots at home, and watch a lot of Second Try, Smosh, and Hermitcraft content."
+				"When I'm not content creating or writing, I'm playing games like Deep Rock Galactic, Minecraft, and League. When I make money again, I want to continue traveling! I grew up on Korean dramas and now watch a lot of Second Try, Smosh, and Hermitcraft content."
 		}
 	]}
 />

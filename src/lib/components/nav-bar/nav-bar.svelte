@@ -10,6 +10,6 @@
 		<NavButton text="About" href="/about" />
 		<NavButton text="Contact" href="/contact" />
 		<NavButton text="Blog" href="/blog" />
-		<NavButton text="Newsletter" href="/" />
+		<NavButton text="Newsletter" href="/#newsletter" />
 	</div>
 </div>
