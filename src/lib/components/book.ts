@@ -1,4 +1,4 @@
-import type { Status } from '#lib/utils/types.ts';
+import { Status } from '#lib/utils/status.ts';
 import { normalizeName } from '#lib/utils/utils.ts';
 import { ReconnectingRealms, type Series } from './series';
 
@@ -36,7 +36,7 @@ export class Book {
 
 export const Prisoner = new Book(
 	'The Angel-Loving Prisoner',
-	'drafting',
+	Status.revising,
 	1,
 	ReconnectingRealms,
 	'What would you do after discovering a 3000-year-old secret?',
@@ -44,7 +44,7 @@ export const Prisoner = new Book(
 );
 export const Flower = new Book(
 	"The Fairies' Secret Flower",
-	'drafting',
+	Status.drafting,
 	2,
 	ReconnectingRealms,
 	'How far would you go to save a loved one?',
@@ -52,14 +52,14 @@ export const Flower = new Book(
 );
 export const Rider = new Book(
 	'The Wailing Sky Rider',
-	'planning',
+	Status.ideating,
 	3,
 	ReconnectingRealms,
 	'Ideating...'
 );
 export const Tyrant = new Book(
 	'The Fiery Dragon Tyrant',
-	'planning',
+	Status.ideating,
 	4,
 	ReconnectingRealms,
 	'Ideating...'

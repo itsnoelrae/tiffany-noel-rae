@@ -1,14 +1,6 @@
 <script lang="ts">
-	import BookSummary from '#lib/components/book-summary.svelte';
-	import HeroSection from '#lib/components/hero-section.svelte';
-	import { Flower, Prisoner, Rider, Tyrant } from '#lib/components/book.ts';
-	import Section from '#lib/components/section.svelte';
-	import BookCards from '#lib/components/book-cards.svelte';
+	import { Prisoner } from '#lib/components/book.ts';
+	import BookPage from '../book-page.svelte';
 </script>
 
-<HeroSection>
-	<BookSummary book={Prisoner} />
-</HeroSection>
-<Section title="Other Titles">
-	<BookCards books={[Flower, Rider, Tyrant]} />
-</Section>
+<BookPage book={Prisoner} />

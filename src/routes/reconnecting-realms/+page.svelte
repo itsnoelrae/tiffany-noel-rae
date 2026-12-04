@@ -55,9 +55,7 @@
 	</span>
 	<span> 3000 years later, the angels live on Earth, calling themselves humans.</span>
 </Section>
-<Section title="Upcoming Titles">
-	<BookCards books={[Flower, Rider, Tyrant]} />
-</Section>
+<BookCards title="Upcoming Titles" books={[Flower, Rider, Tyrant]} />
 <FaqSection
 	faqs={[
 		{
