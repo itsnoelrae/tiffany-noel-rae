@@ -12,7 +12,7 @@
 <HeroSection>
 	<Header variant="primary" text={ReconnectingRealms.name.toUpperCase()} />
 	<span>{ReconnectingRealms.hook}</span>
-	<Section sideFirst={true} extraClasses="!py-0 !px-10">
+	<Section sideFirst={true} inHero={true}>
 		{#snippet sideContent()}
 			<ImageLink
 				src="/images/angel-loving-prisoner-cover.png"

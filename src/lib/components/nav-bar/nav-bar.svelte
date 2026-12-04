@@ -7,9 +7,9 @@
 	<div class="flex justify-center gap-4">
 		<NavButton text="Home" href="/" />
 		<NavButton text="Reconnecting Realms" href="/reconnecting-realms" />
-		<NavButton text="About" href="/" />
-		<NavButton text="Contact" href="/" />
-		<NavButton text="Blog" href="/" />
+		<NavButton text="About" href="/about" />
+		<NavButton text="Contact" href="/contact" />
+		<NavButton text="Blog" href="/blog" />
 		<NavButton text="Newsletter" href="/" />
 	</div>
 </div>

@@ -6,13 +6,13 @@
 		title?: string;
 		children: Snippet;
 		sideContent?: Snippet;
+		inHero?: boolean;
 		sideFirst?: boolean;
-		extraClasses?: string;
 	}
-	const { title, children, sideContent, sideFirst = false, extraClasses }: Props = $props();
+	const { title, children, sideContent, inHero = false, sideFirst = false }: Props = $props();
 </script>
 
-<div class={['flex flex-col items-center gap-4 px-60 py-20', extraClasses]}>
+<div class={['flex flex-col items-center gap-4', { 'px-60 py-20': !inHero }]}>
 	{#if title}
 		<Header text={title} variant="secondary" />
 	{/if}
