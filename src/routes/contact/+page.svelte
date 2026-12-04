@@ -1,11 +1,13 @@
 <script lang="ts">
+	import HeroSection from '#lib/components/hero-section.svelte';
 	import Section from '#lib/components/section.svelte';
 	import Header from '#lib/prime/header.svelte';
 	import Input from '#lib/prime/input.svelte';
 	import Textarea from '#lib/prime/textarea.svelte';
 </script>
 
-<Section title="Contact Tiffany Noel Rae">
+<HeroSection>
+	<Header text="Contact Tiffany Noel Rae" variant="primary" />
 	<Header
 		variant="tertiary"
 		text="Have any questions, inquiries, or messages? Use this contact form and I will get back to you soon."
@@ -15,4 +17,4 @@
 		<Input type="email" placeholder="Email" />
 		<Textarea placeholder="Message" />
 	</form>
-</Section>
+</HeroSection>
