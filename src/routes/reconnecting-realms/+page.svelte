@@ -52,7 +52,7 @@
 		{
 			question: 'How many books will there be in Reconnecting Realms?',
 			answer:
-				'Reconnecting Realms will have four books in the main series. I am also thinking of adding a prequel that actually talks about The Betrayal in detail.'
+				'Reconnecting Realms will have four books in the main series. Depending on popularity, there might be a prequel that actually talks about The Betrayal in detail.'
 		}
 	]}
 />

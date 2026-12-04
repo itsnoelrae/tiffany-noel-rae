@@ -17,7 +17,7 @@
 		<Header text="Meet Tiffany Noel Rae" variant="primary" />
 		<Header text="Author of Reconnecting Realms" variant="secondary" />
 		<Divider />
-		From my childhood love of fantasy and lifelong passion for travel, I was always passionate about exploration
+		From my childhood love of fantasy and lifelong dreams of travel, I was always passionate about exploration
 		and adventure. I hope that through my writing, I can convey a feeling of childlike wonder even within
 		the harsher struggles of reality.
 		<div class="flex gap-4">

@@ -10,8 +10,8 @@
 		label: Role;
 		src: string;
 		alt: string;
-		buttonText?: string;
-		buttonLink?: string;
+		buttonText: string;
+		buttonLink: string;
 		newTab?: boolean;
 		description: string;
 	}
@@ -39,6 +39,8 @@
 			label: 'Engineer',
 			src: '',
 			alt: '',
+			buttonText: 'Coming Soon',
+			buttonLink: '',
 			description:
 				'With a mechanical engineering degree in hand, I am a robotics engineer turned full-stack developer. I made this website herself! My goal is to make robots at home for fun.'
 		},
@@ -84,7 +86,7 @@
 	{#snippet sideContent()}
 		<Image src={currentRole.src} alt={currentRole.alt} />
 	{/snippet}
-	<div class="flex flex-col gap-6">
+	<div class="flex flex-col items-center gap-6">
 		<div class="flex gap-3">
 			{#each Object.values(RoleWithConfig) as roleConfig}
 				<Button
@@ -101,12 +103,11 @@
 		<Divider />
 	</div>
 	<span class="text-center">{currentRole.description}</span>
-	{#if currentRole.buttonLink && currentRole.buttonText}
-		<ButtonLink
-			variant="secondary"
-			text={currentRole.buttonText}
-			href={currentRole.buttonLink}
-			target={currentRole.newTab ? '_blank' : ''}
-		/>
-	{/if}
+	<ButtonLink
+		variant="secondary"
+		text={currentRole.buttonText}
+		href={currentRole.buttonLink}
+		target={currentRole.newTab ? '_blank' : ''}
+		extraClasses="self-center"
+	/>
 </Section>
