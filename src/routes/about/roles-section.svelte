@@ -1,0 +1,113 @@
+<script lang="ts">
+	import Button from '#lib/prime/button.svelte';
+	import Divider from '#lib/components/divider.svelte';
+	import Section from '#lib/components/section.svelte';
+	import Image from '#lib/prime/image.svelte';
+	import ButtonLink from '#lib/components/button-link.svelte';
+
+	type Role = 'Author' | 'Streamer' | 'Engineer' | 'Artist' | 'Traveller' | 'Photographer';
+	interface RoleConfig {
+		label: Role;
+		src: string;
+		alt: string;
+		buttonText: string;
+		buttonLink: string;
+		newTab?: boolean;
+		description: string;
+	}
+	const RoleWithConfig: Record<Role, RoleConfig> = {
+		Author: {
+			label: 'Author',
+			src: '',
+			alt: '',
+			buttonText: 'Explore the series',
+			buttonLink: '/reconnecting-realms',
+			description:
+				'From a young age, I was a true bookworm, getting my hands on any fantasy book I could find. True to myself, I write magical stories that blend adventure and self growth.'
+		},
+		Streamer: {
+			label: 'Streamer',
+			src: '',
+			alt: '',
+			buttonText: 'Twitch',
+			buttonLink: 'https://twitch.tv/itsnoelrae',
+			newTab: true,
+			description:
+				"During the pandemic, I turned to streaming as a creative outlet when I couldn't continue acting. You can find me yapping as a gaming and art variety streamer on Twitch as itsnoelrae."
+		},
+		Engineer: {
+			label: 'Engineer',
+			src: '',
+			alt: '',
+			buttonText: 'Coming Soon',
+			buttonLink: '',
+			description:
+				'With a mechanical engineering degree in hand, I am a robotics engineer turned full-stack developer. I made this website herself! My goal is to make robots at home for fun.'
+		},
+		Artist: {
+			label: 'Artist',
+			src: '',
+			alt: '',
+			buttonText: 'Twitch',
+			buttonLink: 'https://twitch.tv/itsnoelrae',
+			newTab: true,
+			description:
+				"While I grew up doing pencil sketches, I've moved to digital art using my digital tablet. I like to draw chibis and backgrounds on my Twitch channel."
+		},
+		Traveller: {
+			label: 'Traveller',
+			src: '',
+			alt: '',
+			buttonText: 'Travelneers YouTube',
+			buttonLink: 'https://www.youtube.com/@travelneers4537',
+			newTab: true,
+			description:
+				"Growing up in a low-income family, I dreamed of visiting other places as a child. As an adult, I've travelled to so many countries, although I know there's still so much of the world left to see."
+		},
+		Photographer: {
+			label: 'Photographer',
+			src: '',
+			alt: '',
+			buttonText: 'Photography IG',
+			buttonLink: 'https://instagram.com/streamersnapshots',
+			description:
+				'I see photos as captured memories. After getting my first DSLR as a gift from my husband, I use photography as a means to remember my travels. I practice travel, wildlife, and portrait photography.'
+		}
+	} as const;
+
+	let current = $state<Role>('Author');
+	const changeRole = (role: Role) => {
+		current = role;
+	};
+	const currentRole = $derived(RoleWithConfig[current]);
+</script>
+
+<Section sideFirst={true}>
+	{#snippet sideContent()}
+		<Image src={currentRole.src} alt={currentRole.alt} />
+	{/snippet}
+	<div class="flex flex-col items-center gap-6">
+		<div class="flex gap-3">
+			{#each Object.values(RoleWithConfig) as roleConfig}
+				<Button
+					variant="ghost"
+					onClick={() => changeRole(roleConfig.label)}
+					extraClasses={['text-lg', { 'text-xl font-semibold': current == roleConfig.label }]}
+					text={roleConfig.label}
+				/>
+				{#if roleConfig.label != 'Photographer'}
+					<span class="text-xl">|</span>
+				{/if}
+			{/each}
+		</div>
+		<Divider />
+	</div>
+	<span class="text-center">{currentRole.description}</span>
+	<ButtonLink
+		variant="secondary"
+		text={currentRole.buttonText}
+		href={currentRole.buttonLink}
+		target={currentRole.newTab ? '_blank' : ''}
+		extraClasses="self-center"
+	/>
+</Section>

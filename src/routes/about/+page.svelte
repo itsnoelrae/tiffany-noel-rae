@@ -1,10 +1,114 @@
 <script lang="ts">
+	import ButtonLink from '#lib/components/button-link.svelte';
+	import Divider from '#lib/components/divider.svelte';
+	import FaqSection from '#lib/components/faq-section.svelte';
+	import HeroSection from '#lib/components/hero-section.svelte';
 	import Section from '#lib/components/section.svelte';
+	import Header from '#lib/prime/header.svelte';
+	import Image from '#lib/prime/image.svelte';
+	import RolesSection from './roles-section.svelte';
 </script>
 
-<Section title="Contact">Get in touch!</Section>
-<Section title="FAQ">
-	Frequently Asked Questions
-	<span>Where do you write?</span>
-	<span>What inspired you?</span>
+<HeroSection>
+	<Section inHero={true}>
+		{#snippet sideContent()}
+			<Image src="" alt="" size="large" />
+		{/snippet}
+		<Header text="Meet Tiffany Noel Rae" variant="primary" />
+		<Header text="Author of Reconnecting Realms" variant="secondary" />
+		<Divider />
+		From my childhood love of fantasy and lifelong dreams of travel, I was always passionate about exploration
+		and adventure. I hope that through my writing, I can convey a feeling of childlike wonder even within
+		the harsher struggles of reality.
+		<span class="text-sm"></span>
+		<div class="flex gap-4">
+			<ButtonLink variant="secondary" text="Explore series" href="/reconnecting-realms" />
+			<ButtonLink variant="primary" text="Get book news" href="/#newsletter" />
+		</div>
+		<ButtonLink variant="ghost" text="Read my Q&A" href="#qanda" />
+	</Section>
+</HeroSection>
+
+<Section title="Who Am I?" sideFirst={true}>
+	{#snippet sideContent()}
+		<Image src="" alt="" />
+	{/snippet}
+	<Header variant="tertiary" text="Hello! I'm Noel" />
+	<span>
+		I'm a 1.5-generation Korean American, born in Seoul, South Korea and raised in New York City,
+		USA. Now I'm living in New Jersey, yet closer to Times Square than I ever lived before. (Please,
+		get me out.)
+	</span>
+	<span>
+		I'm happily married to my college sweetheart. I have a dream of raising my own chickens one day.
+		My husband wants to own a capybara and pig, so it seems like a farm is in our future.
+	</span>
 </Section>
+
+<Section title="The Role of Reading in My Life">
+	{#snippet sideContent()}
+		<Image src="" alt="" />
+	{/snippet}
+	<Header variant="tertiary" text="Books were my friends" />
+	<span>
+		As an awkward little girl who barely spoke, I didn't know how to make friends. And so, I turned
+		to books. In books, I could escape and explore freely without dealing with any confusing
+		friendships and personal repercussions.
+	</span>
+	<span>
+		I hated reading logs, which were the summaries we had to write when we finished a book. I was
+		always one of the kids with the most logs in class, but my teachers knew that my real reading
+		count far surpassed what I was reporting. Why summarize the last book you read when you can
+		start another one?
+	</span>
+	<span>
+		As an adult, I suspected I had autism for years. Losing my health insurance finally gave me the
+		push to try getting an official diagnosis. I finally got the confirmation right before turning
+		30. When the psychologist told me, I thought "of course" and shrugged. I felt nothing. Then the
+		psychologist asked me how I was feeling. I started bawling, surprising even myself and wishing I
+		could hug younger me.
+	</span>
+</Section>
+
+<Section title="The Child All the Librarians Knew">
+	<Header variant="tertiary" text="My safe space" />
+	<span>
+		I have fond memories of going to the library multiple times a week during middle school. One of
+		the first times I was there, a librarian tried to stop me from borrowing seven books, warning me
+		I only had three weeks to return them. I boldly claimed I would return them in one week. And I
+		did.
+	</span>
+	<span>
+		For the next few years, the librarians came to know my face well. I read all of the fantasy
+		series I could get my hands on: Harry Potter, Hunger Games, Percy Jackson, Uglies, The Ranger's
+		Apprentice, etc.
+	</span>
+	<span>Now, I'm writing my own!</span>
+</Section>
+
+<RolesSection />
+
+<FaqSection
+	faqs={[
+		{
+			question: 'What inspired you to write Reconnecting Realms?',
+			answer:
+				'I visited Norway to see the aurora in March 2025. While in Tromso, I visited a troll and folklore museum, where I saw a map showing different kinds of worlds. I sat at a bench looking at it, wishing there was a story about these other worlds. Then I made the goal of making it myself.'
+		},
+		{
+			question: 'Will you be writing more books other than Reconnecting Realms?',
+			answer:
+				"The Angel-Loving Prisoner will be the first book I publish, but it's actually the third book I've thought about writing. The first story I started was actually about parallel universes. I also started a memoir years ago about my experience as an Korean immigrant that I'd love to finish one day."
+		},
+		{
+			question: 'Is writing your full time job?',
+			answer:
+				"Right now, maybe, as I'm currently unemployed and focused on writing. I've worked professionally as a robotics engineer and full stack developer. I also stream on Twitch three times a week."
+		},
+		{
+			question: 'What else do you do in your free time?',
+			answer:
+				"When I'm not content creating or writing, I'm playing games like Deep Rock Galactic, Minecraft, and League. When I make money again, I want to continue traveling! I grew up on Korean dramas and now watch a lot of Second Try, Smosh, and Hermitcraft content."
+		}
+	]}
+/>

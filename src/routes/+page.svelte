@@ -3,7 +3,6 @@
 	import HeroSection from '#lib/components/hero-section.svelte';
 	import MailingListForm from '#lib/components/mailing-list-form.svelte';
 	import Section from '#lib/components/section.svelte';
-	import Button from '#lib/prime/button.svelte';
 	import ButtonLink from '#lib/components/button-link.svelte';
 </script>
 
@@ -29,7 +28,7 @@
 		</div>
 		<div class="flex gap-4">
 			<ButtonLink variant="primary" text="Explore the series" href="/reconnecting-realms" />
-			<Button variant="secondary" text="Get book news" />
+			<ButtonLink variant="secondary" text="Get book news" href="#newsletter" />
 		</div>
 	</div>
 </HeroSection>
@@ -42,9 +41,9 @@
 	{/snippet}
 	<div class="flex flex-col items-center gap-4">
 		<span class="text-center">
-			From a young age, Tiffany Noel Rae was a true bookworm and explorer, getting her hands on any
-			fantasy book she could find. True to her passion, she writes magical stories that blend
-			adventure and self growth.
+			From a young age, Noel was a true bookworm and explorer, getting her hands on any fantasy book
+			she could find. True to her passion, she writes magical stories that blend adventure and self
+			growth.
 		</span>
 		<ButtonLink text="Learn more" href="/about" variant="primary" />
 	</div>

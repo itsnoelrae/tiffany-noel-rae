@@ -11,5 +11,5 @@
 {:else if variant == 'secondary'}
 	<h2 class="text-3xl">{text}</h2>
 {:else if variant == 'tertiary'}
-	<h3 class="text-2xl">{text}</h3>
+	<h3 class="text-xl">{text}</h3>
 {/if}

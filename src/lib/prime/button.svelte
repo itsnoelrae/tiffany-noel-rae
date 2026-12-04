@@ -1,11 +1,12 @@
 <script lang="ts">
 	import type { ButtonType } from '#lib/utils/types.ts';
+	import type { ClassValue } from 'svelte/elements';
 
 	interface Props {
 		variant: ButtonType;
 		text: string;
 		onClick?: () => void;
-		extraClasses?: string;
+		extraClasses?: ClassValue;
 	}
 	const { variant, text, onClick, extraClasses }: Props = $props();
 </script>
@@ -15,9 +16,9 @@
 	class={[
 		'hover:cursor-pointer',
 		{ 'w-44 border border-white  bg-purple-700 py-1.5 text-white': variant == 'primary' },
-		{ 'w-44 border border-white  bg-white py-1.5 text-black': variant == 'secondary' },
+		{ 'w-44 border border-purple-700 bg-white py-1.5 text-black': variant == 'secondary' },
 		{ underline: variant == 'ghost' },
-		{ extraClasses }
+		extraClasses
 	]}
 >
 	{text}
