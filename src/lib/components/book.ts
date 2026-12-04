@@ -48,7 +48,7 @@ export const Flower = new Book(
 	2,
 	ReconnectingRealms,
 	'How far would you go to save a loved one?',
-	"Sarah's cat is diagnosed with a terminal illness. Her only hope is to go to Fyrzen's home realm. Running into a witch harboring a dangerous secret sends them into the dangerous forests of Petarria, in the middle of two fighting elven kingdoms."
+	"Sarah's cat is diagnosed with a terminal illness. Her only hope to save him is to go to Fyrzen's home realm. Running into a witch harboring a dangerous secret sends them into the dangerous forests of Petarria, in the middle of two fighting elven kingdoms."
 );
 export const Rider = new Book(
 	'The Wailing Sky Rider',
@@ -64,3 +64,7 @@ export const Tyrant = new Book(
 	ReconnectingRealms,
 	'Ideating...'
 );
+
+const books = [Prisoner, Flower, Rider, Tyrant];
+export const getBooksInSeries = (seriesName: string) =>
+	books.filter((book) => book.series?.name == seriesName);

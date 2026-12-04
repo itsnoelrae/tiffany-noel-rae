@@ -1,6 +1,6 @@
 <script lang="ts">
 	import Header from '#lib/prime/header.svelte';
-	import type { Book } from '#lib/components/book.ts';
+	import { getBooksInSeries, type Book } from '#lib/components/book.ts';
 	import ButtonLink from './button-link.svelte';
 	import ImageLink from './image-link.svelte';
 
@@ -8,6 +8,13 @@
 		book: Book;
 	}
 	const { book }: Props = $props();
+
+	const booksInSeries = $derived(getBooksInSeries(book.series?.name ?? ''));
+	const nextBook = $derived(
+		booksInSeries.find((bookInSeries) => {
+			if (book.order != undefined) return bookInSeries.order == book?.order + 1;
+		})
+	);
 </script>
 
 <div class="flex gap-12">
@@ -32,5 +39,8 @@
 			<ButtonLink variant="primary" text="Explore the series" href={book.series?.href ?? ''} />
 			<ButtonLink variant="secondary" text="Get book news" href="/" />
 		</div>
+		{#if book.series && nextBook}
+			<ButtonLink variant="ghost" text={`Next: ${nextBook?.title}`} href={nextBook?.href} />
+		{/if}
 	</div>
 </div>
