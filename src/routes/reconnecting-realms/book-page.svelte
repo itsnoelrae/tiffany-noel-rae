@@ -1,9 +1,10 @@
 <script lang="ts">
-	import BookSummary from '#lib/components/book-summary.svelte';
 	import HeroSection from '#lib/components/hero-section.svelte';
-	import { Book, Flower, getBooksInSeries, Prisoner, Rider, Tyrant } from '#lib/components/book.ts';
+	import { Book, getBooksInSeries } from '#lib/components/book.ts';
 	import BookCards from '#lib/components/book-cards.svelte';
-	import BookStatus from '#lib/components/book-status.svelte';
+	import { StatusProps } from '#lib/utils/status.ts';
+	import BookSummary from './book-summary.svelte';
+	import Divider from '#lib/components/divider.svelte';
 
 	interface Props {
 		book: Book;
@@ -15,10 +16,14 @@
 			? getBooksInSeries(book.series.name).filter((bookInSeries) => bookInSeries != book)
 			: []
 	);
+
+	const statusProps = $derived(StatusProps[book.status]);
 </script>
 
 <HeroSection>
 	<BookSummary {book} />
 </HeroSection>
-<BookStatus {book} />
+<div class={`flex justify-center py-2 ${statusProps.bgColor} ${statusProps.textColor}`}>
+	<span>Status: {book.status} - {statusProps.text}</span>
+</div>
 <BookCards title="Other Titles" books={otherTitles} />
