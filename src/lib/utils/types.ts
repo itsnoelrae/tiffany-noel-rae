@@ -7,3 +7,8 @@ export type ImageProps = {
 	alt: string;
 	size?: Size;
 };
+
+export type FAQ = {
+	question: string;
+	answer: string;
+};

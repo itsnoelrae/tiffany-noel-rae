@@ -5,7 +5,7 @@
 
 <Section title="Sign up for the newsletter" extraClasses="bg-gray-500 text-white">
 	{#snippet sideContent()}
-		<span class="text-center text-2xl"> Be the first to know when the book is released! </span>
+		<span class="w-40 text-center text-2xl"> Be the first to know when the book is released! </span>
 	{/snippet}
 	<span class="text-center">
 		Subscribe to get the latest book updates, exclusive content, and behind-the-scenes information.

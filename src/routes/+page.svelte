@@ -42,9 +42,9 @@
 	{/snippet}
 	<div class="flex flex-col items-center gap-4">
 		<span class="text-center">
-			From a young age, Tiffany Noel Rae was a true bookworm and explorer, getting her hands on any
-			fantasy book she could find. True to her passion, she writes magical stories that blend
-			adventure and self growth.
+			From a young age, Noel was a true bookworm and explorer, getting her hands on any fantasy book
+			she could find. True to her passion, she writes magical stories that blend adventure and self
+			growth.
 		</span>
 		<ButtonLink text="Learn more" href="/about" variant="primary" />
 	</div>

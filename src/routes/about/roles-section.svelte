@@ -8,6 +8,7 @@
 	interface RoleConfig {
 		label: Role;
 		src: string;
+		alt: string;
 		buttonText: string;
 		link: string;
 		description: string;
@@ -16,50 +17,56 @@
 		Author: {
 			label: 'Author',
 			src: '',
+			alt: '',
 			buttonText: '',
 			link: '',
 			description:
-				'From a young age, Noel was a true bookworm, getting her hands on any fantasy book she could find. True to her passion, she writes magical stories that blend adventure and self growth.'
+				'From a young age, I was a true bookworm, getting my hands on any fantasy book I could find. True to myself, I write magical stories that blend adventure and self growth.'
 		},
 		Streamer: {
 			label: 'Streamer',
 			src: '',
+			alt: '',
 			buttonText: '',
 			link: '',
 			description:
-				"During the pandemic, Noel turned to streaming as a creative outlet as she couldn't continue acting. You can find her yapping as a gaming and art variety streamer on Twitch as itsnoelrae."
+				"During the pandemic, I turned to streaming as a creative outlet when I couldn't continue acting. You can find me yapping as a gaming and art variety streamer on Twitch as itsnoelrae."
 		},
 		Engineer: {
 			label: 'Engineer',
 			src: '',
+			alt: '',
 			buttonText: '',
 			link: '',
 			description:
-				'With a mechanical engineering degree in hand, Noel is a robotics engineer turned full-stack developer. She made this website herself! Her goal is to make robots at home for fun.'
+				'With a mechanical engineering degree in hand, I am a robotics engineer turned full-stack developer. I made this website herself! My goal is to make robots at home for fun.'
 		},
 		Artist: {
 			label: 'Artist',
 			src: '',
+			alt: '',
 			buttonText: '',
 			link: '',
 			description:
-				"While Noel grew up doing pencil sketches, she's moved to digital art using her digital tablet. She likes to draw chibis and backgrounds, and often streams her drawing on her Twitch channel."
+				"While I grew up doing pencil sketches, I've moved to digital art using my digital tablet. I like to draw chibis and backgrounds on my Twitch channel."
 		},
 		Traveller: {
 			label: 'Traveller',
 			src: '',
+			alt: '',
 			buttonText: '',
 			link: '',
 			description:
-				"Growing up in a low-income family, Noel dreamed of exploring the world as a child. As an adult, she's travelled to so many countries, although she knows there's still so much of the world left to see."
+				"Growing up in a low-income family, I dreamed of visiting other places as a child. As an adult, I've travelled to so many countries, although I know there's still so much of the world left to see."
 		},
 		Photographer: {
 			label: 'Photographer',
 			src: '',
+			alt: '',
 			buttonText: '',
 			link: '',
 			description:
-				'Noel sees photos as captured memories. After getting her first DSLR as a gift from her husband, Noel used photography as a means to remember her travels. She practices travel, wildlife, and portrait photography.'
+				'I see photos as captured memories. After getting my first DSLR as a gift from my husband, I use photography as a means to remember my travels. I practice travel, wildlife, and portrait photography.'
 		}
 	} as const;
 
@@ -67,12 +74,12 @@
 	const changeRole = (role: Role) => {
 		current = role;
 	};
-	const currentDescription = $derived(RoleWithConfig[current].description);
+	const currentRole = $derived(RoleWithConfig[current]);
 </script>
 
 <Section sideFirst={true}>
 	{#snippet sideContent()}
-		<Image src={RoleWithConfig[current].src} alt="" />
+		<Image src={currentRole.src} alt={currentRole.alt} />
 	{/snippet}
 	<div class="flex flex-col gap-6">
 		<div class="flex gap-3">
@@ -90,5 +97,5 @@
 		</div>
 		<Divider />
 	</div>
-	<span class="text-center">{currentDescription}</span>
+	<span class="text-center">{currentRole.description}</span>
 </Section>

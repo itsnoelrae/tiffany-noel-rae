@@ -7,6 +7,7 @@
 	import Header from '#lib/prime/header.svelte';
 	import { Flower, Prisoner, Rider, Tyrant } from '#lib/components/book.ts';
 	import { ReconnectingRealms } from '#lib/components/series.ts';
+	import FaqSection from '#lib/components/faq-section.svelte';
 </script>
 
 <HeroSection>
@@ -36,3 +37,22 @@
 <Section title="Upcoming Titles">
 	<BookCards books={[Flower, Rider, Tyrant]} />
 </Section>
+<FaqSection
+	faqs={[
+		{
+			question: 'When is the first book coming out?',
+			answer:
+				"Good question. The goal is for presales to be up through Kickstarter before June 2026. Sign up for the newsletter to be the first to know when it's coming out for presale!"
+		},
+		{
+			question: 'Has writing for the following books started?',
+			answer:
+				'Noel signed up for Novel November 2026, where she finished the first draft of the second book in the series. Books 3 and 4 have rough summaries written up.'
+		},
+		{
+			question: 'How many books will there be in Reconnecting Realms?',
+			answer:
+				'Reconnecting Realms will have four books in the main series. I am also thinking of adding a prequel that actually talks about The Betrayal in detail.'
+		}
+	]}
+/>
