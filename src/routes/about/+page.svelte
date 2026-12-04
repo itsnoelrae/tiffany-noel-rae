@@ -1,5 +1,6 @@
 <script lang="ts">
 	import ButtonLink from '#lib/components/button-link.svelte';
+	import Divider from '#lib/components/divider.svelte';
 	import FaqSection from '#lib/components/faq-section.svelte';
 	import HeroSection from '#lib/components/hero-section.svelte';
 	import Section from '#lib/components/section.svelte';
@@ -15,13 +16,15 @@
 		{/snippet}
 		<Header text="Meet Tiffany Noel Rae" variant="primary" />
 		<Header text="Author of Reconnecting Realms" variant="secondary" />
+		<Divider />
 		From my childhood love of fantasy and lifelong passion for travel, I was always passionate about exploration
 		and adventure. I hope that through my writing, I can convey a feeling of childlike wonder even within
 		the harsher struggles of reality.
 		<div class="flex gap-4">
 			<ButtonLink variant="secondary" text="Explore series" href="/reconnecting-realms" />
-			<ButtonLink variant="primary" text="Get book news" href="/" />
+			<ButtonLink variant="primary" text="Get book news" href="/#newsletter" />
 		</div>
+		<ButtonLink variant="ghost" text="Read my Q&A" href="#qanda" />
 	</Section>
 </HeroSection>
 
@@ -85,7 +88,7 @@
 		{
 			question: 'What else do you do in your free time?',
 			answer:
-				"I have too many hobbies to count that it's actually horrible. I want to create travel vlogs, continue streaming on Twitch, make robots at home, and watch a lot of Second Try and Hermitcraft content."
+				"I have too many hobbies to count that it's actually horrible. I want to create travel vlogs, continue streaming on Twitch, make robots at home, and watch a lot of Second Try, Smosh, and Hermitcraft content."
 		}
 	]}
 />

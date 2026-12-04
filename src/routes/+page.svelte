@@ -3,7 +3,6 @@
 	import HeroSection from '#lib/components/hero-section.svelte';
 	import MailingListForm from '#lib/components/mailing-list-form.svelte';
 	import Section from '#lib/components/section.svelte';
-	import Button from '#lib/prime/button.svelte';
 	import ButtonLink from '#lib/components/button-link.svelte';
 </script>
 
@@ -29,7 +28,7 @@
 		</div>
 		<div class="flex gap-4">
 			<ButtonLink variant="primary" text="Explore the series" href="/reconnecting-realms" />
-			<Button variant="secondary" text="Get book news" />
+			<ButtonLink variant="secondary" text="Get book news" href="#newsletter" />
 		</div>
 	</div>
 </HeroSection>

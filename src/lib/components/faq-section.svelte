@@ -8,7 +8,7 @@
 	const { faqs }: Props = $props();
 </script>
 
-<Section title="FAQ">
+<Section title="FAQ" id="qanda">
 	{#each faqs as FAQ}
 		<div class="flex flex-col gap-2">
 			<span class="font-semibold">{FAQ.question}</span>

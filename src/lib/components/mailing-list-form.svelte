@@ -3,7 +3,7 @@
 	import Section from './section.svelte';
 </script>
 
-<Section title="Sign up for the newsletter" extraClasses="bg-gray-500 text-white">
+<Section id="newsletter" title="Sign up for the newsletter" extraClasses="bg-gray-500 text-white">
 	{#snippet sideContent()}
 		<span class="w-40 text-center text-2xl"> Be the first to know when the book is released! </span>
 	{/snippet}

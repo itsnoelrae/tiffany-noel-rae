@@ -4,6 +4,7 @@
 	import type { ClassValue } from 'svelte/elements';
 
 	interface Props {
+		id?: string;
 		title?: string;
 		children: Snippet;
 		sideContent?: Snippet;
@@ -12,6 +13,7 @@
 		extraClasses?: ClassValue;
 	}
 	const {
+		id,
 		title,
 		children,
 		sideContent,
@@ -21,7 +23,7 @@
 	}: Props = $props();
 </script>
 
-<div class={['flex flex-col items-center gap-4', { 'px-60 py-20': !inHero }, extraClasses]}>
+<div {id} class={['flex flex-col items-center gap-4', { 'px-60 py-20': !inHero }, extraClasses]}>
 	{#if title}
 		<Header text={title} variant="secondary" />
 	{/if}
