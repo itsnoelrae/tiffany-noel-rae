@@ -7,23 +7,39 @@
 		id?: string;
 		title?: string;
 		children: Snippet;
-		sideContent?: Snippet;
 		inHero?: boolean;
+		sideContent?: Snippet;
 		sideFirst?: boolean;
+		bgImg?: string;
+		bgAlt?: string;
+		bgClasses?: string;
 		extraClasses?: ClassValue;
 	}
 	const {
 		id,
 		title,
 		children,
-		sideContent,
 		inHero = false,
+		sideContent,
 		sideFirst = false,
+		bgImg,
+		bgAlt,
+		bgClasses,
 		extraClasses
 	}: Props = $props();
 </script>
 
-<div {id} class={['flex flex-col items-center gap-4', { 'px-60 py-20': !inHero }, extraClasses]}>
+<div
+	{id}
+	class={[
+		'relative flex flex-col items-center gap-4 overflow-hidden',
+		{ 'px-60 py-20': !inHero },
+		extraClasses
+	]}
+>
+	{#if bgImg}
+		<img src={bgImg} alt={bgAlt} class={['absolute -z-10 object-cover', bgClasses]} />
+	{/if}
 	{#if title}
 		<Header text={title} variant="secondary" />
 	{/if}

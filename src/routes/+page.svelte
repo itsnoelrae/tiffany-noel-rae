@@ -7,7 +7,11 @@
 	import auroraDrawing from '#lib/assets/prisoner/aurora_drawing.png';
 </script>
 
-<HeroSection bgImg={auroraDrawing} scrolling={true}>
+<HeroSection
+	bgImg={auroraDrawing}
+	bgAlt="a snowy field underneath a green aurora coming out of the trees in the distance"
+	bgClasses="h-full animate-img-slide motion-reduce:animate-none"
+>
 	<div class="flex flex-col gap-4">
 		<div class="flex flex-col items-center gap-1">
 			<span class="text-2xl">INTRODUCING</span>

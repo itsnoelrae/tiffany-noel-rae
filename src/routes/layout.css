@@ -5,14 +5,14 @@ html {
 }
 
 @theme {
-	--animate-bg-slide: bg-slide 30s ease-in-out infinite alternate;
+	--animate-img-slide: img-slide 30s ease-in-out infinite alternate;
 
-	@keyframes bg-slide {
+	@keyframes img-slide {
 		from {
-			background-position: 0% 50%;
+			object-position: 0% 50%;
 		}
 		to {
-			background-position: 100% 50%;
+			object-position: 100% 50%;
 		}
 	}
 }
