@@ -4,9 +4,10 @@
 	import MailingListForm from '#lib/components/mailing-list-form.svelte';
 	import Section from '#lib/components/section.svelte';
 	import ButtonLink from '#lib/components/button-link.svelte';
+	import auroraDrawing from '#lib/assets/prisoner/aurora_drawing.png';
 </script>
 
-<HeroSection>
+<HeroSection bgImg={auroraDrawing} scrolling={true}>
 	<div class="flex flex-col gap-4">
 		<div class="flex flex-col items-center gap-1">
 			<span class="text-2xl">INTRODUCING</span>
