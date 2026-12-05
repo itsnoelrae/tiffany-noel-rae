@@ -1,3 +1,4 @@
+import PrisonerCover from '#lib/assets/prisoner/prisoner_cover.png';
 import { Status } from '#lib/utils/status.ts';
 import { normalizeName } from '#lib/utils/utils.ts';
 import { ReconnectingRealms, type Series } from './series';
@@ -11,6 +12,7 @@ export class Book {
 	summary?: string;
 	normalized: string;
 	src?: string;
+	alt?: string;
 	href: string;
 
 	constructor(
@@ -40,7 +42,8 @@ export const Prisoner = new Book(
 	1,
 	ReconnectingRealms,
 	'What would you do after discovering a 3000-year-old secret?',
-	'Fyrzen gets assigned to a mission to reconcile relationships between the gods and elves after three millenia. Desperate to prove herself, Fyrzen prepares for everything but running into Sarah, an angel who keeps calling herself a human.'
+	'Fyrzen gets assigned to a mission to reconcile relationships between the gods and elves after three millenia. Desperate to prove herself, Fyrzen prepares for everything but running into Sarah, an angel who keeps calling herself a human.',
+	PrisonerCover
 );
 export const Flower = new Book(
 	"The Fairies' Secret Flower",

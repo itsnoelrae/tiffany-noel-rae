@@ -14,7 +14,7 @@
 <button
 	onclick={onClick}
 	class={[
-		'hover:cursor-pointer',
+		'rounded hover:cursor-pointer',
 		{ 'w-44 border border-white  bg-purple-700 py-1.5 text-white': variant == 'primary' },
 		{ 'w-44 border border-purple-700 bg-white py-1.5 text-black': variant == 'secondary' },
 		{ underline: variant == 'ghost' },

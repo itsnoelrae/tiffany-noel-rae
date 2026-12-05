@@ -20,7 +20,7 @@
 
 <div class="flex gap-12">
 	<ImageLink
-		src="/images/angel-loving-prisoner-cover.png"
+		src={book.src}
 		alt="The Angel-Loving Prisoner Book Cover"
 		href={book.href}
 		size="large"

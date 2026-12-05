@@ -5,12 +5,14 @@
 	import Section from '#lib/components/section.svelte';
 	import ButtonLink from '#lib/components/button-link.svelte';
 	import auroraDrawing from '#lib/assets/prisoner/aurora_drawing.png';
+	import { Flower, Prisoner } from '#lib/components/book.ts';
 </script>
 
 <HeroSection
 	bgImg={auroraDrawing}
 	bgAlt="a snowy field underneath a green aurora coming out of the trees in the distance"
 	bgClasses="h-full animate-img-slide motion-reduce:animate-none"
+	extraClasses="text-white"
 >
 	<div class="flex flex-col gap-4">
 		<div class="flex flex-col items-center gap-1">
@@ -25,11 +27,8 @@
 	</div>
 	<div class="flex flex-col items-center gap-4">
 		<div class="flex gap-8">
-			<Image
-				src="/images/angel-loving-prisoner-cover.png"
-				alt="The Angel-Loving Prisoner Book Cover"
-			/>
-			<Image src="/images/poisonous-witch.png" alt="Reconnecting Realms Book Cover" />
+			<Image src={Prisoner.src ?? ''} alt={`${Prisoner.title} Book Cover`} />
+			<Image src={Flower.src ?? ''} alt={`${Flower.title} Book Cover`} />
 		</div>
 		<div class="flex gap-4">
 			<ButtonLink variant="primary" text="Explore the series" href="/reconnecting-realms" />

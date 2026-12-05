@@ -16,7 +16,7 @@
 		{#each books as book}
 			<div class="flex flex-col items-center gap-2 border border-white p-2">
 				<ImageLink
-					src={`/images/${book.normalized}-cover.png`}
+					src={book.src}
 					alt={`${book.title} Cover`}
 					href={`/reconnecting-realms/${book.normalized}`}
 				/>

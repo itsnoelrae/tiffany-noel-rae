@@ -2,7 +2,7 @@
 	import type { Size } from '#lib/utils/types.ts';
 
 	interface Props {
-		src: string;
+		src?: string;
 		alt: string;
 		size?: Size;
 	}

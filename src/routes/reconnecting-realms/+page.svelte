@@ -1,4 +1,5 @@
 <script lang="ts">
+	import aurora from '#lib/assets/prisoner/aurora.JPG';
 	import BookCards from '#lib/components/book-cards.svelte';
 	import ButtonLink from '#lib/components/button-link.svelte';
 	import HeroSection from '#lib/components/hero-section.svelte';
@@ -11,7 +12,7 @@
 	import Image from '#lib/prime/image.svelte';
 </script>
 
-<HeroSection>
+<HeroSection bgImg={aurora} extraClasses="text-white">
 	<div class="flex flex-col gap-4">
 		<Header variant="primary" text={ReconnectingRealms.name.toUpperCase()} />
 		<span>{ReconnectingRealms.hook}</span>
@@ -23,7 +24,7 @@
 	<Section sideFirst={true} inHero={true}>
 		{#snippet sideContent()}
 			<ImageLink
-				src="/images/angel-loving-prisoner-cover.png"
+				src={Prisoner.src}
 				alt="The Angel-Loving Prisoner Book Cover"
 				href={Prisoner.href}
 			/>
