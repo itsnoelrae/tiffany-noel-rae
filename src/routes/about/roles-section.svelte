@@ -1,6 +1,9 @@
 <script lang="ts">
 	import lake from '#lib/assets/author/lake_with_mountains.jpg';
 	import Chibi from '#lib/assets/author/noel_rae_chibi.png';
+	import Author from '#lib/assets/author/noel_rae_lake.jpg';
+	import Streamer from '#lib/assets/author/noel_rae_sitting.jpg';
+	import Engineer from '#lib/assets/author/noel_train_track.jpg';
 	import Photographer from '#lib/assets/author/noel_rae_photographer.jpg';
 	import Travel from '#lib/assets/author/noel_rae_travel.jpg';
 	import Button from '#lib/prime/button.svelte';
@@ -22,8 +25,8 @@
 	const RoleWithConfig: Record<Role, RoleConfig> = {
 		Author: {
 			label: 'Author',
-			src: '',
-			alt: '',
+			src: Author,
+			alt: 'Noel looking out on a lake sitting on a raised platform',
 			buttonText: 'Explore the series',
 			buttonLink: '/reconnecting-realms',
 			description:
@@ -31,8 +34,8 @@
 		},
 		Streamer: {
 			label: 'Streamer',
-			src: '',
-			alt: '',
+			src: Streamer,
+			alt: 'Noel kneeling and smiling',
 			buttonText: 'Twitch',
 			buttonLink: 'https://twitch.tv/itsnoelrae',
 			newTab: true,
@@ -41,8 +44,8 @@
 		},
 		Engineer: {
 			label: 'Engineer',
-			src: '',
-			alt: '',
+			src: Engineer,
+			alt: 'Noel posing while standing on train tracks',
 			buttonText: 'Coming Soon',
 			buttonLink: '',
 			description:

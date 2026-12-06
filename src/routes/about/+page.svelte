@@ -2,8 +2,8 @@
 	import Beach from '#lib/assets/author/beach.jpg';
 	import Eclipse from '#lib/assets/author/eclipse.jpg';
 	import Nyc from '#lib/assets/author/new_york_city.jpg';
-	import StarrySky from '#lib/assets/author/starry_sky.jpg';
 	import Headshot from '#lib/assets/author/noel_rae_headshot.jpg';
+	import StarrySky from '#lib/assets/author/starry_sky.jpg';
 	import AuthorPeace from '#lib/assets/author/noel_rae_peace_sign.jpg';
 	import SnowyTrees from '#lib/assets/snow_trees.jpg';
 	import ButtonLink from '#lib/components/button-link.svelte';
@@ -29,7 +29,9 @@
 		From my childhood love of fantasy and lifelong dreams of travel, I was always passionate about exploration
 		and adventure. I hope that through my writing, I can convey a feeling of childlike wonder even within
 		the harsher struggles of reality.
-		<span class="text-sm"></span>
+		<span class="text-sm text-gray-300">
+			When I'm not writing, you can find me streaming on Twitch or playing games.
+		</span>
 		<div class="flex gap-4">
 			<ButtonLink variant="secondary" text="Explore series" href="/reconnecting-realms" />
 			<ButtonLink variant="primary" text="Get book news" href="/#newsletter" />
@@ -111,7 +113,7 @@
 			/>
 			will be the first book I publish, but it's actually the third book I've thought about writing. The
 			first story I started was actually about parallel universes. I also started a memoir years ago about
-			my experience as an Korean immigrant that I'd love to finish one day."
+			my experience as an Korean immigrant that I'd love to finish one day.
 		</span>
 	</Faq>
 	<Faq question="Is writing your full time job?">
