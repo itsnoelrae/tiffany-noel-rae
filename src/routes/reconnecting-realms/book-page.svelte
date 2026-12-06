@@ -20,7 +20,7 @@
 	const statusProps = $derived(StatusProps[book.status]);
 </script>
 
-<HeroSection {bgImg} isBgImgVideo={true}>
+<HeroSection {bgImg} isBgImgVideo={true} needsContentBg={true}>
 	<BookSummary {book} />
 </HeroSection>
 <div class={`flex justify-center py-2 ${statusProps.bgColor} ${statusProps.textColor}`}>

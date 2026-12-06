@@ -18,7 +18,7 @@
 	);
 </script>
 
-<div class="flex gap-12 rounded bg-white/60 p-4">
+<div class="flex gap-12">
 	<ImageLink
 		src={book.coverSrc}
 		alt="The Angel-Loving Prisoner Book Cover"

@@ -38,7 +38,7 @@
 		</div>
 		<div class="flex gap-4">
 			<ButtonLink variant="primary" text="Read more" href={Prisoner.href} />
-			<ButtonLink variant="secondary" text="Get book news" href="/" />
+			<ButtonLink variant="secondary" text="Get book news" href="/#newsletter" />
 		</div>
 	</Section>
 </HeroSection>

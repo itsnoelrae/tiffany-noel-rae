@@ -1,4 +1,5 @@
 <script lang="ts">
+	import nyc from '#lib/assets/author/new_york_city.jpg';
 	import authorPeace from '#lib/assets/author/noel_rae_peace_sign.jpg';
 	import ButtonLink from '#lib/components/button-link.svelte';
 	import Divider from '#lib/components/divider.svelte';
@@ -30,7 +31,13 @@
 	</Section>
 </HeroSection>
 
-<Section title="Who Am I?" sideFirst={true}>
+<Section
+	title="Who Am I?"
+	sideFirst={true}
+	bgImg={nyc}
+	bgClasses="object-center inset-0 w-full h-full"
+	needsContentBg={true}
+>
 	{#snippet sideContent()}
 		<Image src={authorPeace} alt="Noel with a red shirt posing with a peace sign." />
 	{/snippet}
