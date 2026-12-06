@@ -21,7 +21,7 @@
 				class="flex w-58 flex-col items-center gap-2 rounded border-3 border-white p-4 text-white"
 			>
 				<ImageLink
-					src={book.src}
+					src={book.coverSrc}
 					alt={`${book.title} Cover`}
 					href={`/reconnecting-realms/${book.normalized}`}
 				/>

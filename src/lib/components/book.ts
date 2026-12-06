@@ -1,4 +1,5 @@
 import PrisonerCover from '#lib/assets/prisoner/prisoner_cover.png';
+import ComingSoon from '#lib/assets/coming_soon.png';
 import { Status } from '#lib/utils/status.ts';
 import { normalizeName } from '#lib/utils/utils.ts';
 import { ReconnectingRealms, type Series } from './series';
@@ -6,6 +7,7 @@ import { ReconnectingRealms, type Series } from './series';
 export class Book {
 	title: string;
 	status: Status;
+	coverSrc: string;
 
 	// for aesthetics
 	topColor: string;
@@ -16,23 +18,23 @@ export class Book {
 	hook?: string;
 	summary?: string;
 	normalized: string;
-	src?: string;
 	alt?: string;
 	href: string;
 
 	constructor(
 		title: string,
 		status: Status,
+		coverSrc: string,
 		topColor: string, // from color i.e. from-color-value
 		bottomColor: string, // to color i.e. to-color-value
 		order?: number,
 		series?: Series,
 		hook?: string,
-		summary?: string,
-		src?: string
+		summary?: string
 	) {
 		this.title = title;
 		this.status = status;
+		this.coverSrc = coverSrc;
 		this.topColor = topColor;
 		this.bottomColor = bottomColor;
 		this.order = order;
@@ -41,24 +43,24 @@ export class Book {
 		this.summary = summary;
 		this.normalized = normalizeName(title);
 		this.href = `${this.series ? normalizeName(this.series.href) : ''}/${this.normalized}`;
-		this.src = src;
 	}
 }
 
 export const Prisoner = new Book(
 	'The Angel-Loving Prisoner',
 	Status.revising,
+	PrisonerCover,
 	'to-fuchsia-300',
 	'from-indigo-800',
 	1,
 	ReconnectingRealms,
 	'What would you do after discovering a 3000-year-old secret?',
-	'Fyrzen gets assigned to a mission to reconcile relationships between the gods and elves after three millenia. Desperate to prove herself, Fyrzen prepares for everything but running into Sarah, an angel who keeps calling herself a human.',
-	PrisonerCover
+	'Fyrzen gets assigned to a mission to reconcile relationships between the gods and elves after three millenia. Desperate to prove herself, Fyrzen prepares for everything but running into Sarah, an angel who keeps calling herself a human.'
 );
 export const Flower = new Book(
 	"The Fairies' Secret Flower",
 	Status.drafting,
+	ComingSoon,
 	'to-lime-400',
 	'from-green-800',
 	2,
@@ -69,6 +71,7 @@ export const Flower = new Book(
 export const Rider = new Book(
 	'The Wailing Sky Rider',
 	Status.ideating,
+	ComingSoon,
 	'to-cyan-300',
 	'from-teal-900',
 	3,
@@ -78,6 +81,7 @@ export const Rider = new Book(
 export const Tyrant = new Book(
 	'The Fiery Dragon Tyrant',
 	Status.ideating,
+	ComingSoon,
 	'to-orange-400',
 	'from-red-900',
 	4,
