@@ -9,7 +9,6 @@
 	id="newsletter"
 	title="Sign up for the newsletter"
 	bgImg={footsteps}
-	bgClasses="inset-0"
 	extraClasses="text-white"
 >
 	{#snippet sideContent()}

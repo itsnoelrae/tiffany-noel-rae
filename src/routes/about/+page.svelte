@@ -35,7 +35,7 @@
 	title="Who Am I?"
 	sideFirst={true}
 	bgImg={nyc}
-	bgClasses="object-center inset-0 w-full h-full"
+	bgClasses="object-center"
 	needsContentBg={true}
 >
 	{#snippet sideContent()}

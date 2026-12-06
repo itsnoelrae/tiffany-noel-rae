@@ -39,7 +39,7 @@
 	<div
 		class={[
 			'flex w-200 flex-col items-center gap-12',
-			{ 'rounded bg-white/70 px-4 py-6': needsContentBg }
+			{ 'rounded bg-white/80 px-4 py-6': needsContentBg }
 		]}
 	>
 		{@render children()}

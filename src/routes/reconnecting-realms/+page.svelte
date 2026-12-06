@@ -1,4 +1,5 @@
 <script lang="ts">
+	import skylineDrawing from '#lib/assets/city_skyline_drawing.png';
 	import aurora from '#lib/assets/prisoner/aurora.jpg';
 	import BookCards from '#lib/components/book-cards.svelte';
 	import ButtonLink from '#lib/components/button-link.svelte';
@@ -42,17 +43,16 @@
 		</div>
 	</Section>
 </HeroSection>
-<Section title="Lore">
-	{#snippet sideContent()}
-		<Image src="" alt="" />
-	{/snippet}
+<Section title="Lore" bgImg={skylineDrawing} needsContentBg={true} extraClasses="min-h-125">
 	<span>
 		In the distant past, angels worked with creatures of all kinds. Living in the only realm that
 		had portals to all the others, angels were the creatures of communication and transportation.
 		When the angels realized how much power and control they had, they betrayed everyone else by
-		skimming off of trades and seeding distrust. War erupted, causing many lives to be lost before
-		the angels were finally caught. As punishment, they lost not only their powers, but their
-		memories as well.
+		skimming off of trades and seeding distrust.
+	</span>
+	<span>
+		War erupted, causing many lives to be lost before the angels were finally caught. As punishment,
+		they lost not only their powers, but their memories as well.
 	</span>
 	<span> 3000 years later, the angels live on Earth, calling themselves humans.</span>
 </Section>

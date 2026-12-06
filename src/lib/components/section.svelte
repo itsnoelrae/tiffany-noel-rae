@@ -29,11 +29,15 @@
 	}: Props = $props();
 </script>
 
-<div {id} class={['relative  overflow-hidden', { 'px-60 py-20': !inHero }, extraClasses]}>
+<div {id} class={['relative overflow-hidden', { 'px-60 py-20': !inHero }, extraClasses]}>
 	{#if bgImg}
-		<img src={bgImg} alt="" class={['absolute -z-10 object-cover', bgClasses]} />
+		<img
+			src={bgImg}
+			alt=""
+			class={['absolute inset-0 -z-10 h-full w-full object-cover', bgClasses]}
+		/>
 	{/if}
-	<div class={['flex flex-col items-center gap-4', { 'rounded bg-white/70 p-4': needsContentBg }]}>
+	<div class={['flex flex-col items-center gap-4', { 'rounded bg-white/80 p-4': needsContentBg }]}>
 		{#if title}
 			<Header text={title} variant="secondary" />
 		{/if}

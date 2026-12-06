@@ -38,7 +38,7 @@
 
 <MailingListForm />
 
-<Section title="About Tiffany Noel Rae" sideFirst={true}>
+<Section title="About Tiffany Noel Rae" sideFirst={true} extraClasses="bg-black text-white">
 	{#snippet sideContent()}
 		<Image src="/images/tiffany-noel-rae.png" alt="Tiffany Noel Rae" />
 	{/snippet}
