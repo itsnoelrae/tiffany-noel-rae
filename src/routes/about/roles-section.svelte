@@ -1,4 +1,7 @@
 <script lang="ts">
+	import Chibi from '#lib/assets/author/noel_rae_chibi.png';
+	import Photographer from '#lib/assets/author/noel_rae_photographer.jpg';
+	import Travel from '#lib/assets/author/noel_rae_travel.jpg';
 	import Button from '#lib/prime/button.svelte';
 	import Divider from '#lib/components/divider.svelte';
 	import Section from '#lib/components/section.svelte';
@@ -46,8 +49,8 @@
 		},
 		Artist: {
 			label: 'Artist',
-			src: '',
-			alt: '',
+			src: Chibi,
+			alt: 'a chibi drawing with purple eyes, purple hair, and a light blue hoodie',
 			buttonText: 'Twitch',
 			buttonLink: 'https://twitch.tv/itsnoelrae',
 			newTab: true,
@@ -56,8 +59,8 @@
 		},
 		Traveller: {
 			label: 'Traveller',
-			src: '',
-			alt: '',
+			src: Travel,
+			alt: "Noel's back as she looks out to the water from a platform",
 			buttonText: 'Travelneers YouTube',
 			buttonLink: 'https://www.youtube.com/@travelneers4537',
 			newTab: true,
@@ -66,8 +69,8 @@
 		},
 		Photographer: {
 			label: 'Photographer',
-			src: '',
-			alt: '',
+			src: Photographer,
+			alt: 'Noel holding a camera pointing to the left',
 			buttonText: 'Photography IG',
 			buttonLink: 'https://instagram.com/streamersnapshots',
 			description:

@@ -1,4 +1,5 @@
 <script lang="ts">
+	import authorPeace from '#lib/assets/author/noel_rae_peace_sign.jpg';
 	import ButtonLink from '#lib/components/button-link.svelte';
 	import Divider from '#lib/components/divider.svelte';
 	import FaqSection from '#lib/components/faq-section.svelte';
@@ -31,7 +32,7 @@
 
 <Section title="Who Am I?" sideFirst={true}>
 	{#snippet sideContent()}
-		<Image src="" alt="" />
+		<Image src={authorPeace} alt="Noel with a red shirt posing with a peace sign." />
 	{/snippet}
 	<Header variant="tertiary" text="Hello! I'm Noel" />
 	<span>
