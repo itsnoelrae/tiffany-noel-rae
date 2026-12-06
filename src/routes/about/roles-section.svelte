@@ -1,4 +1,11 @@
 <script lang="ts">
+	import lake from '#lib/assets/author/lake_with_mountains.jpg';
+	import Chibi from '#lib/assets/author/noel_rae_chibi.png';
+	import Author from '#lib/assets/author/noel_rae_lake.jpg';
+	import Streamer from '#lib/assets/author/noel_rae_sitting.jpg';
+	import Engineer from '#lib/assets/author/noel_train_track.jpg';
+	import Photographer from '#lib/assets/author/noel_rae_photographer.jpg';
+	import Travel from '#lib/assets/author/noel_rae_travel.jpg';
 	import Button from '#lib/prime/button.svelte';
 	import Divider from '#lib/components/divider.svelte';
 	import Section from '#lib/components/section.svelte';
@@ -18,8 +25,8 @@
 	const RoleWithConfig: Record<Role, RoleConfig> = {
 		Author: {
 			label: 'Author',
-			src: '',
-			alt: '',
+			src: Author,
+			alt: 'Noel looking out on a lake sitting on a raised platform',
 			buttonText: 'Explore the series',
 			buttonLink: '/reconnecting-realms',
 			description:
@@ -27,8 +34,8 @@
 		},
 		Streamer: {
 			label: 'Streamer',
-			src: '',
-			alt: '',
+			src: Streamer,
+			alt: 'Noel kneeling and smiling',
 			buttonText: 'Twitch',
 			buttonLink: 'https://twitch.tv/itsnoelrae',
 			newTab: true,
@@ -37,8 +44,8 @@
 		},
 		Engineer: {
 			label: 'Engineer',
-			src: '',
-			alt: '',
+			src: Engineer,
+			alt: 'Noel posing while standing on train tracks',
 			buttonText: 'Coming Soon',
 			buttonLink: '',
 			description:
@@ -46,18 +53,18 @@
 		},
 		Artist: {
 			label: 'Artist',
-			src: '',
-			alt: '',
+			src: Chibi,
+			alt: 'a chibi drawing with purple eyes, purple hair, and a light blue hoodie',
 			buttonText: 'Twitch',
 			buttonLink: 'https://twitch.tv/itsnoelrae',
 			newTab: true,
 			description:
-				"While I grew up doing pencil sketches, I've moved to digital art using my digital tablet. I like to draw chibis and backgrounds on my Twitch channel."
+				"While I grew up doing pencil sketches, I've moved to digital art using my digital tablet. I like to draw chibis and backgrounds on my Twitch channel. All art on this website is done by me!"
 		},
 		Traveller: {
 			label: 'Traveller',
-			src: '',
-			alt: '',
+			src: Travel,
+			alt: "Noel's back as she looks out to the water from a platform",
 			buttonText: 'Travelneers YouTube',
 			buttonLink: 'https://www.youtube.com/@travelneers4537',
 			newTab: true,
@@ -66,12 +73,12 @@
 		},
 		Photographer: {
 			label: 'Photographer',
-			src: '',
-			alt: '',
+			src: Photographer,
+			alt: 'Noel holding a camera pointing to the left',
 			buttonText: 'Photography IG',
 			buttonLink: 'https://instagram.com/streamersnapshots',
 			description:
-				'I see photos as captured memories. After getting my first DSLR as a gift from my husband, I use photography as a means to remember my travels. I practice travel, wildlife, and portrait photography.'
+				'I see photos as captured memories. After getting my DSLR from my husband, I bring it on all my travels. I also wildlife and portrait photography. All photography on this webiste is done by me!'
 		}
 	} as const;
 
@@ -82,7 +89,7 @@
 	const currentRole = $derived(RoleWithConfig[current]);
 </script>
 
-<Section sideFirst={true}>
+<Section sideFirst={true} bgImg={lake}>
 	{#snippet sideContent()}
 		<Image src={currentRole.src} alt={currentRole.alt} />
 	{/snippet}

@@ -1,17 +1,21 @@
 <script lang="ts">
+	import SkylineDrawing from '#lib/assets/city_skyline_drawing.png';
+	import StarryMountain from '#lib/assets/starry_mountain.jpg';
+	import Aurora from '#lib/assets/prisoner/aurora.jpg';
 	import BookCards from '#lib/components/book-cards.svelte';
 	import ButtonLink from '#lib/components/button-link.svelte';
 	import HeroSection from '#lib/components/hero-section.svelte';
 	import ImageLink from '#lib/components/image-link.svelte';
 	import Section from '#lib/components/section.svelte';
-	import { Flower, Prisoner, Rider, Tyrant } from '#lib/components/book.ts';
-	import { ReconnectingRealms } from '#lib/components/series.ts';
-	import FaqSection from '#lib/components/faq-section.svelte';
+	import { Flower, Prisoner, Rider, Tyrant } from '#lib/components/books/book.ts';
+	import { ReconnectingRealms } from '#lib/components/books/series.ts';
+	import FaqSection from '#lib/components/faq/faq-section.svelte';
+	import FAQ from '#lib/components/faq/faq.svelte';
 	import Header from '#lib/prime/header.svelte';
-	import Image from '#lib/prime/image.svelte';
+	import Link from '#lib/prime/link.svelte';
 </script>
 
-<HeroSection>
+<HeroSection bgImg={Aurora} extraClasses="text-white">
 	<div class="flex flex-col gap-4">
 		<Header variant="primary" text={ReconnectingRealms.name.toUpperCase()} />
 		<span>{ReconnectingRealms.hook}</span>
@@ -23,7 +27,7 @@
 	<Section sideFirst={true} inHero={true}>
 		{#snippet sideContent()}
 			<ImageLink
-				src="/images/angel-loving-prisoner-cover.png"
+				src={Prisoner.coverSrc}
 				alt="The Angel-Loving Prisoner Book Cover"
 				href={Prisoner.href}
 			/>
@@ -37,41 +41,53 @@
 		</div>
 		<div class="flex gap-4">
 			<ButtonLink variant="primary" text="Read more" href={Prisoner.href} />
-			<ButtonLink variant="secondary" text="Get book news" href="/" />
+			<ButtonLink variant="secondary" text="Get book news" href="/#newsletter" />
 		</div>
 	</Section>
 </HeroSection>
-<Section title="Lore">
-	{#snippet sideContent()}
-		<Image src="" alt="" />
-	{/snippet}
+<Section
+	title="Lore"
+	bgImg={SkylineDrawing}
+	needsContentBg={true}
+	contentBgClasses="!bg-black/70"
+	extraClasses="min-h-125 text-white"
+>
 	<span>
 		In the distant past, angels worked with creatures of all kinds. Living in the only realm that
 		had portals to all the others, angels were the creatures of communication and transportation.
 		When the angels realized how much power and control they had, they betrayed everyone else by
-		skimming off of trades and seeding distrust. War erupted, causing many lives to be lost before
-		the angels were finally caught. As punishment, they lost not only their powers, but their
-		memories as well.
+		skimming off of trades and seeding distrust.
+	</span>
+	<span>
+		War erupted, causing many lives to be lost before the angels were finally caught. As punishment,
+		they lost not only their powers, but their memories as well.
 	</span>
 	<span> 3000 years later, the angels live on Earth, calling themselves humans.</span>
 </Section>
-<BookCards title="Upcoming Titles" books={[Flower, Rider, Tyrant]} />
-<FaqSection
-	faqs={[
-		{
-			question: 'When is the first book coming out?',
-			answer:
-				"Good question. The goal is for presales to be up through Kickstarter before June 2026. Sign up for the newsletter to be the first to know when it's coming out for presale!"
-		},
-		{
-			question: 'Has writing for the following books started?',
-			answer:
-				'Noel signed up for Novel November 2026, where she finished the first draft of the second book in the series. Books 3 and 4 have rough summaries written up.'
-		},
-		{
-			question: 'How many books will there be in Reconnecting Realms?',
-			answer:
-				'Reconnecting Realms will have four books in the main series. Depending on popularity, there might be a prequel that actually talks about The Betrayal in detail.'
-		}
-	]}
+<BookCards
+	title="Upcoming Titles"
+	books={[Flower, Rider, Tyrant]}
+	bottomColor="from-black"
+	topColor="to-green-200"
 />
+<FaqSection bgImg={StarryMountain} extraClasses="text-white">
+	<FAQ question="When is the first book coming out?">
+		<span>
+			Good question. The goal is for presales to be up through Kickstarter before June 2026. Sign up
+			for the <Link href="/#newsletter" class="underline" text="newsletter" /> to be the first to know
+			when it's coming out for presale!
+		</span>
+	</FAQ>
+	<FAQ question="How many books will there be in Reconnecting Realms?">
+		<span>
+			Reconnecting Realms will have four books in the main series. Depending on popularity, there
+			might be a prequel that actually talks about The Betrayal in detail.
+		</span>
+	</FAQ>
+	<FAQ question="Has writing for the following books started?">
+		<span>
+			Noel signed up for Novel November 2026, when she wrote the first draft of the second book in
+			the series! Books 3 and 4 have rough summaries written up.
+		</span>
+	</FAQ>
+</FaqSection>

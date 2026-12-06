@@ -1,6 +1,6 @@
 <script lang="ts">
+	import ComingSoon from '#lib/assets/coming_soon.png';
 	import HeroSection from '#lib/components/hero-section.svelte';
-	import Header from '#lib/prime/header.svelte';
 </script>
 
-<HeroSection><Header variant="primary" text="Coming soon" /></HeroSection>
+<HeroSection bgImg={ComingSoon} bgClasses="!object-contain"><div></div></HeroSection>

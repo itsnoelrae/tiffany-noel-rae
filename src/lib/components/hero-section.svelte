@@ -1,14 +1,47 @@
 <script lang="ts">
 	import type { Snippet } from 'svelte';
+	import type { ClassValue } from 'svelte/elements';
 
 	interface Props {
+		bgImg?: string;
+		needsContentBg?: boolean;
+		isBgImgVideo?: boolean;
+		bgClasses?: string;
 		children: Snippet;
+		extraClasses?: ClassValue;
 	}
-	const { children }: Props = $props();
+	const {
+		bgImg,
+		needsContentBg = false,
+		isBgImgVideo = false,
+		bgClasses,
+		children,
+		extraClasses
+	}: Props = $props();
 </script>
 
-<div class="flex h-160 items-center justify-center bg-black py-10 text-white">
-	<div class="flex w-200 flex-col items-center gap-12">
+<div
+	class={['relative flex h-160 items-center justify-center overflow-hidden py-10', extraClasses]}
+>
+	{#if bgImg && isBgImgVideo}
+		<video
+			src={bgImg}
+			aria-hidden="true"
+			class={['absolute -z-10 h-full w-full object-cover', bgClasses]}
+			autoplay
+			muted
+			loop
+			playsinline
+		></video>
+	{:else if bgImg}
+		<img src={bgImg} alt="" class={['absolute -z-10 h-full w-full object-cover', bgClasses]} />
+	{/if}
+	<div
+		class={[
+			'flex w-200 flex-col items-center gap-12',
+			{ 'rounded bg-white/80 px-4 py-6': needsContentBg }
+		]}
+	>
 		{@render children()}
 	</div>
 </div>

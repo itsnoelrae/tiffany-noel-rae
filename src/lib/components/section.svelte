@@ -7,39 +7,62 @@
 		id?: string;
 		title?: string;
 		children: Snippet;
-		sideContent?: Snippet;
+		needsContentBg?: boolean;
+		contentBgClasses?: string;
 		inHero?: boolean;
+		sideContent?: Snippet;
 		sideFirst?: boolean;
+		bgImg?: string;
+		bgClasses?: string;
 		extraClasses?: ClassValue;
 	}
 	const {
 		id,
 		title,
 		children,
-		sideContent,
+		needsContentBg,
+		contentBgClasses,
 		inHero = false,
+		sideContent,
 		sideFirst = false,
+		bgImg,
+		bgClasses,
 		extraClasses
 	}: Props = $props();
 </script>
 
-<div {id} class={['flex flex-col items-center gap-4', { 'px-60 py-20': !inHero }, extraClasses]}>
-	{#if title}
-		<Header text={title} variant="secondary" />
+<div {id} class={['relative overflow-hidden', { 'px-60 py-20': !inHero }, extraClasses]}>
+	{#if bgImg}
+		<img
+			src={bgImg}
+			alt=""
+			class={['absolute inset-0 -z-10 h-full w-full object-cover', bgClasses]}
+		/>
 	{/if}
-	<div class="flex gap-4">
-		{#if sideContent && sideFirst}
-			<div class="flex min-w-40 shrink-0 items-center">
-				{@render sideContent()}
-			</div>
+	<div
+		class={[
+			'flex flex-col items-center gap-4',
+			{ 'rounded bg-white/80 p-4': needsContentBg },
+			contentBgClasses
+		]}
+	>
+		{#if title}
+			<Header text={title} variant="secondary" />
 		{/if}
-		<div class="flex flex-col justify-around gap-4">
-			{@render children()}
+		<div class={['flex gap-4']}>
+			{#if sideContent && sideFirst}
+				<div class="flex min-w-40 shrink-0 items-center">
+					{@render sideContent()}
+				</div>
+			{/if}
+			<div class="flex flex-col justify-around gap-4">
+				{@render children()}
+			</div>
+			{#if sideContent && !sideFirst}
+				<div class="flex min-w-40 shrink-0 items-center">
+					{@render sideContent()}
+				</div>
+			{/if}
 		</div>
-		{#if sideContent && !sideFirst}
-			<div class="flex min-w-40 shrink-0 items-center">
-				{@render sideContent()}
-			</div>
-		{/if}
 	</div>
 </div>

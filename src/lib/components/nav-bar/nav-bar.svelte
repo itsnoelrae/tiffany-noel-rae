@@ -2,7 +2,7 @@
 	import NavButton from './nav-button.svelte';
 </script>
 
-<div class="flex justify-around p-2">
+<div class="flex justify-around bg-white p-2">
 	Tiffany Noel Rae
 	<div class="flex justify-center gap-4">
 		<NavButton text="Home" href="/" />

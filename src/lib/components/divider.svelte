@@ -2,7 +2,7 @@
 	import type { ClassValue } from 'svelte/elements';
 
 	interface Props {
-		color: ClassValue;
+		color?: ClassValue;
 	}
 	const { color = 'black' }: Props = $props();
 </script>
