@@ -15,7 +15,7 @@
 		<span
 			class="flex h-full w-40 items-center rounded border border-white p-2 text-center text-2xl"
 		>
-			Be the first to know when the book is released!
+			Subscribers get sent a prologue draft of The Angel-Loving Prisoner!
 		</span>
 	{/snippet}
 	<span class="w-120 text-center">
@@ -26,4 +26,5 @@
 		<Input type="email" placeholder="Email" />
 		<Button variant="primary" text="Sign up" />
 	</form>
+	<span class="text-center"> I'll try to get in touch every month or so. </span>
 </Section>
