@@ -45,7 +45,13 @@
 		</div>
 	</Section>
 </HeroSection>
-<Section title="Lore" bgImg={SkylineDrawing} needsContentBg={true} extraClasses="min-h-125">
+<Section
+	title="Lore"
+	bgImg={SkylineDrawing}
+	needsContentBg={true}
+	contentBgClasses="!bg-black/70"
+	extraClasses="min-h-125 text-white"
+>
 	<span>
 		In the distant past, angels worked with creatures of all kinds. Living in the only realm that
 		had portals to all the others, angels were the creatures of communication and transportation.

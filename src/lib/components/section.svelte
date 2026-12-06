@@ -8,6 +8,7 @@
 		title?: string;
 		children: Snippet;
 		needsContentBg?: boolean;
+		contentBgClasses?: string;
 		inHero?: boolean;
 		sideContent?: Snippet;
 		sideFirst?: boolean;
@@ -20,6 +21,7 @@
 		title,
 		children,
 		needsContentBg,
+		contentBgClasses,
 		inHero = false,
 		sideContent,
 		sideFirst = false,
@@ -37,7 +39,13 @@
 			class={['absolute inset-0 -z-10 h-full w-full object-cover', bgClasses]}
 		/>
 	{/if}
-	<div class={['flex flex-col items-center gap-4', { 'rounded bg-white/80 p-4': needsContentBg }]}>
+	<div
+		class={[
+			'flex flex-col items-center gap-4',
+			{ 'rounded bg-white/80 p-4': needsContentBg },
+			contentBgClasses
+		]}
+	>
 		{#if title}
 			<Header text={title} variant="secondary" />
 		{/if}

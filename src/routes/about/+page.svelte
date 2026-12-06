@@ -76,7 +76,7 @@
 	</span>
 </Section>
 
-<Section title="The Child All the Librarians Knew" bgImg={Beach} needsContentBg={true}>
+<Section title="The Child All the Librarians Knew" bgImg={Beach}>
 	<Header variant="tertiary" text="My safe space" />
 	<span>
 		I have fond memories of going to the library multiple times a week during middle school. One of
