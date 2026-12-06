@@ -112,8 +112,8 @@
 				text="The Angel-Loving Prisoner"
 			/>
 			will be the first book I publish, but it's actually the third book I've thought about writing. The
-			first story I started was actually about parallel universes. I also started a memoir years ago about
-			my experience as an Korean immigrant that I'd love to finish one day.
+			first story I started was about a parallel universe. I also started a memoir years ago about my
+			experience as an Korean immigrant that I'd love to finish one day.
 		</span>
 	</Faq>
 	<Faq question="Is writing your full time job?">

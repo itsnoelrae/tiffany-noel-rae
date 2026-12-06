@@ -53,16 +53,16 @@
 	extraClasses="min-h-125 text-white"
 >
 	<span>
-		In the distant past, angels worked with creatures of all kinds. Living in the only realm that
-		had portals to all the others, angels were the creatures of communication and transportation.
-		When the angels realized how much power and control they had, they betrayed everyone else by
-		skimming off of trades and seeding distrust.
+		In the distant past, angels from the Erathum realm worked with creatures of all kinds. Living in
+		the only realm that had portals to all the others, angels were the creatures of communication
+		and transportation. When the angels realized how much power and control they held, they betrayed
+		everyone else by skimming off of trades and seeding distrust.
 	</span>
 	<span>
 		War erupted, causing many lives to be lost before the angels were finally caught. As punishment,
 		they lost not only their powers, but their memories as well.
 	</span>
-	<span> 3000 years later, the angels live on Earth, calling themselves humans.</span>
+	<span> 3000 years later, the angels remain in the Erathum realm, calling themselves humans.</span>
 </Section>
 <BookCards
 	title="Upcoming Titles"

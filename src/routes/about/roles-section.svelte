@@ -35,7 +35,7 @@
 		Streamer: {
 			label: 'Streamer',
 			src: Streamer,
-			alt: 'Noel kneeling and smiling',
+			alt: 'Noel posing with a piece of art, pretending to receive a cup of tea',
 			buttonText: 'Twitch',
 			buttonLink: 'https://twitch.tv/itsnoelrae',
 			newTab: true,
@@ -49,7 +49,7 @@
 			buttonText: 'Coming Soon',
 			buttonLink: '',
 			description:
-				'With a mechanical engineering degree in hand, I am a robotics engineer turned full-stack developer. I made this website herself! My goal is to make robots at home for fun.'
+				'With a mechanical engineering degree in hand, I am a robotics engineer turned full-stack developer. I made this website myself! My goal is to make robots at home for fun.'
 		},
 		Artist: {
 			label: 'Artist',
@@ -64,7 +64,7 @@
 		Traveller: {
 			label: 'Traveller',
 			src: Travel,
-			alt: "Noel's back as she looks out to the water from a platform",
+			alt: "A full body picture of Noel's back as she looks out to the water from a cliff",
 			buttonText: 'Travelneers YouTube',
 			buttonLink: 'https://www.youtube.com/@travelneers4537',
 			newTab: true,
@@ -75,10 +75,10 @@
 			label: 'Photographer',
 			src: Photographer,
 			alt: 'Noel holding a camera pointing to the left',
-			buttonText: 'Photography IG',
+			buttonText: 'Photography Insta',
 			buttonLink: 'https://instagram.com/streamersnapshots',
 			description:
-				'I see photos as captured memories. After getting my DSLR from my husband, I bring it on all my travels. I also wildlife and portrait photography. All photography on this webiste is done by me!'
+				'I see photos as captured memories. After getting my DSLR from my husband, I bring it on all my travels. I also love wildlife and portrait photography. All photography on this website is from yours truly.'
 		}
 	} as const;
 

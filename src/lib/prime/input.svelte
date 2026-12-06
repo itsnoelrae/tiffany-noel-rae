@@ -5,4 +5,7 @@
 	const { ...rest }: Props = $props();
 </script>
 
-<input {...rest} class="w-80 rounded border bg-white px-2 py-1" />
+<input
+	{...rest}
+	class="w-80 rounded border bg-white px-2 py-1 text-black placeholder:text-gray-400"
+/>

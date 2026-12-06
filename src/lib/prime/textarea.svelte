@@ -5,4 +5,4 @@
 	const { ...rest }: Props = $props();
 </script>
 
-<textarea {...rest} class="h-20 w-80 rounded border bg-white px-2 py-1"></textarea>
+<textarea {...rest} class="h-30 w-125 rounded border bg-white px-2 py-1"></textarea>
