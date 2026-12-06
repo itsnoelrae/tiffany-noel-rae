@@ -1,5 +1,5 @@
 <script>
-	import footsteps from '#lib/assets/prisoner/footsteps.jpg';
+	import footsteps from '#lib/assets/footsteps.jpg';
 	import Button from '#lib/prime/button.svelte';
 	import Input from '#lib/prime/input.svelte';
 	import Section from './section.svelte';

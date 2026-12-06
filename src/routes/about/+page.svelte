@@ -2,15 +2,18 @@
 	import Nyc from '#lib/assets/author/new_york_city.jpg';
 	import StarrySky from '#lib/assets/author/starry_sky.jpg';
 	import Headshot from '#lib/assets/author/noel_rae_headshot.jpg';
-	import authorPeace from '#lib/assets/author/noel_rae_peace_sign.jpg';
+	import AuthorPeace from '#lib/assets/author/noel_rae_peace_sign.jpg';
+	import SnowyTrees from '#lib/assets/snow_trees.jpg';
 	import ButtonLink from '#lib/components/button-link.svelte';
 	import Divider from '#lib/components/divider.svelte';
-	import FaqSection from '#lib/components/faq-section.svelte';
+	import FaqSection from '#lib/components/faq/faq-section.svelte';
 	import HeroSection from '#lib/components/hero-section.svelte';
 	import Section from '#lib/components/section.svelte';
 	import Header from '#lib/prime/header.svelte';
 	import Image from '#lib/prime/image.svelte';
 	import RolesSection from './roles-section.svelte';
+	import Faq from '#lib/components/faq/faq.svelte';
+	import Link from '#lib/prime/link.svelte';
 </script>
 
 <HeroSection bgImg={StarrySky} extraClasses="text-white">
@@ -41,7 +44,7 @@
 	needsContentBg={true}
 >
 	{#snippet sideContent()}
-		<Image src={authorPeace} alt="Noel with a red shirt posing with a peace sign." />
+		<Image src={AuthorPeace} alt="Noel with a red shirt posing with a peace sign." />
 	{/snippet}
 	<Header variant="tertiary" text="Hello! I'm Noel" />
 	<span>
@@ -92,27 +95,38 @@
 
 <RolesSection />
 
-<FaqSection
-	faqs={[
-		{
-			question: 'What inspired you to write Reconnecting Realms?',
-			answer:
-				'I visited Norway to see the aurora in March 2025. While in Tromso, I visited a troll and folklore museum, where I saw a map showing different kinds of worlds. I sat at a bench looking at it, wishing there was a story about these other worlds. Then I made the goal of making it myself.'
-		},
-		{
-			question: 'Will you be writing more books other than Reconnecting Realms?',
-			answer:
-				"The Angel-Loving Prisoner will be the first book I publish, but it's actually the third book I've thought about writing. The first story I started was actually about parallel universes. I also started a memoir years ago about my experience as an Korean immigrant that I'd love to finish one day."
-		},
-		{
-			question: 'Is writing your full time job?',
-			answer:
-				"Right now, maybe, as I'm currently unemployed and focused on writing. I've worked professionally as a robotics engineer and full stack developer. I also stream on Twitch three times a week."
-		},
-		{
-			question: 'What else do you do in your free time?',
-			answer:
-				"When I'm not content creating or writing, I'm playing games like Deep Rock Galactic, Minecraft, and League. When I make money again, I want to continue traveling! I grew up on Korean dramas and now watch a lot of Second Try, Smosh, and Hermitcraft content."
-		}
-	]}
-/>
+<FaqSection bgImg={SnowyTrees} needsContentBg={true}>
+	<Faq question="What inspired you to write Reconnecting Realms?">
+		<span>
+			I visited Norway to see the aurora in March 2025. While in Tromso, I visited a troll and
+			folklore museum, where I saw a map showing different kinds of worlds. I sat at a bench looking
+			at it, wishing there was a story about these other worlds. Then I made the goal of making it
+			myself.
+		</span>
+	</Faq>
+	<Faq question="Will you be writing more books other than Reconnecting Realms?">
+		<span>
+			<Link
+				href="/reconnecting-realms/the-angel-loving-prisoner"
+				text="The Angel-Loving Prisoner"
+			/>
+			will be the first book I publish, but it's actually the third book I've thought about writing. The
+			first story I started was actually about parallel universes. I also started a memoir years ago about
+			my experience as an Korean immigrant that I'd love to finish one day."
+		</span>
+	</Faq>
+	<Faq question="Is writing your full time job?">
+		<span>
+			Right now, maybe, as I'm currently unemployed and focused on writing. I've worked
+			professionally as a robotics engineer and full stack developer. I also stream on Twitch three
+			times a week.
+		</span>
+	</Faq>
+	<Faq question="What else do you do in your free time?">
+		<span>
+			When I'm not content creating or writing, I'm playing games like Deep Rock Galactic,
+			Minecraft, and League. When I make money again, I want to continue traveling! I grew up on
+			Korean dramas and now watch a lot of Second Try, Smosh, and Hermitcraft content.
+		</span>
+	</Faq>
+</FaqSection>

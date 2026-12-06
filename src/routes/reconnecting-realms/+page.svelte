@@ -1,6 +1,7 @@
 <script lang="ts">
-	import skylineDrawing from '#lib/assets/city_skyline_drawing.png';
-	import aurora from '#lib/assets/prisoner/aurora.jpg';
+	import SkylineDrawing from '#lib/assets/city_skyline_drawing.png';
+	import StarryMountain from '#lib/assets/starry_mountain.jpg';
+	import Aurora from '#lib/assets/prisoner/aurora.jpg';
 	import BookCards from '#lib/components/book-cards.svelte';
 	import ButtonLink from '#lib/components/button-link.svelte';
 	import HeroSection from '#lib/components/hero-section.svelte';
@@ -8,11 +9,13 @@
 	import Section from '#lib/components/section.svelte';
 	import { Flower, Prisoner, Rider, Tyrant } from '#lib/components/books/book.ts';
 	import { ReconnectingRealms } from '#lib/components/books/series.ts';
-	import FaqSection from '#lib/components/faq-section.svelte';
+	import FaqSection from '#lib/components/faq/faq-section.svelte';
+	import FAQ from '#lib/components/faq/faq.svelte';
 	import Header from '#lib/prime/header.svelte';
+	import Link from '#lib/prime/link.svelte';
 </script>
 
-<HeroSection bgImg={aurora} extraClasses="text-white">
+<HeroSection bgImg={Aurora} extraClasses="text-white">
 	<div class="flex flex-col gap-4">
 		<Header variant="primary" text={ReconnectingRealms.name.toUpperCase()} />
 		<span>{ReconnectingRealms.hook}</span>
@@ -42,7 +45,7 @@
 		</div>
 	</Section>
 </HeroSection>
-<Section title="Lore" bgImg={skylineDrawing} needsContentBg={true} extraClasses="min-h-125">
+<Section title="Lore" bgImg={SkylineDrawing} needsContentBg={true} extraClasses="min-h-125">
 	<span>
 		In the distant past, angels worked with creatures of all kinds. Living in the only realm that
 		had portals to all the others, angels were the creatures of communication and transportation.
@@ -61,22 +64,24 @@
 	bottomColor="from-black"
 	topColor="to-green-200"
 />
-<FaqSection
-	faqs={[
-		{
-			question: 'When is the first book coming out?',
-			answer:
-				"Good question. The goal is for presales to be up through Kickstarter before June 2026. Sign up for the newsletter to be the first to know when it's coming out for presale!"
-		},
-		{
-			question: 'Has writing for the following books started?',
-			answer:
-				'Noel signed up for Novel November 2026, where she finished the first draft of the second book in the series. Books 3 and 4 have rough summaries written up.'
-		},
-		{
-			question: 'How many books will there be in Reconnecting Realms?',
-			answer:
-				'Reconnecting Realms will have four books in the main series. Depending on popularity, there might be a prequel that actually talks about The Betrayal in detail.'
-		}
-	]}
-/>
+<FaqSection bgImg={StarryMountain} extraClasses="text-white">
+	<FAQ question="When is the first book coming out?">
+		<span>
+			Good question. The goal is for presales to be up through Kickstarter before June 2026. Sign up
+			for the <Link href="/#newsletter" class="underline" text="newsletter" /> to be the first to know
+			when it's coming out for presale!
+		</span>
+	</FAQ>
+	<FAQ question="How many books will there be in Reconnecting Realms?">
+		<span>
+			Reconnecting Realms will have four books in the main series. Depending on popularity, there
+			might be a prequel that actually talks about The Betrayal in detail.
+		</span>
+	</FAQ>
+	<FAQ question="Has writing for the following books started?">
+		<span>
+			Noel signed up for Novel November 2026, when she wrote the first draft of the second book in
+			the series! Books 3 and 4 have rough summaries written up.
+		</span>
+	</FAQ>
+</FaqSection>
