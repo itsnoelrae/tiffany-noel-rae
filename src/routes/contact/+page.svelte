@@ -10,7 +10,7 @@
 	<Header text="Contact Tiffany Noel Rae" variant="primary" />
 	<Header
 		variant="tertiary"
-		text="Have any questions, inquiries, or messages? Use this contact form and I will get back to you soon."
+		text="Have any questions, inquiries, or messages? Email itsnoelrae@gmail.com or use this contact form and I will get back to you soon."
 	/>
 	<form class="flex flex-col items-center gap-4">
 		<Input type="text" placeholder="Name" />
