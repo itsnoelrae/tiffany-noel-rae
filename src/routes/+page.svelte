@@ -10,7 +10,6 @@
 
 <HeroSection
 	bgImg={auroraDrawing}
-	bgAlt="a snowy field underneath a green aurora coming out of the trees in the distance"
 	bgClasses="h-full animate-img-slide motion-reduce:animate-none"
 	extraClasses="text-white"
 >
@@ -27,8 +26,8 @@
 	</div>
 	<div class="flex flex-col items-center gap-4">
 		<div class="flex gap-8">
-			<Image src={Prisoner.src ?? ''} alt={`${Prisoner.title} Book Cover`} />
-			<Image src={Flower.src ?? ''} alt={`${Flower.title} Book Cover`} />
+			<Image src={Prisoner.coverSrc ?? ''} alt={`${Prisoner.title} Book Cover`} />
+			<Image src={Flower.coverSrc ?? ''} alt={`${Flower.title} Book Cover`} />
 		</div>
 		<div class="flex gap-4">
 			<ButtonLink variant="primary" text="Explore the series" href="/reconnecting-realms" />

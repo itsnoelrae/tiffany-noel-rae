@@ -4,12 +4,12 @@
 	import BookCards from '#lib/components/book-cards.svelte';
 	import { StatusProps } from '#lib/utils/status.ts';
 	import BookSummary from './book-summary.svelte';
-	import Divider from '#lib/components/divider.svelte';
 
 	interface Props {
 		book: Book;
+		bgImg?: string;
 	}
-	const { book }: Props = $props();
+	const { book, bgImg }: Props = $props();
 
 	const otherTitles = $derived(
 		book.series
@@ -20,7 +20,7 @@
 	const statusProps = $derived(StatusProps[book.status]);
 </script>
 
-<HeroSection>
+<HeroSection {bgImg} isBgImgVideo={true}>
 	<BookSummary {book} />
 </HeroSection>
 <div class={`flex justify-center py-2 ${statusProps.bgColor} ${statusProps.textColor}`}>

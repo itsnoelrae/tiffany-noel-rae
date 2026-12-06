@@ -18,16 +18,16 @@
 	);
 </script>
 
-<div class="flex gap-12">
+<div class="flex gap-12 rounded bg-white/60 p-4">
 	<ImageLink
-		src={book.src}
+		src={book.coverSrc}
 		alt="The Angel-Loving Prisoner Book Cover"
 		href={book.href}
 		size="large"
 		extraClasses="shrink-0"
 	/>
 	<div class="flex flex-col justify-around">
-		<div class="flex flex-col gap-6">
+		<div class="flex flex-col gap-4">
 			<div class="flex flex-col gap-1 self-start">
 				<span>{book.series?.name} • Book {book.order}</span>
 				<Header variant="primary" text={book.title} />

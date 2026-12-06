@@ -11,7 +11,6 @@
 		sideContent?: Snippet;
 		sideFirst?: boolean;
 		bgImg?: string;
-		bgAlt?: string;
 		bgClasses?: string;
 		extraClasses?: ClassValue;
 	}
@@ -23,7 +22,6 @@
 		sideContent,
 		sideFirst = false,
 		bgImg,
-		bgAlt,
 		bgClasses,
 		extraClasses
 	}: Props = $props();
@@ -38,7 +36,7 @@
 	]}
 >
 	{#if bgImg}
-		<img src={bgImg} alt={bgAlt} class={['absolute -z-10 object-cover', bgClasses]} />
+		<img src={bgImg} alt="" class={['absolute -z-10 object-cover', bgClasses]} />
 	{/if}
 	{#if title}
 		<Header text={title} variant="secondary" />

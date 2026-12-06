@@ -24,7 +24,7 @@
 	<Section sideFirst={true} inHero={true}>
 		{#snippet sideContent()}
 			<ImageLink
-				src={Prisoner.src}
+				src={Prisoner.coverSrc}
 				alt="The Angel-Loving Prisoner Book Cover"
 				href={Prisoner.href}
 			/>

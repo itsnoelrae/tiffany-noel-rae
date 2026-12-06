@@ -52,21 +52,15 @@
 	<Header variant="tertiary" text="Books were my friends" />
 	<span>
 		As an awkward little girl who barely spoke, I didn't know how to make friends. And so, I turned
-		to books. In books, I could escape and explore freely without dealing with any confusing
-		friendships and personal repercussions.
+		to books. In books, I could escape and explore without dealing with any confusing friendships
+		and personal repercussions. My teachers knew that I read significantly more books than I wrote
+		reports for. Why summarize the last book you read when you can start another one?
 	</span>
 	<span>
-		I hated reading logs, which were the summaries we had to write when we finished a book. I was
-		always one of the kids with the most logs in class, but my teachers knew that my real reading
-		count far surpassed what I was reporting. Why summarize the last book you read when you can
-		start another one?
-	</span>
-	<span>
-		As an adult, I suspected I had autism for years. Losing my health insurance finally gave me the
-		push to try getting an official diagnosis. I finally got the confirmation right before turning
-		30. When the psychologist told me, I thought "of course" and shrugged. I felt nothing. Then the
-		psychologist asked me how I was feeling. I started bawling, surprising even myself and wishing I
-		could hug younger me.
+		As an adult, I suspected I had autism for years. After a long internal battle, I finally got the
+		confirmation right before turning 30. When the psychologist told me, I thought "of course" and
+		shrugged. I felt nothing. Then the psychologist asked me how I was feeling. I surprised myself
+		when I started bawling, wishing I could hug younger me.
 	</span>
 </Section>
 

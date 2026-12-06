@@ -9,7 +9,6 @@
 	id="newsletter"
 	title="Sign up for the newsletter"
 	bgImg={footsteps}
-	bgAlt="footsteps in the snow"
 	bgClasses="inset-0"
 	extraClasses="text-white"
 >
