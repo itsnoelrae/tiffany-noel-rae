@@ -1,5 +1,7 @@
 <script lang="ts">
-	import nyc from '#lib/assets/author/new_york_city.jpg';
+	import Nyc from '#lib/assets/author/new_york_city.jpg';
+	import StarryNight from '#lib/assets/author/starry_night.jpg';
+	import Headshot from '#lib/assets/author/noel_rae_headshot.jpg';
 	import authorPeace from '#lib/assets/author/noel_rae_peace_sign.jpg';
 	import ButtonLink from '#lib/components/button-link.svelte';
 	import Divider from '#lib/components/divider.svelte';
@@ -11,10 +13,10 @@
 	import RolesSection from './roles-section.svelte';
 </script>
 
-<HeroSection>
+<HeroSection bgImg={StarryNight} extraClasses="text-white">
 	<Section inHero={true}>
 		{#snippet sideContent()}
-			<Image src="" alt="" size="large" />
+			<Image src={Headshot} alt="A woman with red shirt and purple background" size="large" />
 		{/snippet}
 		<Header text="Meet Tiffany Noel Rae" variant="primary" />
 		<Header text="Author of Reconnecting Realms" variant="secondary" />
@@ -34,7 +36,7 @@
 <Section
 	title="Who Am I?"
 	sideFirst={true}
-	bgImg={nyc}
+	bgImg={Nyc}
 	bgClasses="object-center"
 	needsContentBg={true}
 >

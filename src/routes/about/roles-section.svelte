@@ -1,4 +1,5 @@
 <script lang="ts">
+	import lake from '#lib/assets/author/lake_with_mountains.jpg';
 	import Chibi from '#lib/assets/author/noel_rae_chibi.png';
 	import Photographer from '#lib/assets/author/noel_rae_photographer.jpg';
 	import Travel from '#lib/assets/author/noel_rae_travel.jpg';
@@ -85,7 +86,7 @@
 	const currentRole = $derived(RoleWithConfig[current]);
 </script>
 
-<Section sideFirst={true}>
+<Section sideFirst={true} bgImg={lake}>
 	{#snippet sideContent()}
 		<Image src={currentRole.src} alt={currentRole.alt} />
 	{/snippet}

@@ -1,11 +1,13 @@
 <script lang="ts">
+	import Headshot from '#lib/assets/author/noel_rae_headshot.jpg';
+	import StarryNight from '#lib/assets/author/starry_night.jpg';
 	import Image from '#lib/prime/image.svelte';
 	import HeroSection from '#lib/components/hero-section.svelte';
 	import MailingListForm from '#lib/components/mailing-list-form.svelte';
 	import Section from '#lib/components/section.svelte';
 	import ButtonLink from '#lib/components/button-link.svelte';
 	import auroraDrawing from '#lib/assets/prisoner/aurora_drawing.png';
-	import { Flower, Prisoner } from '#lib/components/book.ts';
+	import { Flower, Prisoner } from '#lib/components/books/book.ts';
 </script>
 
 <HeroSection
@@ -30,8 +32,8 @@
 			<Image src={Flower.coverSrc ?? ''} alt={`${Flower.title} Book Cover`} />
 		</div>
 		<div class="flex gap-4">
-			<ButtonLink variant="primary" text="Explore the series" href="/reconnecting-realms" />
-			<ButtonLink variant="secondary" text="Get book news" href="#newsletter" />
+			<ButtonLink variant="secondary" text="Explore the series" href="/reconnecting-realms" />
+			<ButtonLink variant="primary" text="Get book news" href="#newsletter" />
 		</div>
 	</div>
 </HeroSection>
@@ -40,7 +42,7 @@
 
 <Section title="About Tiffany Noel Rae" sideFirst={true} extraClasses="bg-black text-white">
 	{#snippet sideContent()}
-		<Image src="/images/tiffany-noel-rae.png" alt="Tiffany Noel Rae" />
+		<Image src={Headshot} alt="A woman with red shirt and purple background" />
 	{/snippet}
 	<div class="flex flex-col items-center gap-4">
 		<span class="text-center">
