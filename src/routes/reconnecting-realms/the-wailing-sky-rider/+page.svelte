@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { Rider } from '#lib/components/book.ts';
-	import BookPage from '../book-page.svelte';
+	import BookPage from '#lib/components/books/book-page.svelte';
+	import { Rider } from '#lib/components/books/book.ts';
 </script>
 
 <BookPage book={Rider} />

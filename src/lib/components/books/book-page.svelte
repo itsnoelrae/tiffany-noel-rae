@@ -1,10 +1,10 @@
 <script lang="ts">
 	import HeroSection from '#lib/components/hero-section.svelte';
-	import { Book, getBooksInSeries } from '#lib/components/book.ts';
+	import { Book, getBooksInSeries } from '#lib/components/books/book.ts';
 	import BookCards from '#lib/components/book-cards.svelte';
 	import { StatusProps } from '#lib/utils/status.ts';
-	import BookSummary from './book-summary.svelte';
 	import Header from '#lib/prime/header.svelte';
+	import BookSummary from './book-summary.svelte';
 
 	interface Props {
 		book: Book;

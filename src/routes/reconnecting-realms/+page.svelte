@@ -6,11 +6,10 @@
 	import HeroSection from '#lib/components/hero-section.svelte';
 	import ImageLink from '#lib/components/image-link.svelte';
 	import Section from '#lib/components/section.svelte';
-	import { Flower, Prisoner, Rider, Tyrant } from '#lib/components/book.ts';
-	import { ReconnectingRealms } from '#lib/components/series.ts';
+	import { Flower, Prisoner, Rider, Tyrant } from '#lib/components/books/book.ts';
+	import { ReconnectingRealms } from '#lib/components/books/series.ts';
 	import FaqSection from '#lib/components/faq-section.svelte';
 	import Header from '#lib/prime/header.svelte';
-	import Image from '#lib/prime/image.svelte';
 </script>
 
 <HeroSection bgImg={aurora} extraClasses="text-white">

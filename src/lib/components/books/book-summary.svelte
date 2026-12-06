@@ -1,9 +1,9 @@
 <script lang="ts">
 	import Header from '#lib/prime/header.svelte';
-	import { getBooksInSeries, type Book } from '#lib/components/book.ts';
-	import ButtonLink from '../../lib/components/button-link.svelte';
-	import ImageLink from '../../lib/components/image-link.svelte';
+	import { getBooksInSeries, type Book } from '#lib/components/books/book.ts';
 	import Divider from '#lib/components/divider.svelte';
+	import ImageLink from '../image-link.svelte';
+	import ButtonLink from '../button-link.svelte';
 
 	interface Props {
 		book: Book;

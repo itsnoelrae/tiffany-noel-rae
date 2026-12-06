@@ -11,7 +11,7 @@
 <Section title="FAQ" id="qanda">
 	{#each faqs as FAQ}
 		<div class="flex flex-col gap-2">
-			<span class="font-semibold">{FAQ.question}</span>
+			<span class="text-lg font-semibold">{FAQ.question}</span>
 			<span>{FAQ.answer}</span>
 		</div>
 	{/each}
