@@ -40,7 +40,12 @@
 
 <MailingListForm />
 
-<Section title="About Tiffany Noel Rae" sideFirst={true} extraClasses="bg-black text-white">
+<Section
+	title="About Tiffany Noel Rae"
+	sideFirst={true}
+	extraClasses="text-white"
+	bgImg={StarryNight}
+>
 	{#snippet sideContent()}
 		<Image src={Headshot} alt="A woman with red shirt and purple background" />
 	{/snippet}

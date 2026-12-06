@@ -1,6 +1,6 @@
 <script lang="ts">
 	import Nyc from '#lib/assets/author/new_york_city.jpg';
-	import StarryNight from '#lib/assets/author/starry_night.jpg';
+	import StarrySky from '#lib/assets/author/starry_sky.jpg';
 	import Headshot from '#lib/assets/author/noel_rae_headshot.jpg';
 	import authorPeace from '#lib/assets/author/noel_rae_peace_sign.jpg';
 	import ButtonLink from '#lib/components/button-link.svelte';
@@ -13,14 +13,14 @@
 	import RolesSection from './roles-section.svelte';
 </script>
 
-<HeroSection bgImg={StarryNight} extraClasses="text-white">
+<HeroSection bgImg={StarrySky} extraClasses="text-white">
 	<Section inHero={true}>
 		{#snippet sideContent()}
 			<Image src={Headshot} alt="A woman with red shirt and purple background" size="large" />
 		{/snippet}
 		<Header text="Meet Tiffany Noel Rae" variant="primary" />
 		<Header text="Author of Reconnecting Realms" variant="secondary" />
-		<Divider />
+		<Divider color="white" />
 		From my childhood love of fantasy and lifelong dreams of travel, I was always passionate about exploration
 		and adventure. I hope that through my writing, I can convey a feeling of childlike wonder even within
 		the harsher struggles of reality.
@@ -45,7 +45,7 @@
 	{/snippet}
 	<Header variant="tertiary" text="Hello! I'm Noel" />
 	<span>
-		I'm a 1.5-generation Korean American, born in Seoul, South Korea and raised in New York City,
+		I'm a 1.5-generation Korean-American born in Seoul, South Korea and raised in New York City,
 		USA. Now I'm living in New Jersey, yet closer to Times Square than I ever lived before. (Please,
 		get me out.)
 	</span>
