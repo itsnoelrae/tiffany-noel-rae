@@ -6,6 +6,11 @@ import { ReconnectingRealms, type Series } from './series';
 export class Book {
 	title: string;
 	status: Status;
+
+	// for aesthetics
+	topColor: string;
+	bottomColor: string;
+
 	order?: number;
 	series?: Series;
 	hook?: string;
@@ -18,6 +23,8 @@ export class Book {
 	constructor(
 		title: string,
 		status: Status,
+		topColor: string, // from color i.e. from-color-value
+		bottomColor: string, // to color i.e. to-color-value
 		order?: number,
 		series?: Series,
 		hook?: string,
@@ -26,6 +33,8 @@ export class Book {
 	) {
 		this.title = title;
 		this.status = status;
+		this.topColor = topColor;
+		this.bottomColor = bottomColor;
 		this.order = order;
 		this.series = series;
 		this.hook = hook;
@@ -39,6 +48,8 @@ export class Book {
 export const Prisoner = new Book(
 	'The Angel-Loving Prisoner',
 	Status.revising,
+	'to-fuchsia-300',
+	'from-indigo-800',
 	1,
 	ReconnectingRealms,
 	'What would you do after discovering a 3000-year-old secret?',
@@ -48,6 +59,8 @@ export const Prisoner = new Book(
 export const Flower = new Book(
 	"The Fairies' Secret Flower",
 	Status.drafting,
+	'to-lime-400',
+	'from-green-800',
 	2,
 	ReconnectingRealms,
 	'How far would you go to save a loved one?',
@@ -56,6 +69,8 @@ export const Flower = new Book(
 export const Rider = new Book(
 	'The Wailing Sky Rider',
 	Status.ideating,
+	'to-cyan-300',
+	'from-teal-900',
 	3,
 	ReconnectingRealms,
 	'Ideating...'
@@ -63,6 +78,8 @@ export const Rider = new Book(
 export const Tyrant = new Book(
 	'The Fiery Dragon Tyrant',
 	Status.ideating,
+	'to-orange-400',
+	'from-red-900',
 	4,
 	ReconnectingRealms,
 	'Ideating...'

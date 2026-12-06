@@ -1,5 +1,6 @@
 <script lang="ts">
 	import type { Book } from '#lib/components/book.ts';
+	import type { ClassValue } from 'svelte/elements';
 	import ButtonLink from './button-link.svelte';
 	import ImageLink from './image-link.svelte';
 	import Section from './section.svelte';
@@ -7,14 +8,18 @@
 	interface Props {
 		title: string;
 		books: Book[];
+		bottomColor: ClassValue; // from-color-value
+		topColor: ClassValue; // to-color-value
 	}
-	const { title, books }: Props = $props();
+	const { title, books, bottomColor, topColor }: Props = $props();
 </script>
 
-<Section {title}>
+<Section {title} extraClasses={`bg-linear-to-t ${bottomColor} ${topColor}`}>
 	<div class="flex gap-16">
 		{#each books as book}
-			<div class="flex flex-col items-center gap-2 border border-white p-2">
+			<div
+				class="flex w-58 flex-col items-center gap-2 rounded border-3 border-white p-4 text-white"
+			>
 				<ImageLink
 					src={book.src}
 					alt={`${book.title} Cover`}

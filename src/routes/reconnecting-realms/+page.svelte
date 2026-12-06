@@ -1,5 +1,5 @@
 <script lang="ts">
-	import aurora from '#lib/assets/prisoner/aurora.JPG';
+	import aurora from '#lib/assets/prisoner/aurora.jpg';
 	import BookCards from '#lib/components/book-cards.svelte';
 	import ButtonLink from '#lib/components/button-link.svelte';
 	import HeroSection from '#lib/components/hero-section.svelte';
@@ -56,7 +56,12 @@
 	</span>
 	<span> 3000 years later, the angels live on Earth, calling themselves humans.</span>
 </Section>
-<BookCards title="Upcoming Titles" books={[Flower, Rider, Tyrant]} />
+<BookCards
+	title="Upcoming Titles"
+	books={[Flower, Rider, Tyrant]}
+	bottomColor="from-black"
+	topColor="to-green-200"
+/>
 <FaqSection
 	faqs={[
 		{

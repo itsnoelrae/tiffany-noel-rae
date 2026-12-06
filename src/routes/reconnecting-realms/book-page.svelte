@@ -26,4 +26,9 @@
 <div class={`flex justify-center py-2 ${statusProps.bgColor} ${statusProps.textColor}`}>
 	<span>Status: {book.status} - {statusProps.text}</span>
 </div>
-<BookCards title="Other Titles" books={otherTitles} />
+<BookCards
+	title="Other Titles"
+	books={otherTitles}
+	bottomColor={book.bottomColor}
+	topColor={book.topColor}
+/>
