@@ -27,7 +27,7 @@
 		<video
 			src={bgImg}
 			aria-hidden="true"
-			class={['absolute -z-10 object-cover', bgClasses]}
+			class={['absolute -z-10 h-full w-full object-cover', bgClasses]}
 			autoplay
 			muted
 			loop

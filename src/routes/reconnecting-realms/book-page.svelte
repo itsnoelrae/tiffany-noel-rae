@@ -4,12 +4,15 @@
 	import BookCards from '#lib/components/book-cards.svelte';
 	import { StatusProps } from '#lib/utils/status.ts';
 	import BookSummary from './book-summary.svelte';
+	import Header from '#lib/prime/header.svelte';
 
 	interface Props {
 		book: Book;
 		bgImg?: string;
+		art?: string;
+		artAlt?: string;
 	}
-	const { book, bgImg }: Props = $props();
+	const { book, bgImg, art, artAlt }: Props = $props();
 
 	const otherTitles = $derived(
 		book.series
@@ -26,6 +29,12 @@
 <div class={`flex justify-center py-2 ${statusProps.bgColor} ${statusProps.textColor}`}>
 	<span>Status: {book.status} - {statusProps.text}</span>
 </div>
+{#if art}
+	<div class="relative flex h-120 items-center justify-center text-white">
+		<img src={art} alt={artAlt} class="fixed inset-0 -z-20 h-full w-full object-cover" />
+		<Header text="Concept Art" variant="secondary" extraClasses="text-shadow-lg/70" />
+	</div>
+{/if}
 <BookCards
 	title="Other Titles"
 	books={otherTitles}
