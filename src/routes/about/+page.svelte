@@ -1,4 +1,6 @@
 <script lang="ts">
+	import Beach from '#lib/assets/author/beach.jpg';
+	import Eclipse from '#lib/assets/author/eclipse.jpg';
 	import Nyc from '#lib/assets/author/new_york_city.jpg';
 	import StarrySky from '#lib/assets/author/starry_sky.jpg';
 	import Headshot from '#lib/assets/author/noel_rae_headshot.jpg';
@@ -58,10 +60,7 @@
 	</span>
 </Section>
 
-<Section title="The Role of Reading in My Life">
-	{#snippet sideContent()}
-		<Image src="" alt="" />
-	{/snippet}
+<Section title="The Role of Reading in My Life" bgImg={Eclipse} extraClasses="text-white">
 	<Header variant="tertiary" text="Books were my friends" />
 	<span>
 		As an awkward little girl who barely spoke, I didn't know how to make friends. And so, I turned
@@ -77,7 +76,7 @@
 	</span>
 </Section>
 
-<Section title="The Child All the Librarians Knew">
+<Section title="The Child All the Librarians Knew" bgImg={Beach} needsContentBg={true}>
 	<Header variant="tertiary" text="My safe space" />
 	<span>
 		I have fond memories of going to the library multiple times a week during middle school. One of
