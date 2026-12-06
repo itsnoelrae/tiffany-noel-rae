@@ -27,6 +27,12 @@ export const actions: Actions = {
 			});
 		}
 
+		// link check
+		const linkCount = (message.match(/(https?:\/\/|www\.)/gi) ?? []).length;
+		if (linkCount > 2) {
+			return fail(400, { error: 'Please remove some links and try again.', name, email, message });
+		}
+
 		const res = await fetch('https://api.resend.com/emails', {
 			method: 'POST',
 			headers: {

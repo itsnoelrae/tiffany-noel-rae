@@ -24,10 +24,10 @@
 		<form method="POST" action="?/send" use:enhance class="flex flex-col items-center gap-4">
 			<Input type="text" name="name" placeholder="Name" required />
 			<Input type="email" name="email" placeholder="Email" required />
-			<Textarea name="message" placeholder="Message" required />
+			<Textarea name="message" placeholder="Message" required maxlength={5000} />
 			<Button variant="primary" text="Send email" type="submit" />
 			<input name="website" class="hidden" tabindex="-1" autocomplete="off" />
-			{#if form?.error}<p>{form.error}</p>{/if}
+			{#if form?.error}<span class="text-red-800">{form.error}</span>{/if}
 		</form>
 	{/if}
 </HeroSection>
