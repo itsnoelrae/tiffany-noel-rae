@@ -51,7 +51,7 @@ export const Prisoner = new Book(
 	Status.revising,
 	PrisonerCover,
 	'to-fuchsia-300',
-	'from-indigo-800',
+	'from-indigo-900',
 	1,
 	ReconnectingRealms,
 	'What would you do after discovering a 3000-year-old secret?',

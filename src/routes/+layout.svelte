@@ -12,6 +12,8 @@
 	<link rel="icon" href={favicon} />
 </svelte:head>
 
-<NavBar />
-{@render children()}
-<Footer />
+<div class="text-text-default">
+	<NavBar />
+	{@render children()}
+	<Footer />
+</div>

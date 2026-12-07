@@ -5,6 +5,10 @@ html {
 }
 
 @theme {
+	--color-primary: var(--color-indigo-900);
+	--color-secondary: var(--color-fuchsia-300);
+	--color-text-default: var(--color-gray-800);
+
 	--animate-img-slide: img-slide 30s ease-in-out infinite alternate;
 
 	@keyframes img-slide {
