@@ -13,9 +13,9 @@
 			<FooterLink text="Newsletter" href="/#newsletter" />
 		</div>
 		<div class="flex flex-col gap-2">
-			<FooterLink text="Terms of Use" href="/" />
-			<FooterLink text="Accessibility" href="/" />
-			<FooterLink text="Privacy Policy" href="/" />
+			<FooterLink text="Terms of Use" href="/terms-of-use" />
+			<FooterLink text="Accessibility" href="/accessibility" />
+			<FooterLink text="Privacy Policy" href="/privacy-policy" />
 		</div>
 	</div>
 
