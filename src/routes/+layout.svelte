@@ -9,7 +9,7 @@
 </script>
 
 <svelte:head>
-	<link rel="icon" href={favicon} type="image/png" sizes="32x32" />
+	<link rel="icon" href={favicon} />
 </svelte:head>
 
 <NavBar />
