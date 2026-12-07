@@ -42,7 +42,7 @@
 	<div
 		class={[
 			'flex flex-col items-center gap-4',
-			{ 'rounded bg-white/80 p-4': needsContentBg },
+			{ 'rounded bg-white/85 p-4': needsContentBg },
 			contentBgClasses
 		]}
 	>
