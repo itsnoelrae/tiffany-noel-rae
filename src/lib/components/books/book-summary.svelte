@@ -35,7 +35,7 @@
 			</div>
 			<Divider color="white" />
 			<span>{book.hook}</span>
-			<span>{book.summary}</span>
+			<span class="text-base">{book.summary}</span>
 		</div>
 		<div class="flex gap-4">
 			<ButtonLink variant="primary" text="Explore the series" href={book.series?.href ?? ''} />

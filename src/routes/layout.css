@@ -4,6 +4,13 @@ html {
 	scroll-behavior: smooth;
 }
 
+@layer base {
+	span {
+		font-size: var(--text-lg);
+		line-height: var(--text-lg--line-height);
+	}
+}
+
 @theme {
 	--color-primary: var(--color-indigo-900);
 	--color-secondary: var(--color-fuchsia-300);
