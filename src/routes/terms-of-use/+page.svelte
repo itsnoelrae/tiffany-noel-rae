@@ -1,11 +1,12 @@
 <script lang="ts">
 	import Divider from '#lib/components/divider.svelte';
-	import LegalSection from '#lib/components/legal-section.svelte';
-	import Header from '#lib/prime/header.svelte';
+	import LegalPage from '#lib/components/legal/legal-page.svelte';
+	import LegalSection from '#lib/components/legal/legal-section.svelte';
+	import Link from '#lib/prime/link.svelte';
 	import List from '#lib/prime/list.svelte';
 </script>
 
-<div class="flex flex-col gap-8 px-60 py-10">
+<LegalPage>
 	<LegalSection title="Terms of Use" isFirst={true}>
 		<div class="flex flex-col">
 			<span>itsnoelrae.com</span>
@@ -134,7 +135,7 @@
 		</div>
 		<span>
 			If you have any questions about these Terms, please use the contact form on our Website at
-			books.itsnoelrae.com/contact.
+			<Link href="/contact" text="books.itsnoelrae.com/contact" />.
 		</span>
 	</LegalSection>
-</div>
+</LegalPage>

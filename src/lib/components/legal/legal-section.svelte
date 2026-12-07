@@ -1,7 +1,6 @@
 <script lang="ts">
 	import type { Snippet } from 'svelte';
 	import Header from '#lib/prime/header.svelte';
-	import Divider from './divider.svelte';
 
 	interface Props {
 		title: string;
