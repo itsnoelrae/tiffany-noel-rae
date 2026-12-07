@@ -9,7 +9,7 @@
 <LegalPage>
 	<LegalSection title="Terms of Use" isFirst={true}>
 		<div class="flex flex-col">
-			<span>itsnoelrae.com</span>
+			<span>books.itsnoelrae.com | itsnoelrae.com</span>
 			<span>Effective Date: December 7, 2026</span>
 		</div>
 	</LegalSection>
@@ -18,9 +18,10 @@
 
 	<LegalSection title="Welcome">
 		<span>
-			Welcome to itsnoelrae.com (the "Site"), operated by Noel Rae. By accessing or using this site,
-			you agree to comply with and be bound by these Terms of Use (the "Terms"). If you do not agree
-			with these Terms, please do not use the Site.
+			Welcome to books.itsnoelrae.com, itsnoelrae.com, and any related subdomains (collectively, the
+			"Site"), operated by Tiffany Noel Rae. By accessing or using this site, you agree to comply
+			with and be bound by these Terms of Use (the "Terms"). If you do not agree with these Terms,
+			please do not use the Site.
 		</span>
 	</LegalSection>
 

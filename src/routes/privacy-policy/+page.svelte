@@ -9,7 +9,7 @@
 <LegalPage>
 	<LegalSection title="Privacy Policy" isFirst={true}>
 		<div class="flex flex-col">
-			<span>itsnoelrae.com</span>
+			<span>books.itsnoelrae.com | itsnoelrae.com</span>
 			<span>Effective Date: December 7, 2026</span>
 		</div>
 	</LegalSection>
