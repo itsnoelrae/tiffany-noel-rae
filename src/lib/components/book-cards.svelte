@@ -18,7 +18,7 @@
 	<div class="flex gap-16">
 		{#each books as book}
 			<div
-				class="flex w-58 flex-col items-center gap-2 rounded border-3 border-white p-4 text-white"
+				class="flex w-64 flex-col items-center gap-2 rounded border-3 border-white p-4 text-white"
 			>
 				<ImageLink
 					src={book.coverSrc}
