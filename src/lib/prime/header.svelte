@@ -10,9 +10,9 @@
 </script>
 
 {#if variant == 'primary'}
-	<h1 class={['text-4xl', extraClasses]}>{text}</h1>
+	<h1 class={['text-5xl', extraClasses]}>{text}</h1>
 {:else if variant == 'secondary'}
-	<h2 class={['text-3xl', extraClasses]}>{text}</h2>
+	<h2 class={['text-4xl', extraClasses]}>{text}</h2>
 {:else if variant == 'tertiary'}
-	<h3 class={['text-xl', extraClasses]}>{text}</h3>
+	<h3 class={['text-2xl', extraClasses]}>{text}</h3>
 {/if}

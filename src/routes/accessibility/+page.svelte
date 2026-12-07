@@ -11,9 +11,10 @@
 			<span>Effective Date: December 7, 2026</span>
 		</div>
 		<span>
-			Tiffany Noel Rae designed this website with accessibility in mind and aims to support
-			conformance with WCAG 2.2 Level AA. Accessibility is an ongoing process and may be affected by
-			future content updates or third-party embeds.
+			Tiffany Noel Rae is committed to making books.itsnoelrae.com, itsnoelrae.com, and any related
+			subdomains (collectively, the "Website") accessible and usable for as many people as possible,
+			including visitors who use assistive technologies. Accessibility is an ongoing process and may
+			be affected by future content updates or third-party embeds.
 		</span>
 		<span>
 			Ongoing content is managed by Tiffany Noel Rae, who is encouraged to maintain accessible
