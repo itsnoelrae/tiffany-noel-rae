@@ -7,8 +7,10 @@
 
 <div class="flex flex-col gap-8 px-60 py-10">
 	<LegalSection title="Terms of Use" isFirst={true}>
-		<span>itsnoelrae.com</span>
-		<span>Effective Date: December 7, 2026</span>
+		<div class="flex flex-col">
+			<span>itsnoelrae.com</span>
+			<span>Effective Date: December 7, 2026</span>
+		</div>
 	</LegalSection>
 
 	<Divider />
@@ -58,9 +60,9 @@
 		</span>
 		<List
 			listItems={[
-				'All sales are final unless the item arrives damaged or defective.',
-				'We are not responsible for delays or losses caused by shipping carriers once an order has been dispatched.',
-				'If you experience an issue with your order, please contact us using the contact form on this Site and we will do our best to make it right.'
+				'All sales are final unless an item arrives damaged or defective. Please review your order details carefully before completing your purchase.',
+				'Once an order has been handed over to the shipping carrier, we are not responsible for transit delays caused by the carrier, weather, or customs. If your tracking shows that your package was lost in transit or never delivered, please contact us within 30 days of the expected delivery date so we can file a carrier claim and arrange a replacement or refund.',
+				'If your item arrives damaged, defective, or incomplete, please contact us through the contact form on this Site within 14 days of delivery with photos of the issue so we can make it right.'
 			]}
 		/>
 	</LegalSection>
@@ -79,10 +81,12 @@
 
 	<LegalSection title="5. Limitation of Liability">
 		<span>
-			The information provided on this Site is for general informational purposes only. Tiffany Noel
-			Rae makes no guarantees about the accuracy or completeness of the content and disclaims all
-			liability for any actions taken based on information provided on this Site, to the fullest
-			extent permitted by applicable law.
+			The information provided on this Site is for general informational and entertainment purposes
+			only. Tiffany Noel Rae makes no guarantees regarding the accuracy, completeness, or
+			availability of the Site's content. To the fullest extent permitted by applicable New Jersey
+			law, Tiffany Noel Rae shall not be liable for any indirect, incidental, or consequential
+			damages arising from your access to or use of this Site or its content. Nothing in these Terms
+			limits any non-waivable statutory rights you may have as a consumer under New Jersey law.
 		</span>
 	</LegalSection>
 
@@ -90,15 +94,18 @@
 
 	<LegalSection title="6. Disclaimer of Warranties">
 		<span>
-			This Site is provided on an "as is" and "as available" basis without warranties of any kind,
+			Except for the express return and replacement commitments for damaged or defective physical
+			merchandise set forth in Section 3, this Site and all digital content, text, and downloadable
+			resources are provided on an "as is" and "as available" basis without warranties of any kind,
 			either express or implied, including but not limited to implied warranties of merchantability,
-			fitness for a particular purpose, or non-infringement.
+			fitness for a particular purpose, or non-infringement, to the fullest extent permitted by
+			applicable law.
 		</span>
 	</LegalSection>
 
 	<Divider />
 
-	<LegalSection title="7. Changes of These Terms">
+	<LegalSection title="7. Changes to These Terms">
 		<span>
 			We may update these Terms at any time. Any changes will be posted on this page with an updated
 			effective date. Your continued use of the Site after changes are posted constitutes your
@@ -112,15 +119,19 @@
 		<span>
 			These Terms are governed by the laws of the State of New Jersey, United States of America,
 			without regard to its conflict of law provisions. Any disputes arising under these Terms shall
-			be subject to the exclusive jurisdiction of the courts located in Hudson County, New Jersey.
+			be subject to the exclusive jurisdiction of the state and federal courts located in Hudson
+			County, New Jersey. If any provision of these Terms is found to be invalid or unenforceable
+			under New Jersey law, the remaining provisions shall continue in full force and effect.
 		</span>
 	</LegalSection>
 
 	<Divider />
 
 	<LegalSection title="9. Contact Us">
-		<span> Tiffany Noel Rae</span>
-		<span>New Jersey, USA</span>
+		<div class="flex flex-col">
+			<span>Tiffany Noel Rae</span>
+			<span>New Jersey, USA</span>
+		</div>
 		<span>
 			If you have any questions about these Terms, please use the contact form on our Website at
 			books.itsnoelrae.com/contact.
