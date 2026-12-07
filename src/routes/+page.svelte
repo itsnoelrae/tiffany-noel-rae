@@ -3,11 +3,14 @@
 	import StarryNight from '#lib/assets/author/starry_night.jpg';
 	import Image from '#lib/prime/image.svelte';
 	import HeroSection from '#lib/components/hero-section.svelte';
-	import MailingListForm from '#lib/components/mailing-list-form.svelte';
 	import Section from '#lib/components/section.svelte';
 	import ButtonLink from '#lib/components/button-link.svelte';
 	import auroraDrawing from '#lib/assets/prisoner/aurora_drawing.png';
 	import { Flower, Prisoner } from '#lib/components/books/book.ts';
+	import MailingListForm from './mailing-list-form.svelte';
+	import type { PageProps } from './$types';
+
+	let { form }: PageProps = $props();
 </script>
 
 <HeroSection
@@ -38,7 +41,7 @@
 	</div>
 </HeroSection>
 
-<MailingListForm />
+<MailingListForm {form} />
 
 <Section
 	title="About Tiffany Noel Rae"
