@@ -10,12 +10,12 @@
 
 <BookPage
 	book={Prisoner}
-	bgImg={AuroraTimelapse}
-	art={ConceptArt}
-	artAlt="a light blue icy interior with two blue pillars leading to a courtyard with a fountain of a fox sculpture in front of giant blue doors adorned with pink crystals"
+	heroBg={AuroraTimelapse}
+	conceptArt={ConceptArt}
+	conceptArtAlt="a light blue icy interior with two blue pillars leading to a courtyard with a fountain of a fox sculpture in front of giant blue doors adorned with pink crystals"
 >
 	{#snippet blurb()}
-		<Section bgImg={SnowyMountains}>
+		<Section bgImg={SnowyMountains} title="Blurb">
 			<Paragraph>
 				It's been three millenia since the Betrayal, when the realms stopped communicating with each
 				other. Fyrzen, a young elf, is chosen to be a diplomatic apprentice. Her first mission is to
