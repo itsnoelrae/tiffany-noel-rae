@@ -21,7 +21,10 @@
 </script>
 
 <div
-	class={['relative flex h-160 items-center justify-center overflow-hidden py-10', extraClasses]}
+	class={[
+		'relative flex min-h-160 items-center justify-center overflow-hidden py-10',
+		extraClasses
+	]}
 >
 	{#if bgImg && isBgImgVideo}
 		<video

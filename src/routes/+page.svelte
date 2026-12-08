@@ -30,7 +30,7 @@
 		</div>
 	</div>
 	<div class="flex flex-col items-center gap-4">
-		<div class="flex gap-8">
+		<div class="flex gap-4 md:gap-8">
 			<Image src={Prisoner.coverSrc ?? ''} alt={`${Prisoner.title} Book Cover`} />
 			<Image src={Flower.coverSrc ?? ''} alt={`${Flower.title} Book Cover`} />
 		</div>
