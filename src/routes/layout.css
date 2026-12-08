@@ -12,7 +12,9 @@ html {
 }
 
 @theme {
-	--color-primary: var(--color-indigo-900);
+	--color-primary-900: var(--color-indigo-900);
+	--color-primary-700: var(--color-indigo-700);
+	--color-primary-500: var(--color-indigo-500);
 	--color-secondary: var(--color-fuchsia-300);
 	--color-text-default: var(--color-gray-800);
 

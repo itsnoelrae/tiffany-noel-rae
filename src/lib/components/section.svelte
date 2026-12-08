@@ -7,25 +7,36 @@
 		id?: string;
 		title?: string;
 		children: Snippet;
-		needsContentBg?: boolean;
-		contentBgClasses?: string;
 		inHero?: boolean;
+
+		// props for the content itself
+		needsContentBg?: boolean;
+		contentClasses?: string;
+
+		// is there content (i.e. an img) that shows up on the side?
 		sideContent?: Snippet;
 		sideFirst?: boolean;
+
+		// background for the section
 		bgImg?: string;
+		bgAlt?: string;
+		scrollableArt?: boolean;
 		bgClasses?: string;
+
 		extraClasses?: ClassValue;
 	}
 	const {
 		id,
 		title,
 		children,
-		needsContentBg,
-		contentBgClasses,
 		inHero = false,
+		needsContentBg,
+		contentClasses,
 		sideContent,
 		sideFirst = false,
 		bgImg,
+		bgAlt,
+		scrollableArt = false,
 		bgClasses,
 		extraClasses
 	}: Props = $props();
@@ -35,15 +46,20 @@
 	{#if bgImg}
 		<img
 			src={bgImg}
-			alt=""
-			class={['absolute inset-0 -z-10 h-full w-full object-cover', bgClasses]}
+			alt={bgAlt}
+			class={[
+				'inset-0 h-full w-full object-cover',
+				{ 'absolute -z-10': !scrollableArt },
+				{ 'fixed -z-20': scrollableArt },
+				bgClasses
+			]}
 		/>
 	{/if}
 	<div
 		class={[
 			'flex flex-col items-center gap-4',
 			{ 'rounded bg-white/85 p-4': needsContentBg },
-			contentBgClasses
+			contentClasses
 		]}
 	>
 		{#if title}
