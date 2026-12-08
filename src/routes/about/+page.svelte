@@ -37,7 +37,7 @@
 			wonder even within the harsher struggles of reality.
 		</span>
 		<span class="text-md text-gray-300">
-			When I'm not writing, you can find me streaming on Twitch or playing games.
+			When I'm not writing, you can find me streaming on Twitch or playing games!
 		</span>
 		<div class="flex gap-4">
 			<ButtonLink variant="secondary" text="Explore series" href="/reconnecting-realms" />
@@ -65,7 +65,7 @@
 	</Paragraph>
 	<Paragraph>
 		I'm happily married to my college sweetheart. I have a dream of raising my own chickens one day.
-		My husband wants to own a capybara and pig, so it seems like a farm is in our future.
+		My husband wants to own a capybara and pig, so it seems like a farm is in our future!
 	</Paragraph>
 </Section>
 
@@ -118,7 +118,7 @@
 				href="/reconnecting-realms/the-angel-loving-prisoner"
 				text="The Angel-Loving Prisoner"
 			/>
-			will be the first book I publish, but it's actually the third book I've thought about writing. The
+			will be the first book I publish, but it's actually the third book I've thought about writing! The
 			first story I started was about a parallel universe. I also started a memoir years ago about my
 			experience as an Korean immigrant that I'd love to finish one day.
 		</span>

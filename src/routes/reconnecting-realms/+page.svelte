@@ -77,7 +77,7 @@
 <FaqSection bgImg={StarryMountain} extraClasses="text-white">
 	<FAQ question="When is the first book coming out?">
 		<span>
-			Good question. The goal is for presales to be up through Kickstarter before June 2026. Sign up
+			Good question. The goal is for presales to be up through Kickstarter before June 2027. Sign up
 			for the <Link href="/#newsletter" class="underline" text="newsletter" /> to be the first to know
 			when it's coming out for presale!
 		</span>
