@@ -27,7 +27,7 @@
 			Subscribers get sent a prologue draft of The Angel-Loving Prisoner!
 		</span>
 	{/snippet}
-	<span class="w-120 text-center">
+	<span class="max-w-120 text-center">
 		Subscribe to get the latest book updates, exclusive content, and behind-the-scenes information.
 	</span>
 	<span class="text-center"> I'll try to get in touch every month or so. </span>

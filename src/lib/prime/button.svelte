@@ -16,11 +16,11 @@
 	class={[
 		'rounded hover:cursor-pointer',
 		{
-			'w-44 border border-white bg-purple-700 py-1.5 text-white shadow-md active:translate-y-0.5 active:shadow-none':
+			'w-36 border border-white bg-purple-700 py-1.5 text-white shadow-md active:translate-y-0.5 active:shadow-none md:w-44':
 				variant == 'primary'
 		},
 		{
-			'w-44 border border-purple-700 bg-white py-1.5 text-black shadow-md active:translate-y-0.5 active:shadow-none':
+			'w-36 border border-purple-700 bg-white py-1.5 text-black shadow-md active:translate-y-0.5 active:shadow-none md:w-44':
 				variant == 'secondary'
 		},
 		{ underline: variant == 'ghost' },

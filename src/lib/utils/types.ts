@@ -1,4 +1,4 @@
-export type Size = 'small' | 'medium' | 'large' | 'xlarge';
+export type Size = 'sm' | 'md' | 'lg' | 'xl';
 export type ButtonType = 'primary' | 'secondary' | 'ghost';
 
 export type ImageProps = {

@@ -21,7 +21,10 @@
 </script>
 
 <div
-	class={['relative flex h-160 items-center justify-center overflow-hidden py-10', extraClasses]}
+	class={[
+		'relative flex min-h-160 items-center justify-center overflow-hidden px-4 py-10',
+		extraClasses
+	]}
 >
 	{#if bgImg && isBgImgVideo}
 		<video
@@ -38,7 +41,7 @@
 	{/if}
 	<div
 		class={[
-			'flex w-225 flex-col items-center gap-12',
+			'flex max-w-225 flex-col items-center gap-4 sm:gap-12',
 			{ 'rounded bg-white/85 px-4 py-6': needsContentBg }
 		]}
 	>

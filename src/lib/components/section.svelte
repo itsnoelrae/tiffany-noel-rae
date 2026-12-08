@@ -2,6 +2,7 @@
 	import Header from '#lib/prime/header.svelte';
 	import type { Snippet } from 'svelte';
 	import type { ClassValue } from 'svelte/elements';
+	import { MediaQuery } from 'svelte/reactivity';
 
 	interface Props {
 		id?: string;
@@ -40,9 +41,20 @@
 		bgClasses,
 		extraClasses
 	}: Props = $props();
+
+	const isSmall = new MediaQuery('max-width: 639px');
+
+	const finalizeSideFirst = $derived(sideFirst || isSmall.current);
 </script>
 
-<div {id} class={['relative overflow-hidden', { 'px-60 py-20': !inHero }, extraClasses]}>
+<div
+	{id}
+	class={[
+		'relative overflow-hidden',
+		{ 'px-4 py-20 sm:px-10 md:px-30 lg:px-60': !inHero },
+		extraClasses
+	]}
+>
 	{#if bgImg}
 		<img
 			src={bgImg}
@@ -65,8 +77,8 @@
 		{#if title}
 			<Header text={title} variant="secondary" />
 		{/if}
-		<div class={['flex gap-4']}>
-			{#if sideContent && sideFirst}
+		<div class={['flex flex-col items-center gap-4 sm:flex-row']}>
+			{#if sideContent && finalizeSideFirst}
 				<div class="flex min-w-40 shrink-0 items-center">
 					{@render sideContent()}
 				</div>
@@ -74,7 +86,7 @@
 			<div class="flex flex-col justify-around gap-4">
 				{@render children()}
 			</div>
-			{#if sideContent && !sideFirst}
+			{#if sideContent && !finalizeSideFirst}
 				<div class="flex min-w-40 shrink-0 items-center">
 					{@render sideContent()}
 				</div>

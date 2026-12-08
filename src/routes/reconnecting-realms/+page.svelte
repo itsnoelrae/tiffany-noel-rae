@@ -16,14 +16,14 @@
 </script>
 
 <HeroSection bgImg={Aurora} extraClasses="text-white">
-	<div class="flex flex-col gap-4">
+	<Section inHero={true}>
 		<Header variant="primary" text={ReconnectingRealms.name.toUpperCase()} />
 		<span>{ReconnectingRealms.hook}</span>
 		<span>
 			Navigating complicated politics and high stakes to showcase a gripping journey that ties
 			together nostalgic wonder and adventurous exploration.
 		</span>
-	</div>
+	</Section>
 	<Section sideFirst={true} inHero={true}>
 		{#snippet sideContent()}
 			<ImageLink
