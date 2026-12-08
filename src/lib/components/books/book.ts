@@ -58,7 +58,7 @@ export const Prisoner = new Book(
 	'Fyrzen gets assigned to a mission to reconcile relationships between the gods and elves after three millenia. Desperate to prove herself, Fyrzen prepares for everything but running into Sarah, an angel who keeps calling herself a human.'
 );
 export const Flower = new Book(
-	"The Fairies' Secret Flower",
+	'Book 2',
 	Status.drafting,
 	ComingSoon,
 	'to-lime-400',
@@ -69,7 +69,7 @@ export const Flower = new Book(
 	"Sarah's cat is diagnosed with a terminal illness. Her only hope to save him is to go to Fyrzen's home realm. Running into a witch harboring a dangerous secret sends them into the dangerous forests of Petarria, in the middle of two fighting elven kingdoms."
 );
 export const Rider = new Book(
-	'The Wailing Sky Rider',
+	'Book 3',
 	Status.ideating,
 	ComingSoon,
 	'to-cyan-300',
@@ -79,7 +79,7 @@ export const Rider = new Book(
 	'Ideating...'
 );
 export const Tyrant = new Book(
-	'The Fiery Dragon Tyrant',
+	'Book 4',
 	Status.ideating,
 	ComingSoon,
 	'to-orange-400',

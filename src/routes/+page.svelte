@@ -39,13 +39,13 @@
 				src={Prisoner.coverSrc ?? ''}
 				alt={`${Prisoner.title} Book Cover`}
 				size={isXSmall.current ? 'sm' : 'md'}
-				href="/reconnecting-realms/the-angel-loving-prisoner"
+				href={Prisoner.href}
 			/>
 			<ImageLink
 				src={Flower.coverSrc ?? ''}
 				alt={`${Flower.title} Book Cover`}
 				size={isXSmall.current ? 'sm' : 'md'}
-				href="/reconnecting-realms/the-fairies-secret-flower"
+				href={Flower.href}
 			/>
 		</div>
 		<div class="flex gap-4">
