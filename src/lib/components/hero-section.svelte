@@ -22,7 +22,7 @@
 
 <div
 	class={[
-		'relative flex min-h-160 items-center justify-center overflow-hidden py-10',
+		'relative flex min-h-160 items-center justify-center overflow-hidden px-4 py-10',
 		extraClasses
 	]}
 >

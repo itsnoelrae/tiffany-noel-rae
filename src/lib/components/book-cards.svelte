@@ -15,7 +15,7 @@
 </script>
 
 <Section {title} extraClasses={`bg-linear-to-t ${bottomColor} ${topColor}`}>
-	<div class="flex gap-16">
+	<div class="flex flex-col gap-4 md:flex-row md:gap-0 lg:gap-16">
 		{#each books as book}
 			<div
 				class="flex w-64 flex-col items-center gap-2 rounded border-3 border-white p-4 text-white"
