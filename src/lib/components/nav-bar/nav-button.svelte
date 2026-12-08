@@ -15,7 +15,7 @@
 	{href}
 	onmouseenter={() => (isHovered = true)}
 	onmouseleave={() => (isHovered = false)}
-	class="px-4 py-1 hover:bg-primary-700"
+	class="flex justify-center px-2 py-1 hover:bg-primary-700 lg:px-4"
 >
 	{text}
 	{#if isHovered && dialog}

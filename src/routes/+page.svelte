@@ -9,7 +9,6 @@
 	import { Flower, Prisoner } from '#lib/components/books/book.ts';
 	import MailingListForm from './mailing-list-form.svelte';
 	import type { PageProps } from './$types';
-	import ScrollableArtSection from '#lib/components/scrollable-art-section.svelte';
 
 	let { form }: PageProps = $props();
 </script>
@@ -22,7 +21,7 @@
 	<div class="flex flex-col gap-4">
 		<div class="flex flex-col items-center gap-1">
 			<span class="text-2xl">INTRODUCING</span>
-			<span class="text-4xl">RECONNECTING REALMS</span>
+			<span class="text-center text-4xl">RECONNECTING REALMS</span>
 			<span class="text-xl italic">A BRAND NEW SERIES</span>
 		</div>
 		<div class="flex flex-col items-center gap-1">

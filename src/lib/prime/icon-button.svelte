@@ -10,6 +10,6 @@
 	const { icon, onclick, extraClasses }: Props = $props();
 </script>
 
-<button class={['', extraClasses]} {onclick}>
+<button class={['hover:cursor-pointer', extraClasses]} {onclick}>
 	<Icon name={icon} />
 </button>

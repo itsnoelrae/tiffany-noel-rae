@@ -12,7 +12,7 @@
 	<link rel="icon" href={favicon} />
 </svelte:head>
 
-<div class="text-text-default">
+<div class="w-full text-text-default">
 	<NavBar />
 	{@render children()}
 	<Footer />
