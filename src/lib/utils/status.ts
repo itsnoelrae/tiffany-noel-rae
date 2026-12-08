@@ -7,7 +7,7 @@ export enum Status {
 	published = 'Published'
 }
 
-type StatusProp = {
+export type StatusProp = {
 	bgColor: string;
 	textColor: string;
 	text: string;

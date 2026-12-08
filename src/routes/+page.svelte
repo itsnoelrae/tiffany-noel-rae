@@ -11,6 +11,7 @@
 	import type { PageProps } from './$types';
 	import { MediaQuery } from 'svelte/reactivity';
 	import ImageLink from '#lib/components/image-link.svelte';
+	import Banner from '#lib/prime/banner.svelte';
 
 	let { form }: PageProps = $props();
 
@@ -58,6 +59,10 @@
 		</div>
 	</div>
 </HeroSection>
+
+<Banner color="bg-green-400" textColor="text-green-900">
+	<ButtonLink variant="ghost" text="Get a sneak peek!" href="#newsletter" />
+</Banner>
 
 <MailingListForm {form} />
 

@@ -6,6 +6,8 @@
 	import BookHero from './book-hero.svelte';
 	import type { Snippet } from 'svelte';
 	import Section from '../section.svelte';
+	import Banner from '#lib/prime/banner.svelte';
+	import ButtonLink from '../button-link.svelte';
 
 	interface Props {
 		book: Book;
@@ -26,9 +28,14 @@
 </script>
 
 <BookHero bgImg={heroBg} {book} />
-<div class={`flex justify-center p-2 ${statusProps.bgColor} ${statusProps.textColor}`}>
+{#if book.title == 'The Angel-Loving Prisoner'}
+	<Banner color="bg-green-400" textColor="text-green-900">
+		<ButtonLink variant="ghost" text="Get a sneak peek!" href="/#newsletter" />
+	</Banner>
+{/if}
+<Banner color={statusProps.bgColor} textColor={statusProps.textColor}>
 	<span>Status: {book.status} - {statusProps.text}</span>
-</div>
+</Banner>
 {#if blurb}
 	{@render blurb()}
 {/if}

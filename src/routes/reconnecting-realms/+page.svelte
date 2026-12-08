@@ -13,6 +13,7 @@
 	import FAQ from '#lib/components/faq/faq.svelte';
 	import Header from '#lib/prime/header.svelte';
 	import Link from '#lib/prime/link.svelte';
+	import Banner from '#lib/prime/banner.svelte';
 </script>
 
 <svelte:head>
@@ -49,6 +50,9 @@
 		</div>
 	</Section>
 </HeroSection>
+<Banner color="bg-green-400" textColor="text-green-900">
+	<ButtonLink variant="ghost" text="Get a sneak peek!" href="/#newsletter" />
+</Banner>
 <Section
 	title="Lore"
 	bgImg={SkylineDrawing}
