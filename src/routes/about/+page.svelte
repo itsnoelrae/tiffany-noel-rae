@@ -32,7 +32,7 @@
 			exploration and adventure. I hope that through my writing, I can convey a feeling of childlike
 			wonder even within the harsher struggles of reality.
 		</span>
-		<span class="text-sm text-gray-300">
+		<span class="text-md text-gray-300">
 			When I'm not writing, you can find me streaming on Twitch or playing games.
 		</span>
 		<div class="flex gap-4">

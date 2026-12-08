@@ -11,6 +11,7 @@
 	import Section from '#lib/components/section.svelte';
 	import Image from '#lib/prime/image.svelte';
 	import ButtonLink from '#lib/components/button-link.svelte';
+	import { MediaQuery } from 'svelte/reactivity';
 
 	type Role = 'Author' | 'Streamer' | 'Engineer' | 'Artist' | 'Traveller' | 'Photographer';
 	interface RoleConfig {
@@ -87,14 +88,16 @@
 		current = role;
 	};
 	const currentRole = $derived(RoleWithConfig[current]);
+
+	const isSmall = new MediaQuery('max-width: 639px');
 </script>
 
 <Section sideFirst={true} bgImg={lake}>
 	{#snippet sideContent()}
 		<Image src={currentRole.src} alt={currentRole.alt} />
 	{/snippet}
-	<div class="flex flex-col items-center gap-6">
-		<div class="flex gap-3">
+	<div class="flex flex-col items-center gap-2 sm:gap-6">
+		<div class="flex flex-wrap gap-3 sm:flex-row">
 			{#each Object.values(RoleWithConfig) as roleConfig}
 				<Button
 					variant="ghost"
@@ -102,14 +105,14 @@
 					extraClasses={['text-lg', { 'text-xl font-semibold': current == roleConfig.label }]}
 					text={roleConfig.label}
 				/>
-				{#if roleConfig.label != 'Photographer'}
+				{#if roleConfig.label != 'Photographer' && !isSmall}
 					<span class="text-xl">|</span>
 				{/if}
 			{/each}
 		</div>
 		<Divider />
 	</div>
-	<span class="text-center">{currentRole.description}</span>
+	<span class="rounded bg-white/80 text-center lg:bg-transparent">{currentRole.description}</span>
 	<ButtonLink
 		variant="secondary"
 		text={currentRole.buttonText}
