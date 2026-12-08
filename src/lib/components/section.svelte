@@ -44,10 +44,17 @@
 
 	const isSmall = new MediaQuery('max-width: 639px');
 
-	const finalizeSideFirst = $derived(sideFirst || isSmall);
+	const finalizeSideFirst = $derived(sideFirst || isSmall.current);
 </script>
 
-<div {id} class={['relative overflow-hidden px-6', { 'py-20 lg:px-60': !inHero }, extraClasses]}>
+<div
+	{id}
+	class={[
+		'relative overflow-hidden',
+		{ 'px-4 py-20 sm:px-10 md:px-30 lg:px-60': !inHero },
+		extraClasses
+	]}
+>
 	{#if bgImg}
 		<img
 			src={bgImg}

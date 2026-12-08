@@ -105,7 +105,7 @@
 					extraClasses={['text-lg', { 'text-xl font-semibold': current == roleConfig.label }]}
 					text={roleConfig.label}
 				/>
-				{#if roleConfig.label != 'Photographer' && !isSmall}
+				{#if roleConfig.label != 'Photographer' && !isSmall.current}
 					<span class="text-xl">|</span>
 				{/if}
 			{/each}

@@ -26,7 +26,7 @@
 </script>
 
 <BookHero bgImg={heroBg} {book} />
-<div class={`flex justify-center py-2 ${statusProps.bgColor} ${statusProps.textColor}`}>
+<div class={`flex justify-center p-2 ${statusProps.bgColor} ${statusProps.textColor}`}>
 	<span>Status: {book.status} - {statusProps.text}</span>
 </div>
 {#if blurb}

@@ -41,7 +41,7 @@
 	{/if}
 	<div
 		class={[
-			'flex w-225 flex-col items-center gap-12',
+			'flex max-w-225 flex-col items-center gap-4 sm:gap-12',
 			{ 'rounded bg-white/85 px-4 py-6': needsContentBg }
 		]}
 	>

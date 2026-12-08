@@ -9,8 +9,12 @@
 	import { Flower, Prisoner } from '#lib/components/books/book.ts';
 	import MailingListForm from './mailing-list-form.svelte';
 	import type { PageProps } from './$types';
+	import { MediaQuery } from 'svelte/reactivity';
+	import ImageLink from '#lib/components/image-link.svelte';
 
 	let { form }: PageProps = $props();
+
+	const isXSmall = new MediaQuery('max-width: 400px');
 </script>
 
 <HeroSection
@@ -30,9 +34,19 @@
 		</div>
 	</div>
 	<div class="flex flex-col items-center gap-4">
-		<div class="flex gap-4 md:gap-8">
-			<Image src={Prisoner.coverSrc ?? ''} alt={`${Prisoner.title} Book Cover`} />
-			<Image src={Flower.coverSrc ?? ''} alt={`${Flower.title} Book Cover`} />
+		<div class="flex gap-8">
+			<ImageLink
+				src={Prisoner.coverSrc ?? ''}
+				alt={`${Prisoner.title} Book Cover`}
+				size={isXSmall.current ? 'sm' : 'md'}
+				href="/reconnecting-realms/the-angel-loving-prisoner"
+			/>
+			<ImageLink
+				src={Flower.coverSrc ?? ''}
+				alt={`${Flower.title} Book Cover`}
+				size={isXSmall.current ? 'sm' : 'md'}
+				href="/reconnecting-realms/the-fairies-secret-flower"
+			/>
 		</div>
 		<div class="flex gap-4">
 			<ButtonLink variant="secondary" text="Explore the series" href="/reconnecting-realms" />

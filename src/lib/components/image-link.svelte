@@ -6,7 +6,7 @@
 		src?: string;
 		alt: string;
 		size?: Size;
-		href?: string;
+		href: string;
 		extraClasses?: string;
 	}
 	const { src, alt, size = 'md', href, extraClasses }: Props = $props();
