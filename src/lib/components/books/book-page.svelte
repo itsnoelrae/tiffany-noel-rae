@@ -5,14 +5,16 @@
 	import { StatusProps } from '#lib/utils/status.ts';
 	import Header from '#lib/prime/header.svelte';
 	import BookSummary from './book-summary.svelte';
+	import type { Snippet } from 'svelte';
 
 	interface Props {
 		book: Book;
 		bgImg?: string;
 		art?: string;
 		artAlt?: string;
+		blurb?: Snippet;
 	}
-	const { book, bgImg, art, artAlt }: Props = $props();
+	const { book, bgImg, art, artAlt, blurb }: Props = $props();
 
 	const otherTitles = $derived(
 		book.series
@@ -29,6 +31,9 @@
 <div class={`flex justify-center py-2 ${statusProps.bgColor} ${statusProps.textColor}`}>
 	<span>Status: {book.status} - {statusProps.text}</span>
 </div>
+{#if blurb}
+	{@render blurb()}
+{/if}
 {#if art}
 	<div class="relative flex h-120 items-center justify-center text-white">
 		<img src={art} alt={artAlt} class="fixed inset-0 -z-20 h-full w-full object-cover" />

@@ -2,8 +2,8 @@
 	import NavButton from './nav-button.svelte';
 </script>
 
-<div class="flex justify-around bg-primary p-2 text-white">
-	Tiffany Noel Rae
+<div class="flex justify-around bg-primary py-4 text-white">
+	<span class="text-xl">Tiffany Noel Rae</span>
 	<div class="flex justify-center gap-4">
 		<NavButton text="Home" href="/" />
 		<NavButton text="Reconnecting Realms" href="/reconnecting-realms" />
