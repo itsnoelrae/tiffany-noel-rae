@@ -19,6 +19,10 @@
 	import Paragraph from '#lib/prime/paragraph.svelte';
 </script>
 
+<svelte:head>
+	<title>About Noel</title>
+</svelte:head>
+
 <HeroSection bgImg={StarrySky} extraClasses="text-white">
 	<Section inHero={true}>
 		{#snippet sideContent()}

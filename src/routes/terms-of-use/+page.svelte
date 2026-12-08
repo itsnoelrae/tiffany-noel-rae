@@ -6,6 +6,10 @@
 	import List from '#lib/prime/list.svelte';
 </script>
 
+<svelte:head>
+	<title>Terms of Use</title>
+</svelte:head>
+
 <LegalPage>
 	<LegalSection title="Terms of Use" isFirst={true}>
 		<div class="flex flex-col">

@@ -8,6 +8,10 @@
 	import Paragraph from '#lib/prime/paragraph.svelte';
 </script>
 
+<svelte:head>
+	<title>Angel-Loving Prisoner</title>
+</svelte:head>
+
 <BookPage
 	book={Prisoner}
 	heroBg={AuroraTimelapse}

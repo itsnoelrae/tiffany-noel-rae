@@ -3,4 +3,8 @@
 	import HeroSection from '#lib/components/hero-section.svelte';
 </script>
 
+<svelte:head>
+	<title>Blog</title>
+</svelte:head>
+
 <HeroSection bgImg={ComingSoon} bgClasses="!object-contain"><div></div></HeroSection>

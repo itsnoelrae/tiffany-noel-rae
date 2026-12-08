@@ -12,6 +12,10 @@
 	let { form }: PageProps = $props();
 </script>
 
+<svelte:head>
+	<title>Contact</title>
+</svelte:head>
+
 <HeroSection bgImg={Skyline} needsContentBg={true}>
 	<Header text="Contact Tiffany Noel Rae" variant="primary" />
 	<Header

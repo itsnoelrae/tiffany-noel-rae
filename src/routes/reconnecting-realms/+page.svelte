@@ -15,6 +15,10 @@
 	import Link from '#lib/prime/link.svelte';
 </script>
 
+<svelte:head>
+	<title>Reconnecting Realms</title>
+</svelte:head>
+
 <HeroSection bgImg={Aurora} extraClasses="text-white">
 	<Section inHero={true}>
 		<Header variant="primary" text={ReconnectingRealms.name.toUpperCase()} />

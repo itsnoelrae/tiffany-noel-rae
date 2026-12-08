@@ -17,6 +17,10 @@
 	const isXSmall = new MediaQuery('max-width: 400px');
 </script>
 
+<svelte:head>
+	<title>Tiffany Noel Rae</title>
+</svelte:head>
+
 <HeroSection
 	bgImg={auroraDrawing}
 	bgClasses="h-full animate-img-slide motion-reduce:animate-none"
