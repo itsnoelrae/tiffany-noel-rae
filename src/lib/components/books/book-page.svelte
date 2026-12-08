@@ -6,7 +6,8 @@
 	import Header from '#lib/prime/header.svelte';
 	import BookSummary from './book-summary.svelte';
 	import type { Snippet } from 'svelte';
-	import ScrollableArt from '../scrollable-art.svelte';
+	import ScrollableArtSection from '../scrollable-art-section.svelte';
+	import Section from '../section.svelte';
 
 	interface Props {
 		book: Book;
@@ -36,9 +37,14 @@
 	{@render blurb()}
 {/if}
 {#if art && artAlt}
-	<ScrollableArt src={art} alt={artAlt}>
-		<Header text="Concept Art" variant="secondary" extraClasses="text-shadow-lg/70" />
-	</ScrollableArt>
+	<Section
+		bgImg={art}
+		bgAlt={artAlt}
+		extraClasses="h-120 flex items-center justify-center"
+		scrollableArt={true}
+	>
+		<Header text="Concept Art" variant="secondary" extraClasses="text-shadow-lg/70 text-white" />
+	</Section>
 {/if}
 <BookCards
 	title="Other Titles"

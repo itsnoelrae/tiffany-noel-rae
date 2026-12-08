@@ -3,7 +3,7 @@
 
 	interface Props {
 		src: string;
-		alt: string;
+		alt?: string;
 		children: Snippet;
 	}
 	const { src, alt, children }: Props = $props();

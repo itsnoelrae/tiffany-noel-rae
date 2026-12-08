@@ -9,6 +9,7 @@
 	import { Flower, Prisoner } from '#lib/components/books/book.ts';
 	import MailingListForm from './mailing-list-form.svelte';
 	import type { PageProps } from './$types';
+	import ScrollableArtSection from '#lib/components/scrollable-art-section.svelte';
 
 	let { form }: PageProps = $props();
 </script>
@@ -47,6 +48,7 @@
 	title="About Tiffany Noel Rae"
 	sideFirst={true}
 	extraClasses="text-white"
+	scrollableArt={true}
 	bgImg={StarryNight}
 >
 	{#snippet sideContent()}

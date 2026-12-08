@@ -49,7 +49,7 @@
 	title="Lore"
 	bgImg={SkylineDrawing}
 	needsContentBg={true}
-	contentBgClasses="!bg-black/85"
+	contentClasses="!bg-black/85"
 	extraClasses="min-h-125 text-white"
 >
 	<span>
