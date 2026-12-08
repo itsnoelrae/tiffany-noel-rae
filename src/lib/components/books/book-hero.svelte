@@ -26,7 +26,7 @@
 			src={book.coverSrc}
 			alt="The Angel-Loving Prisoner Book Cover"
 			href={book.href}
-			size="large"
+			size="lg"
 			extraClasses="shrink-0"
 		/>
 		<div class="flex flex-col justify-around">

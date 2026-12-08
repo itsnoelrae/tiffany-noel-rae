@@ -21,7 +21,7 @@
 <HeroSection bgImg={StarrySky} extraClasses="text-white">
 	<Section inHero={true}>
 		{#snippet sideContent()}
-			<Image src={Headshot} alt="A woman with red shirt and purple background" size="large" />
+			<Image src={Headshot} alt="A woman with red shirt and purple background" size="lg" />
 		{/snippet}
 		<Header text="Meet Tiffany Noel Rae" variant="primary" />
 		<Header text="Author of Reconnecting Realms" variant="secondary" />
