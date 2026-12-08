@@ -8,4 +8,4 @@
 	const { color = 'black', extraClasses }: Props = $props();
 </script>
 
-<div class={[`w-100 border border-${color}`, extraClasses]}></div>
+<div class={[`w-75 border md:w-100 border-${color}`, extraClasses]}></div>

@@ -16,6 +16,7 @@
 	import RolesSection from './roles-section.svelte';
 	import Faq from '#lib/components/faq/faq.svelte';
 	import Link from '#lib/prime/link.svelte';
+	import Paragraph from '#lib/prime/paragraph.svelte';
 </script>
 
 <HeroSection bgImg={StarrySky} extraClasses="text-white">
@@ -26,9 +27,11 @@
 		<Header text="Meet Tiffany Noel Rae" variant="primary" />
 		<Header text="Author of Reconnecting Realms" variant="secondary" />
 		<Divider color="white" />
-		From my childhood love of fantasy and lifelong dreams of travel, I was always passionate about exploration
-		and adventure. I hope that through my writing, I can convey a feeling of childlike wonder even within
-		the harsher struggles of reality.
+		<span>
+			From my childhood love of fantasy and lifelong dreams of travel, I was always passionate about
+			exploration and adventure. I hope that through my writing, I can convey a feeling of childlike
+			wonder even within the harsher struggles of reality.
+		</span>
 		<span class="text-sm text-gray-300">
 			When I'm not writing, you can find me streaming on Twitch or playing games.
 		</span>
@@ -51,47 +54,47 @@
 		<Image src={AuthorPeace} alt="Noel with a red shirt posing with a peace sign." />
 	{/snippet}
 	<Header variant="tertiary" text="Hello! I'm Noel" />
-	<span>
+	<Paragraph>
 		I'm a 1.5-generation Korean-American born in Seoul, South Korea and raised in New York City,
 		USA. Now I'm living in New Jersey, yet closer to Times Square than I ever lived before. (Please,
 		get me out.)
-	</span>
-	<span>
+	</Paragraph>
+	<Paragraph>
 		I'm happily married to my college sweetheart. I have a dream of raising my own chickens one day.
 		My husband wants to own a capybara and pig, so it seems like a farm is in our future.
-	</span>
+	</Paragraph>
 </Section>
 
 <Section title="The Role of Reading in My Life" bgImg={Eclipse} extraClasses="text-white">
 	<Header variant="tertiary" text="Books were my friends" />
-	<span>
+	<Paragraph>
 		As an awkward little girl who barely spoke, I didn't know how to make friends. And so, I turned
 		to books. In books, I could escape and explore without dealing with any confusing friendships
 		and personal repercussions. My teachers knew that I read significantly more books than I wrote
 		reports for. Why summarize the last book you read when you can start another one?
-	</span>
-	<span>
+	</Paragraph>
+	<Paragraph>
 		As an adult, I suspected I had autism for years. After a long internal battle, I finally got the
 		confirmation right before turning 30. When the psychologist told me, I thought "of course" and
 		shrugged. I felt nothing. Then the psychologist asked me how I was feeling. I surprised myself
 		when I started bawling, wishing I could hug younger me.
-	</span>
+	</Paragraph>
 </Section>
 
 <Section title="The Child All the Librarians Knew" bgImg={Beach}>
 	<Header variant="tertiary" text="My safe space" />
-	<span>
+	<Paragraph>
 		I have fond memories of going to the library multiple times a week during middle school. One of
 		the first times I was there, a librarian tried to stop me from borrowing seven books, warning me
 		I only had three weeks to return them. I boldly claimed I would return them in one week. And I
 		did.
-	</span>
-	<span>
+	</Paragraph>
+	<Paragraph>
 		For the next few years, the librarians came to know my face well. I read all of the fantasy
 		series I could get my hands on: Harry Potter, Hunger Games, Percy Jackson, Uglies, The Ranger's
 		Apprentice, etc.
-	</span>
-	<span>Now, I'm writing my own!</span>
+	</Paragraph>
+	<Paragraph>Now, I'm writing my own!</Paragraph>
 </Section>
 
 <RolesSection />
