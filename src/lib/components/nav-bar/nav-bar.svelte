@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { Flower, Prisoner, Tyrant, Rider } from '#lib/components/books/book.ts';
 	import IconButton from '#lib/prime/icon-button.svelte';
 	import NavButton from './nav-button.svelte';
 	import NavDialog from './nav-dialog.svelte';
@@ -26,22 +27,10 @@
 		<NavButton text="Reconnecting Realms" href="/reconnecting-realms">
 			{#snippet dialog()}
 				<NavDialog>
-					<NavButton
-						text="The Angel-Loving Prisoner"
-						href="/reconnecting-realms/the-angel-loving-prisoner"
-					/>
-					<NavButton
-						text="The Fairies' Secret Flower"
-						href="/reconnecting-realms/the-fairies-secret-flower"
-					/>
-					<NavButton
-						text="The Wailing Sky Rider"
-						href="/reconnecting-realms/the-wailing-sky-rider"
-					/>
-					<NavButton
-						text="The Fiery Dragon Tyrant"
-						href="/reconnecting-realms/the-fiery-dragon-tyrant"
-					/>
+					<NavButton text={Prisoner.title} href={Prisoner.href} />
+					<NavButton text={Flower.title} href={Flower.href} />
+					<NavButton text={Rider.title} href={Rider.href} />
+					<NavButton text={Tyrant.title} href={Tyrant.href} />
 				</NavDialog>
 			{/snippet}
 		</NavButton>

@@ -3,4 +3,8 @@
 	import { Rider } from '#lib/components/books/book.ts';
 </script>
 
+<svelte:head>
+	<title>Book 4</title>
+</svelte:head>
+
 <BookPage book={Rider} />

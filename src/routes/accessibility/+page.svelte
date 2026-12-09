@@ -4,6 +4,10 @@
 	import Link from '#lib/prime/link.svelte';
 </script>
 
+<svelte:head>
+	<title>Accessibility</title>
+</svelte:head>
+
 <LegalPage>
 	<LegalSection title="Accessibility Statement" isFirst={true}>
 		<div class="flex flex-col">

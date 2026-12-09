@@ -11,11 +11,16 @@
 	import type { PageProps } from './$types';
 	import { MediaQuery } from 'svelte/reactivity';
 	import ImageLink from '#lib/components/image-link.svelte';
+	import Banner from '#lib/prime/banner.svelte';
 
 	let { form }: PageProps = $props();
 
 	const isXSmall = new MediaQuery('max-width: 400px');
 </script>
+
+<svelte:head>
+	<title>Tiffany Noel Rae</title>
+</svelte:head>
 
 <HeroSection
 	bgImg={auroraDrawing}
@@ -39,13 +44,13 @@
 				src={Prisoner.coverSrc ?? ''}
 				alt={`${Prisoner.title} Book Cover`}
 				size={isXSmall.current ? 'sm' : 'md'}
-				href="/reconnecting-realms/the-angel-loving-prisoner"
+				href={Prisoner.href}
 			/>
 			<ImageLink
 				src={Flower.coverSrc ?? ''}
 				alt={`${Flower.title} Book Cover`}
 				size={isXSmall.current ? 'sm' : 'md'}
-				href="/reconnecting-realms/the-fairies-secret-flower"
+				href={Flower.href}
 			/>
 		</div>
 		<div class="flex gap-4">
@@ -54,6 +59,10 @@
 		</div>
 	</div>
 </HeroSection>
+
+<Banner color="bg-green-400" textColor="text-green-900">
+	<ButtonLink variant="ghost" text="Get a sneak peek!" href="#newsletter" />
+</Banner>
 
 <MailingListForm {form} />
 

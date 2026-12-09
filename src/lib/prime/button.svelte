@@ -28,5 +28,5 @@
 	]}
 	{...rest}
 >
-	{text}
+	<span>{text}</span>
 </button>

@@ -22,9 +22,9 @@
 >
 	{#snippet sideContent()}
 		<span
-			class="flex h-full w-40 items-center rounded border border-white p-2 text-center text-2xl"
+			class="flex h-full w-75 items-center rounded border border-primary-900 bg-white px-2 py-10 text-center text-2xl text-primary-900 shadow-md"
 		>
-			Subscribers get sent a prologue draft of The Angel-Loving Prisoner!
+			Subscribers get sent a prologue draft of the first book!
 		</span>
 	{/snippet}
 	<span class="max-w-120 text-center">
