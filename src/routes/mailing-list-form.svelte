@@ -33,7 +33,12 @@
 	<span class="text-center"> I'll try to get in touch every month or so. </span>
 	<Divider extraClasses="self-center" />
 	{#if form?.success}
-		<span class="text-center">Thanks! Check your email to confirm your subscription!</span>
+		<div class="flex flex-col gap-2 rounded bg-primary-500 py-2 text-center">
+			<span class="text-2xl">Thanks for signing up!</span>
+			<span class="text-3xl font-semibold">
+				IMPORTANT: Check your email to confirm your subscription
+			</span>
+		</div>
 	{:else}
 		<form method="POST" action="?/subscribe" use:enhance class="flex flex-col items-center gap-4">
 			<Input type="text" name="first_name" placeholder="First Name" />
