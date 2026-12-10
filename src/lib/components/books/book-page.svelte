@@ -20,7 +20,9 @@
 
 	const otherTitles = $derived(
 		book.series
-			? getBooksInSeries(book.series.name).filter((bookInSeries) => bookInSeries != book)
+			? getBooksInSeries(book.series.name).filter(
+					(bookInSeries) => bookInSeries.title != book.title
+				)
 			: []
 	);
 
