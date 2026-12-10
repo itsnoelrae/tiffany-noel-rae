@@ -1,12 +1,14 @@
 <script lang="ts">
 	import type { Snippet } from 'svelte';
+	import type { ClassValue } from 'svelte/elements';
 
 	interface Props {
 		text: string;
 		href: string;
 		dialog?: Snippet;
+		extraClasses?: ClassValue;
 	}
-	const { text, href, dialog }: Props = $props();
+	const { text, href, dialog, extraClasses }: Props = $props();
 
 	let isHovered = $state(false);
 </script>
@@ -15,7 +17,7 @@
 	{href}
 	onmouseenter={() => (isHovered = true)}
 	onmouseleave={() => (isHovered = false)}
-	class="flex justify-center px-2 py-1 hover:bg-primary-700 lg:px-4"
+	class={['flex justify-center px-2 py-1 hover:bg-primary-700 lg:px-4', extraClasses]}
 >
 	{text}
 	{#if isHovered && dialog}

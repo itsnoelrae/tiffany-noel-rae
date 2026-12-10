@@ -77,7 +77,7 @@
 			src: Photographer,
 			alt: 'Noel holding a camera pointing to the left',
 			buttonText: 'Photography Insta',
-			buttonLink: 'https://instagram.com/streamersnapshots',
+			buttonLink: 'https://instagram.com/noelraephotography',
 			description:
 				'I see photos as captured memories. After getting my DSLR from my husband, I bring it on all my travels. I also love wildlife and portrait photography. All photography on this website is from yours truly.'
 		}

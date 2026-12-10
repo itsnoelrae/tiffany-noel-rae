@@ -9,7 +9,7 @@
 
 <div class="flex flex-col items-center justify-between bg-primary-900 p-4 text-white md:flex-row">
 	<div class="flex w-full items-center justify-between md:w-auto">
-		<span class="text-xl">Tiffany Noel Rae</span>
+		<NavButton extraClasses="text-xl hover:bg-transparent!" text="Tiffany Noel Rae" href="/" />
 		<IconButton
 			onclick={() => (menuHidden = !menuHidden)}
 			icon="menu"
