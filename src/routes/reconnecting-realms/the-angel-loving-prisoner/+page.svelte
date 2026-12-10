@@ -6,12 +6,17 @@
 	import { Prisoner } from '#lib/components/books/book.ts';
 	import Section from '#lib/components/section.svelte';
 	import Paragraph from '#lib/prime/paragraph.svelte';
+	import Banner from '#lib/prime/banner.svelte';
+	import ButtonLink from '#lib/components/button-link.svelte';
 </script>
 
 <svelte:head>
 	<title>Angel-Loving Prisoner</title>
 </svelte:head>
 
+<Banner color="bg-green-400" textColor="text-green-900">
+	<ButtonLink variant="ghost" text="Get a sneak peek!" href="/#newsletter" />
+</Banner>
 <BookPage
 	book={Prisoner}
 	heroBg={AuroraTimelapse}

@@ -12,6 +12,7 @@
 	import { MediaQuery } from 'svelte/reactivity';
 	import ImageLink from '#lib/components/image-link.svelte';
 	import Banner from '#lib/prime/banner.svelte';
+	import Header from '#lib/prime/header.svelte';
 
 	let { form }: PageProps = $props();
 
@@ -22,6 +23,10 @@
 	<title>Tiffany Noel Rae</title>
 </svelte:head>
 
+<Banner color="bg-green-400" textColor="text-green-900">
+	<ButtonLink variant="ghost" text="Get a sneak peek!" href="#newsletter" />
+</Banner>
+
 <HeroSection
 	bgImg={auroraDrawing}
 	bgClasses="h-full animate-img-slide motion-reduce:animate-none"
@@ -30,39 +35,32 @@
 	<div class="flex flex-col gap-4">
 		<div class="flex flex-col items-center gap-1">
 			<span class="text-2xl">INTRODUCING</span>
-			<span class="text-center text-4xl">RECONNECTING REALMS</span>
+			<span class="text-center text-4xl sm:text-5xl">RECONNECTING REALMS</span>
 			<span class="text-xl italic">A BRAND NEW SERIES</span>
 		</div>
 		<div class="flex flex-col items-center gap-1">
 			<span class="text-xl">written by</span>
-			<span class="text-4xl">TIFFANY NOEL RAE</span>
+			<span class="text-3xl">TIFFANY NOEL RAE</span>
 		</div>
 	</div>
-	<div class="flex flex-col items-center gap-4">
-		<div class="flex gap-8">
+	<Section inHero={true}>
+		{#snippet sideContent()}
 			<ImageLink
 				src={Prisoner.coverSrc ?? ''}
 				alt={`${Prisoner.title} Book Cover`}
-				size={isXSmall.current ? 'sm' : 'md'}
+				size={isXSmall.current ? 'md' : 'lg'}
 				href={Prisoner.href}
 			/>
-			<ImageLink
-				src={Flower.coverSrc ?? ''}
-				alt={`${Flower.title} Book Cover`}
-				size={isXSmall.current ? 'sm' : 'md'}
-				href={Flower.href}
-			/>
-		</div>
+		{/snippet}
+		<span>{Prisoner.series?.name} • Book {Prisoner.order}</span>
+		<span class="text-center text-4xl sm:text-5xl">{Prisoner.title}</span>
+		<span>{Prisoner.series?.hook}</span>
 		<div class="flex gap-4">
 			<ButtonLink variant="secondary" text="Explore the series" href="/reconnecting-realms" />
 			<ButtonLink variant="primary" text="Get book news" href="#newsletter" />
 		</div>
-	</div>
+	</Section>
 </HeroSection>
-
-<Banner color="bg-green-400" textColor="text-green-900">
-	<ButtonLink variant="ghost" text="Get a sneak peek!" href="#newsletter" />
-</Banner>
 
 <MailingListForm {form} />
 

@@ -30,18 +30,18 @@
 		<video
 			src={bgImg}
 			aria-hidden="true"
-			class={['absolute -z-10 h-full w-full object-cover', bgClasses]}
+			class={['absolute h-full w-full object-cover', bgClasses]}
 			autoplay
 			muted
 			loop
 			playsinline
 		></video>
 	{:else if bgImg}
-		<img src={bgImg} alt="" class={['absolute -z-10 h-full w-full object-cover', bgClasses]} />
+		<img src={bgImg} alt="" class={['absolute h-full w-full object-cover', bgClasses]} />
 	{/if}
 	<div
 		class={[
-			'flex max-w-225 flex-col items-center gap-4 sm:gap-12',
+			'z-10 flex max-w-225 flex-col items-center gap-4 sm:gap-12',
 			{ 'rounded bg-white/85 px-4 py-6': needsContentBg }
 		]}
 	>

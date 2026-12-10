@@ -20,6 +20,9 @@
 	<title>Reconnecting Realms</title>
 </svelte:head>
 
+<Banner color="bg-green-400" textColor="text-green-900">
+	<ButtonLink variant="ghost" text="Get a sneak peek of the first book!" href="/#newsletter" />
+</Banner>
 <HeroSection bgImg={Aurora} extraClasses="text-white">
 	<Section inHero={true}>
 		<Header variant="primary" text={ReconnectingRealms.name.toUpperCase()} />
@@ -50,9 +53,6 @@
 		</div>
 	</Section>
 </HeroSection>
-<Banner color="bg-green-400" textColor="text-green-900">
-	<ButtonLink variant="ghost" text="Get a sneak peek!" href="/#newsletter" />
-</Banner>
 <Section
 	title="Lore"
 	bgImg={SkylineDrawing}

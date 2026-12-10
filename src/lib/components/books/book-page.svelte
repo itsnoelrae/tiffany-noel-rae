@@ -20,7 +20,9 @@
 
 	const otherTitles = $derived(
 		book.series
-			? getBooksInSeries(book.series.name).filter((bookInSeries) => bookInSeries != book)
+			? getBooksInSeries(book.series.name).filter(
+					(bookInSeries) => bookInSeries.title != book.title
+				)
 			: []
 	);
 
@@ -28,11 +30,6 @@
 </script>
 
 <BookHero bgImg={heroBg} {book} />
-{#if book.title == 'The Angel-Loving Prisoner'}
-	<Banner color="bg-green-400" textColor="text-green-900">
-		<ButtonLink variant="ghost" text="Get a sneak peek!" href="/#newsletter" />
-	</Banner>
-{/if}
 <Banner color={statusProps.bgColor} textColor={statusProps.textColor}>
 	<span>Status: {book.status} - {statusProps.text}</span>
 </Banner>
