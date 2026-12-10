@@ -69,6 +69,8 @@
 	</Paragraph>
 </Section>
 
+<RolesSection />
+
 <Section title="The Role of Reading in My Life" bgImg={Eclipse} extraClasses="text-white">
 	<Header variant="tertiary" text="Books were my friends" />
 	<Paragraph>
@@ -101,8 +103,6 @@
 	<Paragraph>Now, I'm writing my own!</Paragraph>
 </Section>
 
-<RolesSection />
-
 <FaqSection bgImg={SnowyTrees} needsContentBg={true}>
 	<Faq question="What inspired you to write Reconnecting Realms?">
 		<span>
@@ -125,9 +125,8 @@
 	</Faq>
 	<Faq question="Is writing your full time job?">
 		<span>
-			Right now, maybe, as I'm currently unemployed and focused on writing. I've worked
-			professionally as a robotics engineer and full stack developer. I also stream on Twitch three
-			times a week.
+			Right now, I guess so as I'm focused on writing. I've worked professionally as a robotics
+			engineer and full stack developer. I also stream on Twitch three times a week.
 		</span>
 	</Faq>
 	<Faq question="What else do you do in your free time?">
