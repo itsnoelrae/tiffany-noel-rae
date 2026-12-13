@@ -4,6 +4,10 @@
 	import type { LayoutProps } from './$types';
 	import NavBar from '#lib/components/nav-bar/nav-bar.svelte';
 	import Footer from '#lib/components/footer/footer.svelte';
+	import { dev } from '$app/env';
+	import { inject } from '@vercel/analytics';
+
+	inject({ mode: dev ? 'development' : 'production' });
 
 	let { children }: LayoutProps = $props();
 </script>
