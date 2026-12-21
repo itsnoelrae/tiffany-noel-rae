@@ -16,8 +16,10 @@
 	<link rel="icon" href={favicon} />
 </svelte:head>
 
-<div class="w-full text-text-default">
+<div class="flex min-h-screen w-full flex-col text-text-default">
 	<NavBar />
-	{@render children()}
+	<div class="flex flex-1 flex-col">
+		{@render children()}
+	</div>
 	<Footer />
 </div>

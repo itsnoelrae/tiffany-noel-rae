@@ -16,7 +16,7 @@
 	<title>Contact</title>
 </svelte:head>
 
-<HeroSection bgImg={Skyline} needsContentBg={true}>
+<HeroSection bgImg={Skyline} needsContentBg={true} extraClasses="flex-1 flex-col">
 	<Header text="Contact Tiffany Noel Rae" variant="primary" />
 	<Header
 		variant="tertiary"
