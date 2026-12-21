@@ -3,7 +3,6 @@ title: 'My Dreams As A First Time Author'
 date: '2026-12-21'
 description: 'A list of the goals I have with my book and series.'
 tags: ['goals', 'author']
-published: true
 ---
 
 _taps invisible mic_ Hello? Is this thing on?
