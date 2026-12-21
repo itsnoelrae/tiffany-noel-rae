@@ -4,8 +4,12 @@
 	let { data } = $props();
 </script>
 
-<article class="flex flex-col gap-3 bg-white p-10">
-	<Header text={data.meta.title} variant="primary" />
-	<span>{data.meta.date}</span>
-	<data.content />
-</article>
+<div class="flex w-full flex-col items-center gap-4 bg-amber-50 py-10 sm:px-10 md:px-30 lg:px-60">
+	<div class="flex flex-col items-center gap-1">
+		<Header text={data.meta.title} variant="primary" />
+		<span class="italic">{data.meta.date}</span>
+	</div>
+	<article class="prose max-w-none lg:prose-lg prose-p:my-3">
+		<data.content />
+	</article>
+</div>
