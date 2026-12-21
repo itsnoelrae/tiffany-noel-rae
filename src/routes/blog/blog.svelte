@@ -1,9 +1,6 @@
 <script lang="ts">
 	import Header from '#lib/prime/header.svelte';
 
-	interface Props {
-		data;
-	}
 	let { data } = $props();
 </script>
 
