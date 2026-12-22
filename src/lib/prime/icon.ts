@@ -9,6 +9,11 @@ export type Icon = {
 
 export const IconByName: Record<string, Icon> = {
 	'back-arrow': (IC as { icons: Record<string, Icon> }).icons['baseline-arrow-back'],
+	cancel: (IC as { icons: Record<string, Icon> }).icons['round-cancel'],
+	'check-circle': (IC as { icons: Record<string, Icon> }).icons['round-check-circle'],
+	close: (IC as { icons: Record<string, Icon> }).icons['outline-close'],
+	info: (IC as { icons: Record<string, Icon> }).icons['round-info'],
 	menu: (IC as { icons: Record<string, Icon> }).icons['baseline-menu'],
-	'next-arrow': (IC as { icons: Record<string, Icon> }).icons['baseline-arrow-forward']
+	'next-arrow': (IC as { icons: Record<string, Icon> }).icons['baseline-arrow-forward'],
+	share: (IC as { icons: Record<string, Icon> }).icons['baseline-share']
 };

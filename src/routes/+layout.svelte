@@ -4,6 +4,7 @@
 	import type { LayoutProps } from './$types';
 	import NavBar from '#lib/components/nav-bar/nav-bar.svelte';
 	import Footer from '#lib/components/footer/footer.svelte';
+	import Toast from '#lib/components/toast/toast.svelte';
 	import { dev } from '$app/env';
 	import { inject } from '@vercel/analytics';
 
@@ -23,3 +24,5 @@
 	</div>
 	<Footer />
 </div>
+
+<Toast />

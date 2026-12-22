@@ -1,11 +1,19 @@
 <script lang="ts">
+	import { page } from '$app/state';
 	import ButtonLink from '#lib/components/button-link.svelte';
+	import { toast } from '#lib/components/toast/toast.svelte.js';
 	import Header from '#lib/prime/header.svelte';
+	import IconButton from '#lib/prime/icon-button.svelte';
 	import Link from '#lib/prime/link.svelte';
 
 	let { data } = $props();
 
 	const blogLink = (slug?: string) => `/blog/${slug}`;
+
+	const shareLink = () => {
+		navigator.clipboard.writeText(page.url.href);
+		toast('Copied link to clipboard');
+	};
 </script>
 
 <div
@@ -19,7 +27,7 @@
 		<data.content />
 	</article>
 	<div class="flex flex-col items-center gap-8">
-		<div class="flex gap-40">
+		<div class="flex gap-15">
 			<ButtonLink
 				variant="ghost"
 				href={blogLink(data.prevPost?.slug)}
@@ -29,6 +37,7 @@
 				text="Previous"
 				extraClasses="text-xs"
 			/>
+			<IconButton onclick={shareLink} icon="share" size="sm" />
 			<ButtonLink
 				variant="ghost"
 				href={blogLink(data.nextPost?.slug)}
