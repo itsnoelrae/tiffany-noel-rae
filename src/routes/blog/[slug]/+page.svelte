@@ -1,6 +1,5 @@
 <script lang="ts">
 	import ButtonLink from '#lib/components/button-link.svelte';
-	import IconLink from '#lib/components/icon-button.svelte';
 	import Header from '#lib/prime/header.svelte';
 	import Link from '#lib/prime/link.svelte';
 
