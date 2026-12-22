@@ -1,7 +1,7 @@
 ---
 title: 'My Dreams As A First Time Author'
 date: '2026-12-21'
-description: 'A list of the goals I have with my book and series.'
+description: 'A list of the goals I have for my book and series.'
 tags: ['goals', 'author']
 ---
 
