@@ -6,11 +6,26 @@
 	interface Props extends HTMLAnchorAttributes {
 		text: string;
 		variant: ButtonType;
+		icon?: string;
+		iconLeft?: boolean;
+		disabled?: boolean;
 		extraClasses?: ClassValue;
 	}
-	const { text, variant, extraClasses, ...rest }: Props = $props();
+	const {
+		text,
+		variant,
+		icon,
+		iconLeft = false,
+		disabled = false,
+		extraClasses,
+		...rest
+	}: Props = $props();
 </script>
 
-<a {...rest} class={extraClasses}>
-	<Button {variant} {text} />
-</a>
+{#if disabled}
+	<Button {variant} {text} {icon} {disabled} {iconLeft} {extraClasses} />
+{:else}
+	<a {...rest}>
+		<Button {variant} {text} {icon} {iconLeft} {extraClasses} />
+	</a>
+{/if}
