@@ -15,6 +15,8 @@
 		<data.content />
 	</article>
 	<div class="flex gap-10">
+		<Icon name="back-arrow" />
 		<Link text="Go back to Blog" href="/blog" />
+		<Icon name="next-arrow" />
 	</div>
 </div>

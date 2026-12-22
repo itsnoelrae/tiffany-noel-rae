@@ -8,5 +8,7 @@ export type Icon = {
 };
 
 export const IconByName: Record<string, Icon> = {
-	menu: (IC as { icons: Record<string, Icon> }).icons['baseline-menu']
+	'back-arrow': (IC as { icons: Record<string, Icon> }).icons['baseline-arrow-back'],
+	menu: (IC as { icons: Record<string, Icon> }).icons['baseline-menu'],
+	'next-arrow': (IC as { icons: Record<string, Icon> }).icons['baseline-arrow-forward']
 };
