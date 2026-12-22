@@ -28,7 +28,7 @@ Coming Goals:
 
 ```
 4. publish book 2! (draft 0 already done!)
-5. do a in-person signing event at a con, library, bookstore
+5. do an in-person signing event at a con, library, or bookstore
 ```
 
 &emsp;The big one here is #3. If I can tick off this goal, the others are secondary. I am blessed to have many friends who have told me they would support me when the time comes. As a <a href="https://twitch.tv/itsnoelrae" target="_blank">Twitch streamer</a> of over 6 years, my viewers and fans have been essential for my motivation while I embark on this crazy journey. Some have promised to buy the book as well. I am so grateful to those who have cheered me on throughout all of this.

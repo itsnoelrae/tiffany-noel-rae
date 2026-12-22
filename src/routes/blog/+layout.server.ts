@@ -8,7 +8,9 @@ export async function load() {
 		const file = paths[path] as { metadata: Omit<Blog, 'slug'> };
 		const slug = path.split('/').at(-1)?.replace('.md', '');
 
-		if (file && slug) {
+		const releaseDate = new Date(`${file.metadata.date}T17:00:00-05:00`);
+
+		if (file && slug && new Date() >= releaseDate) {
 			blogs.push({ ...file.metadata, slug });
 		}
 	}
