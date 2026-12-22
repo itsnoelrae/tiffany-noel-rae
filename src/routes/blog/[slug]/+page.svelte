@@ -4,6 +4,8 @@
 	import Link from '#lib/prime/link.svelte';
 
 	let { data } = $props();
+
+	const blogLink = (slug?: string) => `/blog/${slug}`;
 </script>
 
 <div
@@ -20,18 +22,18 @@
 		<div class="flex gap-40">
 			<ButtonLink
 				variant="ghost"
-				href=""
+				href={blogLink(data.prevPost?.slug)}
 				icon="back-arrow"
-				disabled={true}
+				disabled={data.prevPost == null}
 				iconLeft={true}
 				text="Previous blog"
 				extraClasses="text-xs"
 			/>
 			<ButtonLink
 				variant="ghost"
-				href=""
+				href={blogLink(data.prevPost?.slug)}
 				icon="next-arrow"
-				disabled={true}
+				disabled={data.nextPost == null}
 				text="Next blog"
 				extraClasses="text-xs"
 			/>
