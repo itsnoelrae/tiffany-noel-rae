@@ -14,7 +14,7 @@
 	const icon = $derived(IconByName[name]);
 
 	const sizes: Record<Size, number> = {
-		sm: 14,
+		sm: 18,
 		md: 24,
 		lg: 36,
 		xl: 42
