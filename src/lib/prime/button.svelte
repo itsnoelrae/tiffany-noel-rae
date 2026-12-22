@@ -27,7 +27,7 @@
 <button
 	onclick={onClick}
 	class={[
-		'flex items-center gap-1 rounded',
+		'flex justify-center gap-1 rounded',
 		{ 'hover:cursor-pointer': !disabled },
 		{ 'text-subtle hover:cursor-not-allowed': disabled },
 		{
