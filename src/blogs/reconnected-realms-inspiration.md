@@ -4,7 +4,6 @@ date: '2026-12-28'
 description: 'Where I first had the idea for Reconnected Realms'
 tags: ['inspiration', 'writing']
 image: '/blogs/snowman.jpg'
-imageAlt: 'snowman in front of a building'
 ---
 
 &emsp;I have always been obsessed with exploration and travel. One of the sights I wanted to see was the aurora. Finally, in March 2026, <a href="https://www.youtube.com/playlist?list=PLtp3Y4TsHBYNr1ZW-TodK-97HzSnTrZzd" target="_blank">I went to Norway</a> to try and cross it off of my bucket list.

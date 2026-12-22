@@ -4,5 +4,4 @@ export type Blog = {
 	description: string;
 	slug: string;
 	image: string | undefined;
-	imageAlt: string | undefined;
 };
