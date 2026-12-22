@@ -1,6 +1,5 @@
 <script lang="ts">
 	import ButtonLink from '#lib/components/button-link.svelte';
-	import IconLink from '#lib/components/icon-button.svelte';
 	import Header from '#lib/prime/header.svelte';
 	import Link from '#lib/prime/link.svelte';
 
@@ -12,6 +11,7 @@
 >
 	<div class="flex flex-col items-center gap-1">
 		<Header text={data.meta.title} variant="primary" />
+		<Header text={data.meta.description} variant="tertiary" />
 		<span class="italic">{data.meta.date}</span>
 	</div>
 	<article class="prose max-w-none lg:prose-lg prose-p:my-3 prose-pre:whitespace-pre-wrap">
