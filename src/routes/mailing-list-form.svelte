@@ -30,7 +30,7 @@
 	<span class="max-w-120 text-center">
 		Subscribe to get the latest book updates, exclusive content, and behind-the-scenes information.
 	</span>
-	<span class="text-center"> I'll try to get in touch every month or so. </span>
+	<span class="text-center">I will get in touch every month or so.</span>
 	<Divider extraClasses="self-center" />
 	{#if form?.success}
 		<div class="flex flex-col gap-2 rounded bg-primary-500 py-2 text-center">
