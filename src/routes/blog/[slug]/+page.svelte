@@ -21,6 +21,7 @@
 >
 	<div class="flex flex-col items-center gap-1">
 		<Header text={data.meta.title} variant="primary" extraClasses="sm:text-center!" />
+		<Header text={data.meta.description} variant="tertiary" />
 		<span class="italic">{data.meta.date}</span>
 	</div>
 	<article class="prose max-w-none lg:prose-lg prose-p:my-3 prose-pre:whitespace-pre-wrap">
