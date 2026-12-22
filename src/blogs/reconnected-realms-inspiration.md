@@ -1,7 +1,7 @@
 ---
 title: 'The Inspiration for Reconnected Realms'
 date: '2026-12-28'
-description: 'Where I first had the idea for Reconnected Realms'
+description: 'How I first got the idea for Reconnected Realms'
 tags: ['inspiration', 'writing']
 image: '/blogs/reconnected-realms-inspiration/snowman.jpg'
 ---
