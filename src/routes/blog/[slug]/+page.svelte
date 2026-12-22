@@ -31,7 +31,7 @@
 			/>
 			<ButtonLink
 				variant="ghost"
-				href={blogLink(data.prevPost?.slug)}
+				href={blogLink(data.nextPost?.slug)}
 				icon="next-arrow"
 				disabled={data.nextPost == null}
 				text="Next blog"
