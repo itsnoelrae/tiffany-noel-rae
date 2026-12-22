@@ -5,8 +5,9 @@
 		src?: string;
 		alt: string;
 		size?: Size;
+		horizontal?: boolean;
 	}
-	const { src, alt, size = 'md' }: Props = $props();
+	const { src, alt, size = 'md', horizontal = false }: Props = $props();
 </script>
 
 <img
@@ -14,8 +15,9 @@
 	{alt}
 	class={[
 		'flex object-cover',
-		{ 'h-33 w-22': size == 'sm' },
-		{ 'h-60 w-40': size === 'md' },
-		{ 'h-96 w-64': size === 'lg' }
+		size === 'sm' && 'h-30',
+		size === 'md' && 'h-60',
+		size === 'lg' && 'h-96',
+		horizontal ? 'aspect-3/2' : 'aspect-2/3'
 	]}
 />
