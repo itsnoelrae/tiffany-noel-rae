@@ -1,7 +1,7 @@
 import type { Content } from '#lib/components/content/content.ts';
 
 export async function load() {
-	const paths = import.meta.glob('/src/content/chapters/*.md', { eager: true });
+	const paths = import.meta.glob('/src/content/newsletter/*.md', { eager: true });
 	const contents: Content[] = [];
 
 	for (const path in paths) {
