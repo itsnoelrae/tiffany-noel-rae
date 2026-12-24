@@ -6,5 +6,10 @@
 	let { data, form }: PageProps = $props();
 </script>
 
-<ContentPage backLink="/newsletter-content" {data} backText="Go back to Newsletter Content" />
+<ContentPage
+	backLink="/newsletter-content"
+	{data}
+	backText="Go back to Newsletter Content"
+	draft={true}
+/>
 <FeedbackForm {form} />

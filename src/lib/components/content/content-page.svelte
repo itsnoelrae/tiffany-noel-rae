@@ -11,9 +11,10 @@
 		backLink: string;
 		backText: string;
 		shareable?: Boolean;
+		draft?: boolean;
 	}
 
-	let { data, backLink, backText, shareable = false }: Props = $props();
+	let { data, backLink, backText, shareable = false, draft = false }: Props = $props();
 
 	const contentLink = (slug?: string) => `${backLink}/${slug}`;
 
@@ -33,6 +34,11 @@
 		{/if}
 		<span class="italic">{data.meta.date}</span>
 	</div>
+	{#if draft}
+		<span class="text-red-800">
+			Please note that this is a draft, and will definitely change before the final version.
+		</span>
+	{/if}
 	<article class="prose max-w-none lg:prose-lg prose-p:my-3 prose-pre:whitespace-pre-wrap">
 		<data.content />
 	</article>
