@@ -19,7 +19,7 @@
 
 <div class="flex min-h-screen w-full flex-col text-text-default">
 	<NavBar />
-	<div class="flex flex-1 flex-col">
+	<div class="relative flex flex-1 flex-col">
 		{@render children()}
 	</div>
 	<Footer />
