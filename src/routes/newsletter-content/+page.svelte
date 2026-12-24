@@ -39,7 +39,7 @@
 		<Header variant="primary" text="Newsletter Exclusives" />
 		<div class="flex flex-wrap gap-4">
 			{#each data.contents as content}
-				<ContentCard data={content} link="/newsletter-content/" />
+				<ContentCard data={content} backLink="/newsletter-content/" />
 			{/each}
 		</div>
 	</div>

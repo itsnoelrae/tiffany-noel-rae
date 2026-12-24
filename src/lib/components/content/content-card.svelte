@@ -2,13 +2,13 @@
 	import Header from '#lib/prime/header.svelte';
 
 	interface Props {
-		link: string;
+		backLink: string;
 		data: any;
 	}
-	const { link, data }: Props = $props();
+	const { backLink, data }: Props = $props();
 </script>
 
-<a href={`${link}${data.slug}`}>
+<a href={`${backLink}/${data.slug}`}>
 	<div
 		class="relative flex w-64 flex-col gap-2 overflow-hidden rounded-lg border-3 bg-white p-3 shadow-md hover:cursor-pointer active:shadow-none"
 	>

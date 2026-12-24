@@ -4,4 +4,4 @@
 	let { data } = $props();
 </script>
 
-<ContentPage link="/newsletter-content/" {data} backText="Go back to Newsletter Content" />
+<ContentPage backLink="/newsletter-content" {data} backText="Go back to Newsletter Content" />

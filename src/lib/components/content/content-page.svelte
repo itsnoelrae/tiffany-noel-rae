@@ -8,14 +8,14 @@
 
 	interface Props {
 		data: any;
-		link: string;
+		backLink: string;
 		backText: string;
 		shareable?: Boolean;
 	}
 
-	let { data, link, backText, shareable = false }: Props = $props();
+	let { data, backLink, backText, shareable = false }: Props = $props();
 
-	const blogLink = (slug?: string) => `${link}${slug}`;
+	const contentLink = (slug?: string) => `${backLink}/${slug}`;
 
 	const shareLink = () => {
 		navigator.clipboard.writeText(page.url.href);
@@ -28,7 +28,9 @@
 >
 	<div class="flex flex-col items-center gap-1">
 		<Header text={data.meta.title} variant="primary" extraClasses="sm:text-center!" />
-		<Header text={data.meta.description} variant="tertiary" />
+		{#if data.meta.description}
+			<Header text={data.meta.description} variant="tertiary" />
+		{/if}
 		<span class="italic">{data.meta.date}</span>
 	</div>
 	<article class="prose max-w-none lg:prose-lg prose-p:my-3 prose-pre:whitespace-pre-wrap">
@@ -39,7 +41,7 @@
 			<div class="flex-1">
 				<ButtonLink
 					variant="ghost"
-					href={blogLink(data.prevPost?.slug)}
+					href={contentLink(data.prevPost?.slug)}
 					icon="back-arrow"
 					disabled={data.prevPost == null}
 					iconLeft={true}
@@ -55,7 +57,7 @@
 			<div class="flex flex-1 justify-end">
 				<ButtonLink
 					variant="ghost"
-					href={blogLink(data.nextPost?.slug)}
+					href={contentLink(data.nextPost?.slug)}
 					icon="next-arrow"
 					disabled={data.nextPost == null}
 					text="Next"
@@ -63,6 +65,6 @@
 				/>
 			</div>
 		</div>
-		<Link text={backText} href="/blog" />
+		<Link text={backText} href={backLink} />
 	</div>
 </div>
