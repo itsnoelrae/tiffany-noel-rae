@@ -1,7 +1,7 @@
 import type { Blog } from './blog';
 
 export async function load() {
-	const paths = import.meta.glob('/src/blogs/*.md', { eager: true });
+	const paths = import.meta.glob('/src/content/blogs/*.md', { eager: true });
 	const blogs: Blog[] = [];
 
 	for (const path in paths) {
