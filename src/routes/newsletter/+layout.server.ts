@@ -1,4 +1,4 @@
-import type { Content } from './content';
+import type { Content } from '#lib/components/content/content.ts';
 
 export async function load() {
 	const paths = import.meta.glob('/src/content/chapters/*.md', { eager: true });
