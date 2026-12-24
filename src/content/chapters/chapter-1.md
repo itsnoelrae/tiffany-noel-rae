@@ -1,7 +1,6 @@
 ---
 title: 'Chapter 1'
 date: '2026-12-25'
-description: 'Chapter 1'
 ---
 
 _Pssssssssssss_.
