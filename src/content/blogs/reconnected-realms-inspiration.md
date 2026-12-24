@@ -7,7 +7,7 @@ image: '/blogs/reconnected-realms-inspiration/snowman.jpg'
 ---
 
 <script lang="ts">
-	import BlogGallery from '#lib/components/blog-gallery.svelte';
+	import BlogGallery from '#lib/components/content/blog-gallery.svelte';
 	import Image from '#lib/prime/image.svelte';
 </script>
 
