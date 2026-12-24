@@ -9,10 +9,11 @@
 	interface Props {
 		data: any;
 		link: string;
+		backText: string;
 		shareable?: Boolean;
 	}
 
-	let { data, link, shareable = false }: Props = $props();
+	let { data, link, backText, shareable = false }: Props = $props();
 
 	const blogLink = (slug?: string) => `${link}${slug}`;
 
@@ -62,6 +63,6 @@
 				/>
 			</div>
 		</div>
-		<Link text="Go back to Blog" href="/blog" />
+		<Link text={backText} href="/blog" />
 	</div>
 </div>
