@@ -4,4 +4,4 @@
 	let { data } = $props();
 </script>
 
-<ContentPage {data} link="/blog/" />
+<ContentPage {data} link="/blog/" shareable={true} />

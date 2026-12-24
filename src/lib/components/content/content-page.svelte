@@ -6,7 +6,13 @@
 	import IconButton from '#lib/prime/icon-button.svelte';
 	import Link from '#lib/prime/link.svelte';
 
-	let { data, link } = $props();
+	interface Props {
+		data: any;
+		link: string;
+		shareable?: Boolean;
+	}
+
+	let { data, link, shareable = false }: Props = $props();
 
 	const blogLink = (slug?: string) => `${link}${slug}`;
 
@@ -28,25 +34,33 @@
 		<data.content />
 	</article>
 	<div class="flex flex-col items-center gap-8">
-		<div class="flex gap-15">
-			<ButtonLink
-				variant="ghost"
-				href={blogLink(data.prevPost?.slug)}
-				icon="back-arrow"
-				disabled={data.prevPost == null}
-				iconLeft={true}
-				text="Previous"
-				extraClasses="text-xs"
-			/>
-			<IconButton onclick={shareLink} icon="share" size="sm" />
-			<ButtonLink
-				variant="ghost"
-				href={blogLink(data.nextPost?.slug)}
-				icon="next-arrow"
-				disabled={data.nextPost == null}
-				text="Next"
-				extraClasses="text-xs"
-			/>
+		<div class="flex w-80 sm:w-120">
+			<div class="flex-1">
+				<ButtonLink
+					variant="ghost"
+					href={blogLink(data.prevPost?.slug)}
+					icon="back-arrow"
+					disabled={data.prevPost == null}
+					iconLeft={true}
+					text="Previous"
+					extraClasses="text-xs"
+				/>
+			</div>
+			{#if shareable}
+				<div class="flex flex-1 justify-center">
+					<IconButton onclick={shareLink} icon="share" size="sm" />
+				</div>
+			{/if}
+			<div class="flex flex-1 justify-end">
+				<ButtonLink
+					variant="ghost"
+					href={blogLink(data.nextPost?.slug)}
+					icon="next-arrow"
+					disabled={data.nextPost == null}
+					text="Next"
+					extraClasses="text-xs"
+				/>
+			</div>
 		</div>
 		<Link text="Go back to Blog" href="/blog" />
 	</div>
