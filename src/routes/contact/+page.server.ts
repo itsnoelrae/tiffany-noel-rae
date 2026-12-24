@@ -14,23 +14,28 @@ export const actions: Actions = {
 		const email = String(data.get('email') ?? '')
 			.trim()
 			.slice(0, 200);
-		const message = String(data.get('message') ?? '')
+		const feedback = String(data.get('feedback') ?? '')
 			.trim()
 			.slice(0, 5000);
 
-		if (!name || !message || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+		if (!name || !feedback || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
 			return fail(400, {
 				error: 'Please fill in every field with a valid email.',
 				name,
 				email,
-				message
+				feedback
 			});
 		}
 
 		// link check
-		const linkCount = (message.match(/(https?:\/\/|www\.)/gi) ?? []).length;
+		const linkCount = (feedback.match(/(https?:\/\/|www\.)/gi) ?? []).length;
 		if (linkCount > 2) {
-			return fail(400, { error: 'Please remove some links and try again.', name, email, message });
+			return fail(400, {
+				error: 'Please remove some links and try again.',
+				name,
+				email,
+				feedback
+			});
 		}
 
 		const res = await fetch('https://api.resend.com/emails', {
@@ -44,12 +49,17 @@ export const actions: Actions = {
 				to: 'itsnoelrae@gmail.com',
 				reply_to: email,
 				subject: `New message from ${name}`,
-				text: `From: ${name} <${email}>\n\n${message}`
+				text: `From: ${name} <${email}>\n\n${feedback}`
 			})
 		});
 
 		if (!res.ok)
-			return fail(502, { error: 'Could not send. Please try again.', name, email, message });
+			return fail(502, {
+				error: 'Could not send. Please try again.',
+				name,
+				email,
+				feedback
+			});
 		return { success: true };
 	}
 };
