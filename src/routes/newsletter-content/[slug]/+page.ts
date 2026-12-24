@@ -5,14 +5,14 @@ export async function load({ params, parent }) {
 		const { contents } = await parent();
 		const currentIndex = contents.findIndex((b) => b.slug === params.slug);
 
-		const chapter = await import(`../../../newsletter/${params.slug}.md`);
+		const content = await import(`../../../content/newsletter/${params.slug}.md`);
 
-		const nextPost = currentIndex > 0 ? contents[currentIndex - 1] : null;
-		const prevPost = currentIndex < contents.length - 1 ? contents[currentIndex + 1] : null;
+		const prevPost = currentIndex > 0 ? contents[currentIndex - 1] : null;
+		const nextPost = currentIndex < contents.length - 1 ? contents[currentIndex + 1] : null;
 
 		return {
-			content: chapter.default,
-			meta: chapter.metadata,
+			content: content.default,
+			meta: content.metadata,
 			nextPost,
 			prevPost
 		};

@@ -3,7 +3,7 @@ title: 'Prologue'
 date: '2026-12-09'
 ---
 
-&emsp;The twinkling city lights beamed up from the ground below, but he knew all too well that this deceptive peace and quiet hid the nasty truth. This nation was in great turmoil. Even after thousands of years, they couldn’t work together. There was always another reason, another excuse to fight and bicker over trivial matters like ego and pride instead of banding together to make the world a better place.
+The twinkling city lights beamed up from the ground below, but he knew all too well that this deceptive peace and quiet hid the nasty truth. This nation was in great turmoil. Even after thousands of years, they couldn’t work together. There was always another reason, another excuse to fight and bicker over trivial matters like ego and pride instead of banding together to make the world a better place.
 
 &emsp;His father instilled the belief in him that everyone is more alike than different. Yet these humans were so focused on the tiny differences between them that they didn’t have the bandwidth to consider the real existence of those who were even more different than they could imagine. But how could they? Humans tried so hard to make a better future for themselves that they never stopped to think of another possibility: that their own memory had been wiped.
 
