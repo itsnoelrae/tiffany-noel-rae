@@ -1,0 +1,7 @@
+<script lang="ts">
+	import ContentPage from '#lib/components/content/content-page.svelte';
+
+	let { data } = $props();
+</script>
+
+<ContentPage link="/newsletter/" {data} backText="Go back to Newsletter Content" />

@@ -9,6 +9,10 @@
 	let consented = $state(false);
 </script>
 
+<svelte:head>
+	<title>Newsletter Content</title>
+</svelte:head>
+
 <div class="flex flex-1 items-center justify-center">
 	<Dialog title="Please keep this link private." isOpen={!consented}>
 		{#snippet content()}
@@ -34,8 +38,8 @@
 	<div class="flex flex-1 flex-col flex-wrap items-center gap-16 bg-amber-50 px-5 py-20 sm:px-20">
 		<Header variant="primary" text="Newsletter Exclusives" />
 		<div class="flex flex-wrap gap-4">
-			{#each data.contents as contents}
-				<ContentCard slug={contents.slug} title={contents.title} description={contents.date} />
+			{#each data.contents as content}
+				<ContentCard data={content} link="/newsletter/" />
 			{/each}
 		</div>
 	</div>

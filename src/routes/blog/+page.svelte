@@ -13,7 +13,7 @@
 	<Header variant="primary" text="Noel's Blog" />
 	<div class="flex flex-wrap gap-4">
 		{#each data.blogs as blog}
-			<ContentCard slug={blog.slug} image={blog.image} title={blog.title} description={blog.date} />
+			<ContentCard link="/blog/" data={blog} />
 		{/each}
 	</div>
 </div>

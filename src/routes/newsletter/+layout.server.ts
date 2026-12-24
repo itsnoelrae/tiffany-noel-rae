@@ -15,7 +15,7 @@ export async function load() {
 		}
 	}
 
-	contents.sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
+	contents.sort((a, b) => new Date(a.date).getTime() - new Date(b.date).getTime());
 
 	return { contents };
 }
