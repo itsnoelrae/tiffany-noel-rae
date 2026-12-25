@@ -17,6 +17,9 @@ export const actions: Actions = {
 		const feedback = String(data.get('feedback') ?? '')
 			.trim()
 			.slice(0, 5000);
+		const sectionName = String(data.get('sectionName') ?? '')
+			.trim()
+			.slice(0, 100);
 
 		if (!name || !feedback || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
 			return fail(400, {
@@ -48,7 +51,7 @@ export const actions: Actions = {
 				from: 'Website Contact <contact@itsnoelrae.com>',
 				to: 'itsnoelrae@gmail.com',
 				reply_to: email,
-				subject: `New message from ${name}`,
+				subject: `${sectionName} feedback from ${name}`,
 				text: `From: ${name} <${email}>\n\n${feedback}`
 			})
 		});
