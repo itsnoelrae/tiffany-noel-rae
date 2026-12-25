@@ -28,21 +28,28 @@
 		{#if form?.success}
 			<span>Feedback sent!</span>
 		{:else}
-			<span class="w-160 text-center text-red-800">
-				A note from the author: While I welcome and will read all feedback, there is no promise that
-				I incorporate every concern.
+			<span class="w-80 text-center text-red-800 sm:w-160">
+				<span class="hidden sm:inline">
+					A note from the author: While I welcome and will read all feedback,
+				</span>
+				I might not use all suggestions!
 			</span>
 			<form
 				method="POST"
 				action="?/send"
 				use:enhance
-				class="flex items-center justify-center gap-4 bg-white"
+				class="flex flex-col items-center justify-center gap-4 bg-white lg:flex-row"
 			>
 				<div class="flex flex-col gap-4">
 					<Input type="hidden" name="sectionName" value={sectionName} />
 					<Input type="text" name="name" placeholder="Name" required />
 					<Input type="email" name="email" placeholder="Email" required />
-					<Button variant="primary" text="Send email" type="submit" />
+					<Button
+						variant="primary"
+						text="Send email"
+						type="submit"
+						extraClasses="hidden! lg:flex!"
+					/>
 					{#if form?.error}<span class="text-red-800">{form.error}</span>{/if}
 				</div>
 				<Textarea
@@ -52,6 +59,7 @@
 					maxlength={5000}
 					size="md"
 				/>
+				<Button variant="primary" text="Send email" type="submit" extraClasses="lg:hidden" />
 				<input name="website" class="hidden" tabindex="-1" autocomplete="off" />
 			</form>
 		{/if}
