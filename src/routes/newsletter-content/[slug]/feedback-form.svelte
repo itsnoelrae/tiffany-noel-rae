@@ -43,6 +43,7 @@
 					<Input type="text" name="name" placeholder="Name" required />
 					<Input type="email" name="email" placeholder="Email" required />
 					<Button variant="primary" text="Send email" type="submit" />
+					{#if form?.error}<span class="text-red-800">{form.error}</span>{/if}
 				</div>
 				<Textarea
 					name="feedback"
@@ -52,7 +53,6 @@
 					size="md"
 				/>
 				<input name="website" class="hidden" tabindex="-1" autocomplete="off" />
-				{#if form?.error}<span class="text-red-800">{form.error}</span>{/if}
 			</form>
 		{/if}
 	{/if}

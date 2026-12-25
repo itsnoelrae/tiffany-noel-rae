@@ -12,4 +12,4 @@
 	backText="Go back to Newsletter Content"
 	draft={true}
 />
-<FeedbackForm {form} sectionName={data.meta.title} />
+<FeedbackForm {form} sectionName={`${data.meta.title} - ${data.meta.description}`} />
