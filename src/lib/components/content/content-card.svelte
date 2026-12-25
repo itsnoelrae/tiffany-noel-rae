@@ -4,8 +4,9 @@
 	interface Props {
 		backLink: string;
 		data: any;
+		useDescription?: boolean;
 	}
-	const { backLink, data }: Props = $props();
+	const { backLink, data, useDescription = false }: Props = $props();
 </script>
 
 <a href={`${backLink}/${data.slug}`}>
@@ -24,7 +25,7 @@
 		{/if}
 		<div class="z-10">
 			<Header text={data.title} variant="tertiary" />
-			<span class="self-end">{data.date}</span>
+			<span class="self-end">{useDescription ? data.description : data.date}</span>
 		</div>
 	</div>
 </a>

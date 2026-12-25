@@ -1,5 +1,6 @@
 ---
-title: 'Chapter 1'
+title: 'The Angel-Loving Prisoner'
+description: 'Chapter 1'
 date: '2026-12-23'
 ---
 

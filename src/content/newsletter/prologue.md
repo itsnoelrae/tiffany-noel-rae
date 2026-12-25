@@ -1,5 +1,6 @@
 ---
-title: 'Prologue'
+title: 'The Angel-Loving Prisoner'
+description: 'Prologue'
 date: '2026-12-09'
 ---
 
