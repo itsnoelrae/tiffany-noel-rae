@@ -5,7 +5,7 @@ export async function load({ params, parent }) {
 		const { blogs } = await parent();
 		const currentIndex = blogs.findIndex((b) => b.slug === params.slug);
 
-		const blog = await import(`../../../blogs/${params.slug}.md`);
+		const blog = await import(`../../../content/blogs/${params.slug}.md`);
 
 		const nextPost = currentIndex > 0 ? blogs[currentIndex - 1] : null;
 		const prevPost = currentIndex < blogs.length - 1 ? blogs[currentIndex + 1] : null;

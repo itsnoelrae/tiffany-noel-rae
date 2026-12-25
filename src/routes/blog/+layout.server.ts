@@ -1,11 +1,11 @@
-import type { Blog } from './blog';
+import type { Content } from '#lib/components/content/content.ts';
 
 export async function load() {
-	const paths = import.meta.glob('/src/blogs/*.md', { eager: true });
-	const blogs: Blog[] = [];
+	const paths = import.meta.glob('/src/content/blogs/*.md', { eager: true });
+	const blogs: Content[] = [];
 
 	for (const path in paths) {
-		const file = paths[path] as { metadata: Omit<Blog, 'slug'> };
+		const file = paths[path] as { metadata: Omit<Content, 'slug'> };
 		const slug = path.split('/').at(-1)?.replace('.md', '');
 
 		const releaseDate = new Date(`${file.metadata.date}T17:00:00-05:00`);

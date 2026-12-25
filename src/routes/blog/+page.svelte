@@ -1,6 +1,6 @@
 <script lang="ts">
+	import ContentCard from '#lib/components/content/content-card.svelte';
 	import Header from '#lib/prime/header.svelte';
-	import BlogCard from './blog-card.svelte';
 
 	let { data } = $props();
 </script>
@@ -13,7 +13,7 @@
 	<Header variant="primary" text="Noel's Blog" />
 	<div class="flex flex-wrap gap-4">
 		{#each data.blogs as blog}
-			<BlogCard {blog} />
+			<ContentCard backLink="/blog" data={blog} />
 		{/each}
 	</div>
 </div>

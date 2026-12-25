@@ -23,7 +23,7 @@
 		text="Have any questions, inquiries, or messages? Use this contact form and I will get back to you soon!"
 	/>
 	{#if form?.success}
-		<p>Thanks! I'll get back to you soon.</p>
+		<span>Thanks! I'll get back to you soon.</span>
 	{:else}
 		<form method="POST" action="?/send" use:enhance class="flex flex-col items-center gap-4">
 			<Input type="text" name="name" placeholder="Name" required />

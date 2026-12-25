@@ -25,7 +25,7 @@
 {#if disabled}
 	<Button {variant} {text} {icon} {disabled} {iconLeft} {extraClasses} />
 {:else}
-	<a {...rest}>
-		<Button {variant} {text} {icon} {iconLeft} {extraClasses} />
+	<a {...rest} class={extraClasses}>
+		<Button {variant} {text} {icon} {iconLeft} />
 	</a>
 {/if}

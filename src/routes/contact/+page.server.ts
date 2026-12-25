@@ -18,9 +18,11 @@ export const actions: Actions = {
 			.trim()
 			.slice(0, 5000);
 
+		console.log(name, email, message);
+
 		if (!name || !message || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
 			return fail(400, {
-				error: 'Please fill in every field with a valid email.',
+				error: 'Please fill in every field with a valid input.',
 				name,
 				email,
 				message
@@ -30,7 +32,12 @@ export const actions: Actions = {
 		// link check
 		const linkCount = (message.match(/(https?:\/\/|www\.)/gi) ?? []).length;
 		if (linkCount > 2) {
-			return fail(400, { error: 'Please remove some links and try again.', name, email, message });
+			return fail(400, {
+				error: 'Please remove some links and try again.',
+				name,
+				email,
+				message
+			});
 		}
 
 		const res = await fetch('https://api.resend.com/emails', {
@@ -49,7 +56,12 @@ export const actions: Actions = {
 		});
 
 		if (!res.ok)
-			return fail(502, { error: 'Could not send. Please try again.', name, email, message });
+			return fail(502, {
+				error: 'Could not send. Please try again.',
+				name,
+				email,
+				message
+			});
 		return { success: true };
 	}
 };
